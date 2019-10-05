@@ -8,3 +8,12 @@ Alice in Wonderland, by A. A. Milne
 
 ## Richard Hakluyt
 
+## Hakluyt Society
+
+## Hakluyt & Company
+### AGHOCO 4041 Limited
+### Holdingham Group Limited
+### Hakluyt & Company Limited
+
+Sources:
+[Hakluyt & Company Limited, Companies House](https://beta.companieshouse.gov.uk/company/07795291), companieshouse.gov.uk, retrieved 5 Oct 2019.
