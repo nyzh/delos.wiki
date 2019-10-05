@@ -15,5 +15,5 @@ Alice in Wonderland, by A. A. Milne
 ### Holdingham Group Limited
 ### Hakluyt & Company Limited
 
-Sources:
+Sources:  
 [Hakluyt & Company Limited, Companies House](https://beta.companieshouse.gov.uk/company/07795291), companieshouse.gov.uk, retrieved 5 Oct 2019.
