@@ -1,19 +1,20 @@
 ### A
-||
-|---|
-|Huma Abedin|
-|Yaacov Abelbaum|
-|Zainab N. Ahmad|
-|Rinat Akmetshin|
-|Dimitri Alperovitch|
-|Trisha Anderson|
-|Greg Andres|
-|Julian Assange|
-|Cheryl Atkinson|
-|Rush Atkinson|
+|||
+|---|---|
+|<a title="Maggie Hallahan [CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)], via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Huma_Abedin_DNC_2016_Pre_Hillary_Clinton_Speech_at_Democratic_National_Convention_(July_28,_2016).jpg"><img height="100" alt="Huma Abedin DNC 2016 Pre Hillary Clinton Speech at Democratic National Convention (July 28, 2016)" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Huma_Abedin_DNC_2016_Pre_Hillary_Clinton_Speech_at_Democratic_National_Convention_%28July_28%2C_2016%29.jpg/256px-Huma_Abedin_DNC_2016_Pre_Hillary_Clinton_Speech_at_Democratic_National_Convention_%28July_28%2C_2016%29.jpg"></a>|Huma Abedin|
+||Yaacov Abelbaum|
+||Zainab N. Ahmad|
+||Rinat Akmetshin|
+||Dimitri Alperovitch|
+||Trisha Anderson|
+||Greg Andres|
+||Julian Assange|
+||Cheryl Atkinson|
+||Rush Atkinson|
 ### B
 ||
 |---|
+|James A. Baker|
 |William Pelham Barr|
 |Edward Baumgartner|
 |Joseph Robinette Biden|
@@ -120,7 +121,7 @@
 |Lukas Mikelionis|
 |Cheryl Mills|
 |Marco Minniti|
-|Robert Mueller|
+|Robert S. Mueller|
 |Shailagh Murray|
 ### N
 ||
@@ -183,10 +184,12 @@
 |Glenn R. Simpson|
 |Ben Smith|
 |Claire Smith|
+|John Solomon|
 |Christopher Steele|
 |Roger Stone|
 |Peter Strzok|
 |Cass Sunstein|
+|Emmett Sullivan|
 |Vladislav Surkov|
 |Michael Sussmann|
 ### T
@@ -221,12 +224,12 @@
 |Benjamin Wittes|
 |Sir Andrew Wood|
 |Christopher A. Wray|
+### Y
+||
+|---|
+|Sally Yates|
 ### Z
 ||
 |---|
 |Ilya Zaslavskiy|
 |Aaron S. J. Zelinsky|
-
-
-
-
