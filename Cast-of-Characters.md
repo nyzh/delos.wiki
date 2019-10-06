@@ -3,7 +3,7 @@
 |---|---|
 |<a title="Maggie Hallahan [CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)], via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Huma_Abedin_DNC_2016_Pre_Hillary_Clinton_Speech_at_Democratic_National_Convention_(July_28,_2016).jpg"><img height="100" alt="Huma Abedin DNC 2016 Pre Hillary Clinton Speech at Democratic National Convention (July 28, 2016)" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Huma_Abedin_DNC_2016_Pre_Hillary_Clinton_Speech_at_Democratic_National_Convention_%28July_28%2C_2016%29.jpg/256px-Huma_Abedin_DNC_2016_Pre_Hillary_Clinton_Speech_at_Democratic_National_Convention_%28July_28%2C_2016%29.jpg"></a>|Huma Abedin|
 ||Yaacov Abelbaum|
-|[[images/Ahmad-Zainab.png]]|Zainab N. Ahmad|
+||Zainab N. Ahmad|
 ||Rinat Akmetshin|
 ||Dimitri Alperovitch|
 ||Trisha Anderson|
