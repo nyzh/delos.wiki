@@ -1,3 +1,11 @@
+```  
+"Just as, when perfected,
+a human is the best of animals,
+so also when separated from law and justice,
+he is the worst of all."
+
+Aristotle  
+```
 This library provides a resource of documents and analyses relating to particular national political events of the first quarter of the Twenty-First Century in the United States.  
   
 # Inspiration
@@ -41,14 +49,6 @@ Then she begins the dances."
 Homer, Hymn to Artemis
 ```
 ## Principles
-```  
-"Just as, when perfected,
-a human is the best of animals,
-so also when separated from law and justice,
-he is the worst of all."
-
-Aristotle  
-```
 To this undertaking especially, but in every action generally, I believe these virtues are essential.  
   
 **Gratitude**. Any right act by a human person without gratitude for the opportunity risks the temptation to orient that act toward a selfish end thus limiting its benefit to society.  
