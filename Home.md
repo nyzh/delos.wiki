@@ -6,5 +6,6 @@ Welcome to Delos! This library provides a resource of documents and analyses rel
 ## Appendices
 ### [[Cast-of-Characters]]
 ### Timeline
-### Document Reference
+### Online Documents
+### Documents Here
 ### Glossary
