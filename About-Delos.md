@@ -1,3 +1,5 @@
+
+This library provides a resource of documents and analyses relating to particular national political events of the first quarter of the Twenty-First Century in the United States.  
 ```  
 "Just as, when perfected,
 a human is the best of animals,
@@ -5,9 +7,7 @@ so also when separated from law and justice,
 he is the worst of all."
 
 Aristotle  
-```
-This library provides a resource of documents and analyses relating to particular national political events of the first quarter of the Twenty-First Century in the United States.  
-  
+```  
 # Inspiration
   
 This library takes its name from the island of Delos, which, to the ancient Greeks was the birthplace of the twins Apollo, god of the Sun and light, truth and poetry, and his twin sister, Artemis, the huntress, goddess of the wild, and the wilderness under the Moon, of sickness and of healing. According to Callimachus, in Delos the Twins were born of Zeus and Leto. Here we take appropriate inspiration from the birthplace of Democracy and its offspring, Liberty and Justice.  
