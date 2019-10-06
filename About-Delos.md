@@ -1,5 +1,3 @@
-# About Delos
-
 This library seeks to provide a resource for documents relating to particular national political events of the first quarter of the Twenty-First Century in the United States. Accompanying analysis of an historical nature is provided where time permits.
 
 # Inspiration
