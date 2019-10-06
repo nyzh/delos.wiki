@@ -107,7 +107,7 @@
 |---|
 |Jerold Nadler|
 |Victoria Nuland|
-|### O
+### O
 ||
 |---|
 |Barack Obama|
