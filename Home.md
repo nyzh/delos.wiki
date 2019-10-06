@@ -1,2 +1,2 @@
-[About Delos](github.com/nyzh/delos/wiki/About_Delos/)
+[About Delos](github.com/nyzh/delos/wiki/About-Delos/)
 
