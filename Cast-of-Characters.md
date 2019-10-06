@@ -2,7 +2,9 @@
 ||
 |---|
 |Huma Abedin|
+|Yaacov Abelbaum|
 |Zainab N. Ahmad|
+|Rinat Akmetshin|
 |Dimitri Alperovitch|
 |Trisha Anderson|
 |Greg Andres|
@@ -13,17 +15,23 @@
 ||
 |---|
 |William Pelham Barr|
+|Edward Baumgartner|
 |Joseph Robinette Biden|
 |William Binney|
 |Sidney Blumenthal|
 |John O. Brennan|
+|Natalia Budaeva|
+|Chris Burrows|
 ### C
 ||
 |---|
 |Francesco Cappotto|
 |Sarah A. Carter|
+|Thomas Catan|
+|Alexandra Chalupa|
 |Vitaly Ivanovich Churkin|
 |James R. Clapper|
+|Jonathan Clarke|
 |Hillary Rodham Clinton|
 |William Jefferson Clinton|
 |Sam Clovis|
@@ -40,6 +48,7 @@
 |Alexander Downer|
 |Michael Dreeben|
 |Igor Dveykin|
+|Scott Dworkin|
 ### E
 ||
 |---|
@@ -48,8 +57,10 @@
 ||
 |---|
 |Diane Feinstein|
+|Clarice Feldman|
 |Lt. Gen. Michael Flynn|
 |Kyle Freeny|
+|Peter Fritsch|
 ### G
 ||
 |---|
@@ -63,10 +74,12 @@
 ||
 |---|
 |Stefan Halper|
+|Luke Harding|
 |Gina Haspel|
 |Shawn Henry|
 |Catherine Herridge|
 |Eric Holder|
+|Lisa Holtyn|
 |Michael Horowitz|
 ### I
 ||
@@ -75,26 +88,32 @@
 ### J
 ||
 |---|
+|Mary Jacoby|
 |Larry Johnson|
 ### K
 ||
 |---|
 |Kathleen A. Kavalec|
 |Robert Kelner|
+|Neil King Jr.|
 |Adam Kinzinger|
 |David Kramer|
 ### L
 ||
 |---|
 |Patrick Lawrence|
+|Edward Lieberman|
+|Evelyn Lieberman|
 |Dafna Linzer|
 ### M
 ||
 |---|
 |Paul Manafort|
 |Simona Mangiante|
+|Iryna Mazur|
 |Andrew McCabe|
 |John McCain|
+|Nadia McConnell|
 |Donald McGahn|
 |Scott Meisler|
 |Joseph Mifsud|
@@ -102,6 +121,7 @@
 |Cheryl Mills|
 |Marco Minniti|
 |Robert Mueller|
+|Shailagh Murray|
 ### N
 ||
 |---|
@@ -113,8 +133,9 @@
 |Barack Obama|
 |Francesca Maria Occionero|
 |Giulio Occhionero|
-|Bruce Ohr|
-|Nellie Ohr|
+|Bruce Genesoke Ohr|
+|Nellie Hauke Ohr|
+|Robert Otto|
 ### P
 ||
 |---|
@@ -154,9 +175,12 @@
 |Igor Sechin|
 |Jeff Sessions|
 |Adam Schiff|
+|Benjamin Schmidt|
 |Steven Schrage|
+|Begona Corina Segurola|
 |Adam Shaw|
-|Glenn Simpson|
+|Cody Shearer|
+|Glenn R. Simpson|
 |Ben Smith|
 |Claire Smith|
 |Christopher Steele|
@@ -168,6 +192,7 @@
 ### T
 ||
 |---|
+|Strobe Talbott|
 |Anthony Trenga|
 |Vyacheslav Trubnikov|
 |Donald John Trump|
@@ -181,7 +206,9 @@
 ||
 |---|
 |Brandon Van Grack|
+|Melanne Verveer|
 |Natalia Veselnitskaya|
+|Ivanna Voronovych|
 ### W
 ||
 |---|
@@ -190,11 +217,14 @@
 |Anthony Weiner|
 |Andrew Weissman|
 |Brian Wilson|
+|Jonathan Winer|
 |Benjamin Wittes|
+|Sir Andrew Wood|
 |Christopher A. Wray|
 ### Z
 ||
 |---|
+|Ilya Zaslavskiy|
 |Aaron S. J. Zelinsky|
 
 
