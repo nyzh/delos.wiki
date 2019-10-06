@@ -1,4 +1,4 @@
-Welcome to Delos! This library provides a resource of documents and analyses relating to particular national political events of the first quarter of the Twenty-First Century in the United States. Please see our [About Delos](https://github.com/nyzh/delos/wiki/About-Delos) page to learn more.
+Welcome to Delos! This library provides a resource of documents and analyses relating to particular national political events of the first quarter of the Twenty-First Century in the United States. Please see our [[About-Delos]] page to learn more.
 
 # Contents
 ## The Five Eyes
