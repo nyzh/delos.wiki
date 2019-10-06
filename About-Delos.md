@@ -1,9 +1,9 @@
-This library seeks to provide a resource for documents relating to particular national political events of the first quarter of the Twenty-First Century in the United States. Accompanying analysis of an historical nature is provided where time permits.
-
+This library provides a resource of documents and analyses relating to particular national political events of the first quarter of the Twenty-First Century in the United States.  
+  
 # Inspiration
-
-This library takes its name from the island of Delos, which, to the ancient Greeks was the birthplace of the twins Apollo, god of the Sun and light, truth and poetry, and his twin sister, Artemis, the huntress, goddess of the wild, and the wilderness under the Moon, of sickness and of healing. According to Callimachus, in Delos they were born of Zeus and Leto.  
-
+  
+This library takes its name from the island of Delos, which, to the ancient Greeks was the birthplace of the twins Apollo, god of the Sun and light, truth and poetry, and his twin sister, Artemis, the huntress, goddess of the wild, and the wilderness under the Moon, of sickness and of healing. According to Callimachus, in Delos the Twins were born of Zeus and Leto. Here we take appropriate inspiration from the birthplace of Democracy and its first-born, Liberty.  
+  
 ```
 "What time or when, O my soul,
 wilt thou sing of holy Delos, nurse of Apollo?
@@ -21,9 +21,9 @@ Callimachus, Hymn to Delos
 Note: guerdon: _noun_ a reward or recompense
 
 # Dedication
-
-These pages are dedicated to Artemis the Huntress, Twin of Apollo, for as Artemis, they hunt to find truth in the wild and bring healing through exposing the truth to Apollo, the light of Day. The Avatar of this page is a _miko_, a priestess of the Shinto temple, dressed in red _hakama_ over a pure white _kosode_, armed with bow as Artemis, but who bore it in her dance and in this spirit, to signal, with her arrow shot, the commencement of the sacred rite.
-
+  
+These pages are dedicated to Artemis the Huntress, Twin of Apollo, for as Artemis, they hunt to find truth in the wild and bring healing through exposing the truth to Apollo, the light of Day. The Avatar of this page is a _miko_, a priestess of the Shinto temple, dressed in red _hakama_ over a pure white _kosode_, armed with bow as Artemis, but who bore it in her dance and in this spirit, to signal, with her arrow shot, the commencement of the sacred rite.  
+  
 ```
 "In the shadows of mountains
 and in the wind on mountain-tops
@@ -49,7 +49,6 @@ he is the worst of all."
 
 Aristotle  
 ```
-
 To this undertaking especially, but in every action generally, I believe these virtues are essential.  
   
 **Gratitude**. Any right act by a human person without gratitude for the opportunity risks the temptation to orient that act toward a selfish end thus limiting its benefit to society.  
@@ -59,6 +58,3 @@ To this undertaking especially, but in every action generally, I believe these v
 **Fidelity**. To see any worthy project to a successful conclusion requires honesty and dedication to find the truth even if it challenges ones own presuppositions. Being faithful to both ones charge and principles is essential to stay on course.  
   
 **Courage**. Facts can be frightening things, especially when they reveal unpleasant truths about human nature. Opposition may come from many directions. One must have courage to continue in the face of adversity.  
-
-  
-
