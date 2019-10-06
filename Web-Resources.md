@@ -1,3 +1,6 @@
+### A
+#### Yaacov Apelbaum
+https://apelbaum.wordpress.com/2018/03/17/the-mechanics-of-deception/
 ### C
 #### Peter Cazalet
 https://prabook.com/web/peter_grenville.cazalet/644192  
