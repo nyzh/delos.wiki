@@ -17,13 +17,12 @@ and swaddled him,
 and was the first to accept him for a god."
 
 Callimachus, Hymn to Delos
-
-(guerdon: _noun_ a reward or recompense)
 ```
+Note: guerdon: _noun_ a reward or recompense
 
 # Dedication
 
-These pages are dedicated to Artemis the Huntress, Twin of Apollo, for as Artemis, they hunt to find truth in the wild and bring healing through exposing the truth to Apollo, the light of Day. The Avatar of this page is a _Miko_, a priestess of the Shinto temple, dressed in red hakama over a pure white kosode, armed with bow as Artemis, but who bore it in her dance and in this spirit, to signal, with her arrow shot, the commencement of the sacred rite.
+These pages are dedicated to Artemis the Huntress, Twin of Apollo, for as Artemis, they hunt to find truth in the wild and bring healing through exposing the truth to Apollo, the light of Day. The Avatar of this page is a _miko_, a priestess of the Shinto temple, dressed in red _hakama_ over a pure white _kosode_, armed with bow as Artemis, but who bore it in her dance and in this spirit, to signal, with her arrow shot, the commencement of the sacred rite.
 
 ```
 "In the shadows of mountains
@@ -60,11 +59,6 @@ To this undertaking especially, but in every action generally, I believe these v
 **Fidelity**. To see any worthy project to a successful conclusion requires honesty and dedication to find the truth even if it challenges ones own presuppositions. Being faithful to both ones charge and principles is essential to stay on course.  
   
 **Courage**. Facts can be frightening things, especially when they reveal unpleasant truths about human nature. Opposition may come from many directions. One must have courage to continue in the face of adversity.  
-
-
-
-
-
 
   
 
