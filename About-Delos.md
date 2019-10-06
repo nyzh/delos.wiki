@@ -30,9 +30,11 @@ Note: guerdon: _noun_ a reward or recompense
 
 # Dedication
   
-These pages are dedicated to Artemis the Huntress, Twin of Apollo, for as Artemis, they hunt to find truth in the wild and bring healing through exposing the truth to Apollo, the light of Day. The Avatar of this page is a _miko_, a priestess of the Shinto temple, dressed in red _hakama_ over a pure white _kosode_, armed with _shagura_ bow which she bore in her ritualistic dance and in this spirit, signaled with her arrow shot the commencement of the sacred cleansing. May truth cleanse the hearts and minds of our people.  
+These pages are dedicated to Artemis the Huntress, Twin of Apollo, for as Artemis, they hunt to find truth in the wild and bring healing through exposing the truth to Apollo, the light of Day. The Avatar of this page is a _miko_, a priestess of the Shinto temple, dressed in red _hakama_ over a pure white _kosode_, armed with the _hama yumi_ bow which she bore in her ritualistic dance and in this spirit, signaled with her arrow shot the commencement of the sacred cleansing. May truth cleanse the hearts and minds of our people.  
   
 <img src="https://raw.githubusercontent.com/wiki/nyzh/delos/images/miko.jpg"/>
+
+[[/images/miko.jpg]]
 ```
 "In the shadows of mountains
 and in the wind on mountain-tops
