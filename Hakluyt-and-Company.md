@@ -33,8 +33,8 @@ Although not listed on the company's website, these persons, linked to Hakluyt, 
 ||Stefan Halper|Adviser|
 ||Sir Anthony Hammond|Paid legal adviser, Hakluyt|
 ||Luke Harding|Contractor|
-||Mark Hubband|Journalist; 2006 joined Hakluyt|
 ||Peter Holmes|Former Shell Senior Managing Director and Chairman; 1997 Hakluyt; President Hakluyt Foundation; Hakluyt Supervisory Board|
+||Mark Hubband|Journalist; 2006 joined Hakluyt|
 ||Rupert Huxter|Secretary to Minister of Trade Peter Mandelson, under Tony Blair; Scientific councillor at British Embassy, Paris|
 ||Lord Peter Inge|Former Chief of Defence Staff; 1999 Hakluyt Foundation; Aegis Board of Directors; Hakluyt Supervisory Board|
 ||Christopher James|Founded Hakluyt, 1995; Formerly ran MI6 business relations;2006 retired as managing director, Hakluyt, joining International Advisory Board|
