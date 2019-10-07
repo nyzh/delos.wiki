@@ -19,7 +19,7 @@ Hakluyt connections to the oil industry may be elucidated by a study of several 
 ### Notable Persons of Interest
 Although not listed on the company's website, these persons, linked to Hakluyt, feature more or less prominently in the area of our inquiry.  
 
-||||
+|<img width=200px/>|||
 |---|---|---|
 ||Edward Baumgartner|Contractor|
 ||Peter Cazalet|Former Vice-President, BP, Founded Hakluyt with Christopher James in 1995, Retired from Hakluyt in 2000|
