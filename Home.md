@@ -60,7 +60,12 @@ Welcome to Delos! This library provides documents and analyses relating particul
 #### The "Persistence"
 ##### Economic Improvement
 ##### National Security in Peacetime
+##### Reclaiming the Judiciary
 ##### Draining the "Swamp"
+###### The Firing of James B. Comey
+###### The Appointment of William Barr
+###### Michael Horowitz
+###### John Durham
 ## Appendices
 ### [[Cast-of-Characters]]
 ### Timeline
