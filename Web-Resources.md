@@ -36,6 +36,9 @@ https://wikispooks.com/wiki/Hakluyt_%26_Company_Ltd
 https://www.news.com.au/world/britain-is-concerned-about-australias-links-to-hakluyt-security-firm-created-by-former-mi6-agents/news-story/5d6a3c7ccbd5cd9992379aeecaa5e3dc  
 https://www.theguardian.com/news/2007/apr/15/letters.theobserver  
 https://beta.companieshouse.gov.uk/company/07795291  
+### K
+#### Kathleen A. Kavalec
+[[docs/Kavalec-USDoS-C06751858.pdf]]
 ### M
 #### Mayfair
 https://www.standard.co.uk/news/london/mi6-a-death-in-china-and-the-very-secretive-mayfair-company-full-of-spooks-7603151.html  
