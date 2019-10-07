@@ -31,7 +31,7 @@ Although not listed on the company's website, these persons, linked to Hakluyt, 
 |[[images/alexander-downer.png]]|Alexander Downer|2008 Hakluyt, Advisor|
 ||Christopher Gent|Former CEO, Vodaphone; 2005 Hakluyt; Hakluyt Supervisor Board|
 ||Sir Paul Getty|Grandson of late American oil tycoon, John Paul Getty; 2002 Non-executive Director of Hakluyt|
-||Stefan Halper|Adviser|
+|[[images/stefan-halper.png]]|Stefan Halper|Adviser|
 ||Sir Anthony Hammond|Paid legal adviser, Hakluyt|
 ||Luke Harding|Contractor|
 ||Peter Holmes|Former Shell Senior Managing Director and Chairman; 1997 Hakluyt; President Hakluyt Foundation; Hakluyt Supervisory Board|
