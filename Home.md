@@ -2,7 +2,7 @@ Welcome to Delos! This library provides a resource of documents and analyses rel
 
 # Contents
 ## The Five Eyes
-### Hakluyt
+### [[Hakluyt-and-Company]]
 ### Eye Pyramid
 ### Charlemagne
 ## Appendices
