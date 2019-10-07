@@ -12,7 +12,10 @@ Hakluyt & Company is described as a "strategic intelligence and advisory firm". 
   
 It is perhaps fitting that such a profit-oriented association of intelligence gatherers choose the Hakluyt. For in addition to his education, influence, and experience in international matters, Hakluyt is also remembered to have himself worked, while English ambassador to France, in "making _diligent inquirie_ of such things as might yield any light unto our westerne discoveries in America."
   
-Hakluyt connections to the oil industry may be elucidated by a study of several incidents including one in 2001, where the Times of London wrote regarding allegations of spying on "Green" groups by Shell UK, which had engaged Hakluyt. Several associates of Hakluyt have connections to both British Petroleum (BP) and Shell UK.
+Hakluyt connections to the oil industry may be elucidated by a study of several incidents including one in 2001, where the Times of London wrote regarding allegations of spying on "Green" groups by Shell UK, which had engaged Hakluyt. Several associates of Hakluyt have connections to both British Petroleum (BP) and Shell UK.  
+  
+[[images/hakluyt-founders.jpg]]
+
 ### Notable Persons of Interest
 Although not listed on the company's website, these persons, linked to Hakluyt, feature more or less prominently in the area of our inquiry.  
 
@@ -21,10 +24,10 @@ Although not listed on the company's website, these persons, linked to Hakluyt, 
 ||Edward Baumgartner|Contractor|
 ||Peter Cazalet|Former Vice-President, BP, Founded Hakluyt with Christopher James in 1995, Retired from Hakluyt in 2000|
 ||Jonathan Clarke|US Representative|
-||Jeremy Connell|Attorny, diplomat, business development manager, returned from Hakluyt in 2000|
+||Jeremy Connell|Attorney, diplomat, business development manager, returned from Hakluyt in 2000|
 ||Keith Craig|Joined Hakluyt in 2000, marketing director, Managing Director in 2006|
 ||Sir Brian Cubbon|Hakluyt Founder, 1995, Former permanent Home Office secretary, Northern Ireland Office, 1987 candidate to head Secret Service, founding member of Hakluyt in 1995|
-||Sir Richard Dearlove|Advisor|
+||Sir Richard Dearlove|Adviser|
 ||Christopher Gent|Former CEO, Vodaphone; 2005 Hakluyt; Hakluyt Supervisor Board|
 ||Sir Paul Getty|Grandson of late American oil tycoon, John Paul Getty; 2002 Non-executive Director of Hakluyt|
 ||Stefan Halper|Adviser|
@@ -51,7 +54,7 @@ Although not listed on the company's website, these persons, linked to Hakluyt, 
 ||John Weston|Former Non-executive Director of Hakluyt, former British ambassador to NATO and the UN, joined Hakluyt in 2005; Hakluyt Supervisory Board|
 ||John Weston|2000-2001 Non-executive Director Hakluyt; Member Hakluyt Foundation; Hakluyt Supervisory Board|
 ||Christopher Wilkins|Former member Welsh Guards; businessman; 1995-6 Hakluyt|
-||Frank Wisner, Jr.|US Undersecretary of State for International Security Affairs, US Ambassador to India, the Phillipines, Egypt and Zambia, Vice-Chairman of AIG, Director of EOG Resources (formerly Enron Oil and Gas); 2005 Hakluyt; Supervisory Board|
+||Frank Wisner, Jr.|US Undersecretary of State for International Security Affairs, US Ambassador to India, the Philippines, Egypt and Zambia, Vice-Chairman of AIG, Director of EOG Resources (formerly Enron Oil and Gas); 2005 Hakluyt; Supervisory Board|
 ### Sources:  
 [Richard Hakluyt on Wikipedia](https://en.wikipedia.org/wiki/Richard_Halkuyt), wikipedia.org, retrieved 7 Oct 2019.  
 [Hakluyt Society](https://hakluyt.com), hakluyt.com, retrieved 7 Oct 2019.  
