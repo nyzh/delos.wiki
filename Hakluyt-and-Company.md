@@ -1,8 +1,8 @@
 What does the ancient surname have to do with 21st Century American comings and goings? Well, there is an association I will explore with you later that includes this name. But the backstory may be as interesting as the story. So, before we get to "Hakluyt & Company", advised by some particular individuals whose names will reappear in these pages frequently, and before we get to the scholarly "Hakluyt Society" of mid-19th Century origins, we will begin at the beginning.
-```
-"'Begin at the beginning,' the King said, gravely, 'and go on till you come to the end; then stop.'"
-Alice in Wonderland, by A. A. Milne
-```
+  
+"'Begin at the beginning,' the King said, gravely, 'and go on till you come to the end; then stop.'"  
+Alice in Wonderland, by A. A. Milne  
+  
 ## Richard Hakluyt
 It is perhaps difficult to underestimate the importance and influence of Richard Halkuyt. Of Welsh descent, Richard was norn in 1553 in Eyton, Herefordshire, the second of four sons. Though both his parents had died while he was still a child, through the sponsorship of professional associations to which his father had belonged, Richard received a Westminster School and Christ Church, Oxford education. Hakluyt published notable works in geography an obtained intimate knowledge and expertise in international affairs. Hakluyt championed the cause of English colonization and "ardently promoted the planting of the English race in the unsettled parts of North America." His argument for colonization rested on these tenets: to extend the new Protestant Christianity to the New World, create a basis for expansion of trade, and provide a source of raw materials.
 ## Hakluyt Society
@@ -19,13 +19,22 @@ Although not listed on the company's website, these persons, linked to Halkuyt, 
 ||||
 |---|---|---|
 ||Edward Baumgartner|Contractor|
+||Peter Cazalet|Former Vice-President, BP, Founded Hakluyt with Christopher James in 1995, Retired from Hakluyt in 2000|
 ||Jonathan Clarke|US Representative|
-||Brian Cubbon|Founder|
+||Jeremy Connell|Attorny, diplomat, business development manager, returned from Hakluyt in 2000|
+||Keith Craig|Joined Hakluyt in 2000, marketing director, Managing Director in 2006|
+||Sir Brian Cubbon|Hakluyt Founder, 1995, Former permanent Home Office secretary, Northern Ireland Office, 1987 candidate to head Secret Service, founding member of Hakluyt in 1995|
 ||Sir Richard Dearlove|Advisor|
+||Sir Paul Getty|Grandson of late American oil tycoon, John Paul Getty; 2002 Non-executive Director of Hakluyt|
 ||Stefan Halper|Advisor|
+||Sir Anthony Hammond|Paid legal advisor, Hakluyt|
 ||Luke Harding|Contractor|
-||Christopher James|Founder|
+||Mark Hubband|Journalist; 2006 joined Hakluyt|
+||Rupert Huxter|Secretary to Minister of Trade Peter Mandelson, under Tony Blair; Scientific councillor at British Embassy, Paris|
+||Christopher James|Founded Hakluyt, 1995; Formerly ran MI6 business relations;2006 retired as managing director, Hakluyt, joining International Advisory Board|
+||Earl Jellicoe|Head of committee to reform intelligence and security under Margaret Thatcher|
 ||George Jellicoe|Founder|
+||Michael Maclay|1997-2003, Hakluyt; Former special advisor to minister for foreign affairs under John Major; 2003 founded Montrose Associates|
 ||Fitzroy MacLean|Founder|
 ||Robin Renwick|British Ambassador to South Africa (1987-1991), British Ambassador to the United States (1991-1995), House of Lords Member (1997-)|
 ||Mike Reynolds|Founder|
