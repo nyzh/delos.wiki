@@ -28,6 +28,7 @@ Although not listed on the company's website, these persons, linked to Hakluyt, 
 ||Keith Craig|Joined Hakluyt in 2000, marketing director, Managing Director in 2006|
 ||Sir Brian Cubbon|Hakluyt Founder, 1995, Former permanent Home Office secretary, Northern Ireland Office, 1987 candidate to head Secret Service, founding member of Hakluyt in 1995|
 ||Sir Richard Dearlove|Adviser|
+|[[images/alexander-downer.png]]|Alexander Downer|2008 Hakluyt, Advisor|
 ||Christopher Gent|Former CEO, Vodaphone; 2005 Hakluyt; Hakluyt Supervisor Board|
 ||Sir Paul Getty|Grandson of late American oil tycoon, John Paul Getty; 2002 Non-executive Director of Hakluyt|
 ||Stefan Halper|Adviser|
@@ -65,4 +66,6 @@ Although not listed on the company's website, these persons, linked to Hakluyt, 
 [Hakluyt & Company Ltd on Wikispooks](https://wikispooks.com/wiki/Hakluyt_%26_Company_Ltd), wikispooks.com, retrieved 7 Oct 2019.  
 [Robin Renwick on Wikispooks](https://wikispooks.com/wiki/Robin_Renwick), wikispooks.com, retrieved 6 Oct 2019.  
 [Masters of the Great Game Turn to Business](http://archives.econ.utah.edu/archives/a-list/2002w34/msg00011.htm) Stephen Overell, Financial Times, 22 Mar 2000.  
-[EOG Resources on Wikipedia](https://en.wikipedia.org/wiki/EOG_Resources), wikipedia.com, retrieved 7 Oct 2019.
+[EOG Resources on Wikipedia](https://en.wikipedia.org/wiki/EOG_Resources), wikipedia.com, retrieved 7 Oct 2019.  
+[Downer Joings Eddington at Spy Company](https://www.smh.com.au/national/downer-joins-eddington-at-spy-company-20081014-506f.html), www.smh.com.au, retrieved 7 Oct 2019.  
+  
