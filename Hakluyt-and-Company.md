@@ -45,7 +45,7 @@ Although not listed on the company's website, these persons, linked to Hakluyt, 
 ||Fitzroy MacLean|1995 Hakluyt founder; Hakluyt Supervisory Board; Died 1997|
 ||Minoru Makihara|Former Chairman, Mitsubishi; 2004 Hakluyt International Advisory Board; Hakluyt Supervisory Board|
 ||William Purves|1968-1998 Chairman, HSBC Holdings; 1994-1997 Chairman Midland Bank; 1999 Hakluyt Foundation; 1999 Chairman, Hakluyt; Hakluyt Supervisory Board|
-|[[images/robin-renwick.jpg]]|Robin Renwick|British Ambassador to South Africa (1987-1991), British Ambassador to the United States (1991-1995), House of Lords Member (1997-);2000 Hakluyt Supervisory Board;RAND Europe;Open Europe|
+|[[images/robin-renwick.png]]|Robin Renwick|British Ambassador to South Africa (1987-1991), British Ambassador to the United States (1991-1995), House of Lords Member (1997-);2000 Hakluyt Supervisory Board;RAND Europe;Open Europe|
 ||Mike Reynolds|1995 Hakluyt founder; Former MI6 station head, Germany|
 ||Sir Ralph Robins|Chairman, Cable & Wireless; Chairman Rolls-Royce; 2002 Hakluyt Supervisory Board|
 ||Tom Rhodes||
