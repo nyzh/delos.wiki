@@ -64,4 +64,5 @@ Although not listed on the company's website, these persons, linked to Hakluyt, 
 [Hakluyt & Company Limited, Companies House](https://beta.companieshouse.gov.uk/company/07795291), companieshouse.gov.uk, retrieved 5 Oct 2019.  
 [Hakluyt & Company Ltd on Wikispooks](https://wikispooks.com/wiki/Hakluyt_%26_Company_Ltd), wikispooks.com, retrieved 7 Oct 2019.  
 [Robin Renwick on Wikispooks](https://wikispooks.com/wiki/Robin_Renwick), wikispooks.com, retrieved 6 Oct 2019.  
-[Masters of the Great Game Turn to Business](http://archives.econ.utah.edu/archives/a-list/2002w34/msg00011.htm) Stephen Overell, Financial Times, 22 Mar 2000.
+[Masters of the Great Game Turn to Business](http://archives.econ.utah.edu/archives/a-list/2002w34/msg00011.htm) Stephen Overell, Financial Times, 22 Mar 2000.  
+[EOG Resources on Wikipedia](https://en.wikipedia.org/wiki/EOG_Resources), wikipedia.com, retrieved 7 Oct 2019.
