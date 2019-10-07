@@ -41,6 +41,10 @@ Welcome to Delos! This library provides documents and analyses relating particul
 - The Team
 - The Report
 ###### "Impeachment"
+#### The "Persistence"
+##### Economic Improvement
+##### National Security in Peacetime
+##### Draining the "Swamp"
 ## Appendices
 ### [[Cast-of-Characters]]
 ### Timeline
