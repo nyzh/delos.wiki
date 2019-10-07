@@ -2,11 +2,14 @@ Welcome to Delos! This library provides a resource of documents and analyses rel
 
 # Contents
 ## The Five Eyes
+### Backstory
+#### WWII and the New World Order
 ### [[Hakluyt-and-Company]]
 ### Orbis Business Intelligence
 ## The Clinton Years
-### Watergate
-### Arkansas
+### Backstory
+#### Watergate
+#### Arkansas
 ### The Clinton Administration, 1993-2001
 ## The Bush Years
 ### Preston Bush
