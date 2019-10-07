@@ -22,7 +22,8 @@ Welcome to Delos! This library provides documents and analyses relating particul
 ##### Yale University
 #### George W. Bush
 ### The George W. Bush Administration, 2001-2009
-#### WMD
+#### 9-11
+#### Iraq
 ## The Obama Years
 ### Backstory
 #### Origins
