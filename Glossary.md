@@ -1,0 +1,16 @@
+||||
+|---|---|---|
+|AISE|Agenzia Informazioni e Sicurezza Esterna|External Information and Security Agency (Italy)|
+|CIA|Central Intelligence Agency|(US)|
+|CNAIPIC|Centro Nazionale Anticrimine Informatico per la Protezione delle Infrastructure Critiche|National Computer Crime Center for Critical Infrastructure Protection (Italy)|
+|DIA|Defense Intelligence Agency|(US)|
+|DNC|Democratic National Committee|(US)|
+|DNI|Director of National Intelligence|(US)|
+|FARA|Foreign Agent Registration Act|(US)|
+|FBI|Federal Bureau of Investigation|(US)|
+|FSB|Federalnaya Sluzhba Bezopasnosti|Federal Security Service (RU)|
+|GCCS|Global Center on Cooperative Security|Attended in May 2017 by Zainab Ahmad|
+|LCILP|London Centre of International Law Practice|Avinder Sambei, Co-Director|
+|NRO|National Reconnaissance Office|(US)|
+|NSA|National Security Agency|(US)|
+|RNC|Republican National Committee|(US)|
