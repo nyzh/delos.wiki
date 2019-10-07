@@ -1,55 +1,49 @@
 
 This library provides a resource of documents and analyses relating to particular national political events of the first quarter of the Twenty-First Century in the United States.  
-```  
-"Just as, when perfected,
-a human is the best of animals,
-so also when separated from law and justice,
-he is the worst of all."
-
-Aristotle  
-```  
-# Inspiration
+    
+"Just as, when perfected,  
+a human is the best of animals,  
+so also when separated from law and justice,  
+he is the worst of all."  
   
+Aristotle  
+# Inspiration
 This library takes its name from the island of Delos, which, to the ancient Greeks was the birthplace of the twins Apollo, god of the Sun and light, truth and poetry, and his twin sister, Artemis, the huntress, goddess of the wild, and the wilderness under the Moon, of sickness and of healing. According to Callimachus, in Delos the Twins were born of Zeus and Leto. Here we take appropriate inspiration from the birthplace of Democracy and its offspring, Liberty and Justice.  
   
-```
-"What time or when, O my soul,
-wilt thou sing of holy Delos, nurse of Apollo?
-Surely all the Cyclades
-most holy of the isles that lie in the sea,
-are goodly theme of song.
-But Delos would win the foremost guerdon from the Muses,
-since she it was that bathed Apollo,
-the lord of minstrels,
-and swaddled him,
-and was the first to accept him for a god."
-
-Callimachus, Hymn to Delos
-```
-Note: guerdon: _noun_ a reward or recompense
-
-# Dedication
+"What time or when, O my soul,  
+wilt thou sing of holy Delos, nurse of Apollo?  
+Surely all the Cyclades  
+most holy of the isles that lie in the sea,  
+are goodly theme of song.  
+But Delos would win the foremost guerdon from the Muses,  
+since she it was that bathed Apollo,  
+the lord of minstrels,  
+and swaddled him,  
+and was the first to accept him for a god."  
   
+Callimachus, Hymn to Delos  
+  
+Note: guerdon: _noun_ a reward or recompense
+# Dedication
 These pages are dedicated to Artemis the Huntress, Twin of Apollo, for as Artemis, they hunt to find truth in the wild and bring healing through exposing the truth to Apollo, the light of Day. The Avatar of this page is a _miko_, a priestess of the Shinto temple, dressed in red _hakama_ over a pure white _kosode_, armed with the _hama yumi_ bow which she bore in her ritualistic dance and in this spirit, signaled with her arrow shot the commencement of the sacred cleansing. May truth cleanse the hearts and minds of our people.  
 
 [[/images/miko.jpg]]  
-credit: Furela
-```
-"In the shadows of mountains
-and in the wind on mountain-tops
-She loves to take her bow,
-Her bow made all of silver,
-And shoot off her shafts of woe.
-The peaks of great mountains tremble.
-The forest in its darkness screams.
-The whole earth starts shaking even the sea, the sea-life.
-And when she has hung up this unstrung bow,
-When she has put away her arrows,
-She puts on over her flesh a beautiful dress.
+credit: Furela  
+  
+"In the shadows of mountains  
+and in the wind on mountain-tops  
+She loves to take her bow,  
+Her bow made all of silver,  
+And shoot off her shafts of woe.  
+The peaks of great mountains tremble.  
+The forest in its darkness screams.  
+The whole earth starts shaking even the sea, the sea-life.  
+And when she has hung up this unstrung bow,  
+When she has put away her arrows,  
+She puts on over her flesh a beautiful dress.  
 Then she begins the dances."  
-
-Homer, Hymn to Artemis
-```
+  
+Homer, Hymn to Artemis  
 ## Principles
 To this undertaking especially, but in every action generally, I believe these virtues are essential.  
   
