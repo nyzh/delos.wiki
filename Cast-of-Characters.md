@@ -14,7 +14,7 @@
 ### B
 |||
 |---|---|
-|[[james-a-baker.png]]|James A. Baker|
+|[[images/james-a-baker.png]]|James A. Baker|
 ||William Pelham Barr|
 ||Edward Baumgartner|
 ||Joseph Robinette Biden|
@@ -193,14 +193,14 @@
 |Vladislav Surkov|
 |Michael Sussmann|
 ### T
-||
-|---|
-|Strobe Talbott|
-|Anthony Trenga|
-|Vyacheslav Trubnikov|
-|Donald John Trump|
-|Evan Turgeon|
-|Azra Turk|
+|||
+|---|---|
+||Strobe Talbott|
+||Anthony Trenga|
+||Vyacheslav Trubnikov|
+||Donald John Trump|
+||Evan Turgeon|
+|[[images/azra-turk.png]]|Azra Turk|
 ### U
 ||
 |---|
