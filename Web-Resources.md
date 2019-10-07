@@ -9,10 +9,23 @@ https://www.legacy.com/obituaries/name/peter-cazalet-obituary?pid=192870327
 https://announcements.telegraph.co.uk/deaths/233210/cazalet  
 https://www.telegraph.co.uk/obituaries/2019/05/29/sir-peter-cazalet-genial-deputy-chairman-bp-led-negotiations/  
 https://wikispooks.com/wiki/Peter_Cazalet  
+#### Charlemagne/Eye Pyramid
+[Why Did Trump Wait So Long To Declassify?](https://meaninginhistory.blogspot.com/2019/05/why-did-trump-wait-so-long-to-declassify.html) 9 Jan 2017.  
+[Il piano del governo per spartirsi i vertici dei servizi segreti](https://rep.repubblica.it/pwa/generale/2019/05/14/news/il_piano_del_governo_per_spartirsi_i_vertici_dei_servizi_segreti-226295035/?refresh_ce) La Repubblica, 14-May-2019.  
 ### F
 ### Federal Bureau of Investigation, US (FBI)
-[FBI's Medal of Meritorious Achievement Prefetto Giovanni "Gianni" De Gennaro, Chief of the Italian National Police](https://archives.fbi.gov/archives/news/pressrel/press-releases/fbis-medal-of-meritorious-achievement) FBI Archives, 8-Dec-2006.
-
+[FBI's Medal of Meritorious Achievement Prefetto Giovanni "Gianni" De Gennaro, Chief of the Italian National Police](https://archives.fbi.gov/archives/news/pressrel/press-releases/fbis-medal-of-meritorious-achievement) FBI Archives, 8 Dec 2006.  
+[James A. Baker Appointed as FBI’s General Counsel](https://archives.fbi.gov/archives/news/pressrel/press-releases/james-a.-baker-appointed-as-fbis-general-counsel) FBI Archives, 15 Jan 2015.  
+[Statement by FBI Director James B. Comey on the Investigation of Secretary Hillary Clinton’s Use of a Personal E-Mail System](https://www.fbi.gov/news/pressrel/press-releases/statement-by-fbi-director-james-b-comey-on-the-investigation-of-secretary-hillary-clinton2019s-use-of-a-personal-e-mail-system), 5 Jul 2016.  
+[FBI reopens Clinton email investigation](https://www.washingtontimes.com/news/2016/oct/28/james-comey-fbi-director-reopens-clinton-email-inv/) The Washington Times, 28 Oct 2016.  
+[McCabe: 'I was fired because I opened a case against the president'](https://www.politico.com/story/2019/02/17/mccabe-fired-trump-fbi-1173596) Politico, 17-Feb-2019.  
+#### Lt. Gen. Michael Flynn
+[Flynn Sentencing Recommendations](https://commons.wikimedia.org/wiki/File:Flynn_Sentencing_Recommendation.pdf), Brandon Van Grack, Zainab N. Ahmad, Special Counsel's Office, U.S. Department of Justice, 
+[John Solomon: DIA has document completely exonerating Michael Flynn but REFUSES to release it](https://thenationalsentinel.com/2018/12/14/john-solomon-dia-has-document-completely-exonerating-michael-flynn-but-refuses-to-release-it/) The National Sentinal, 14-December-2018.  
+[Judge Slams Government Argument That Michael Flynn in 'Conconspirator' in Former Partner's Trial](https://saraacarter.com/judge-slams-government-argument-that-michael-flynn-is-coconspirator-in-former-partners-trial/) Sara Carter, 10-July-2019.
+#### Fusion GPS
+[Interview of Glenn Simpson Part 1](https://docs.house.gov/meetings/IG/IG00/20180118/106796/HMTG-115-IG00-20180118-SD001.pdf) House Permanent Select Committee on Intelligence, 8 Nov 2017.  
+[Interview of Glenn Simpson Part 2](https://docs.house.gov/meetings/IG/IG00/20180118/106796/HMTG-115-IG00-20180118-SD002.pdf) House Permanent Select Committee on Intelligence, 14 Nov 2017.  
 ### H
 #### Hakluyt, Hakluyt Society, Hakluyt and Company
 https://en.wikipedia.org/wiki/Richard_Hakluyt  
@@ -26,7 +39,16 @@ https://beta.companieshouse.gov.uk/company/07795291
 #### Mayfair
 https://www.standard.co.uk/news/london/mi6-a-death-in-china-and-the-very-secretive-mayfair-company-full-of-spooks-7603151.html  
 https://en.wikipedia.org/wiki/EOG_Resources  
+#### Joseph Mifsud
+[L’introvabile Mifsud? Nascosto a Roma](https://www.ilfoglio.it/cronache/2019/04/18/news/lintrovabile-mifsud-nascosto-a-roma-250313/) Il Foglio, 18-April-2019.
 ### P
+#### George Papadopoulos
+[Notice in Response to the Court's Order of April 1, 2019](https://www.documentcloud.org/documents/5805014-Notice-Other.html) US District Court for the District of Columbia, 8-April-2019.  
+[Did George Papadopoulos Just Prove the FBI Lied?](https://www.thepostemail.com/2019/05/11/did-george-papadopoulos-just-prove-the-fbi-lied/) Rondeau, Sharon, "The Post & Email", 11-May-2019.  
+[EXCLUSIVE: Cambridge Prof With CIA, MI6 Ties Met With Trump Adviser During Campaign, Beyond](https://dailycaller.com/2018/05/17/halper-trump-page-papadopoulos/) Chuck Ross, Daily Caller, 17 May 2019.  
+[So Who Was 'Azra Turk' Working For?](https://dailycaller.com/2019/05/03/azra-turk-cia-fbi-papadopoulos/) Chuck Ross, Daily Caller, 3 May 2019.  
+[Stefan Halper's 'Assistant' In Papadopoulos Spy Operation Has Been Outed](https://dailycaller.com/2019/05/02/stefan-halper-spygate-papadopoulos/) Chuck Ross, Daily Caller, 2 May 2019.  
+[NYT FBI Government Investigator Trump](https://www.nytimes.com/2019/05/02/us/politics/fbi-government-investigator-trump.html?action=click&module=Top%20Stories&pgtype=Homepage)  
 #### William Purves
 http://powerbase.info/index.php/William_Purves  
 ### R
