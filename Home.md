@@ -16,7 +16,7 @@ Welcome to Delos! This library provides documents and analyses relating particul
 #### Preston Bush
 #### George H. W. Bush
 #### George W. Bush
-### The Bush (43) Administration, 2001-2009
+### The George W. Bush Administration, 2001-2009
 ## The Obama Years
 ### Backstory
 #### Origins
