@@ -25,22 +25,33 @@ Although not listed on the company's website, these persons, linked to Halkuyt, 
 ||Keith Craig|Joined Hakluyt in 2000, marketing director, Managing Director in 2006|
 ||Sir Brian Cubbon|Hakluyt Founder, 1995, Former permanent Home Office secretary, Northern Ireland Office, 1987 candidate to head Secret Service, founding member of Hakluyt in 1995|
 ||Sir Richard Dearlove|Advisor|
+||Christopher Gent|Former CEO, Vodaphone; 2005 Hakluyt; Hakluyt Supervisor Board|
 ||Sir Paul Getty|Grandson of late American oil tycoon, John Paul Getty; 2002 Non-executive Director of Hakluyt|
 ||Stefan Halper|Advisor|
 ||Sir Anthony Hammond|Paid legal advisor, Hakluyt|
 ||Luke Harding|Contractor|
 ||Mark Hubband|Journalist; 2006 joined Hakluyt|
+||Peter Holmes|Former Shell Senior Managing Director and Chairman; 1997 Hakluyt; President Hakluyt Foundation; Hakluyt Supervisory Board|
 ||Rupert Huxter|Secretary to Minister of Trade Peter Mandelson, under Tony Blair; Scientific councillor at British Embassy, Paris|
+||Lord Peter Inge|Former Chief of Defence Staff; 1999 Hakluyt Foundation; Aegis Board of Directors; Hakluyt Supervisory Board|
 ||Christopher James|Founded Hakluyt, 1995; Formerly ran MI6 business relations;2006 retired as managing director, Hakluyt, joining International Advisory Board|
 ||Earl Jellicoe|Head of committee to reform intelligence and security under Margaret Thatcher|
 ||George Jellicoe|Founder|
+||Martin Kohlhaussen|Executive Director, Commerzbank; 2002 Hakluyt Supervisory Board|
 ||Michael Maclay|1997-2003, Hakluyt; Former special advisor to minister for foreign affairs under John Major; 2003 founded Montrose Associates|
-||Fitzroy MacLean|Founder|
-||Robin Renwick|British Ambassador to South Africa (1987-1991), British Ambassador to the United States (1991-1995), House of Lords Member (1997-)|
-||Mike Reynolds|Founder|
-||Lord Trotman|Former Board Member IBM, Ford, NYSE, 2002 President of Hakluyt, Died May 2005|
-||John Weston|Former Non-executive Director of Hakluyt, former British ambassador to NATO and the UN, joined Hakluyt in 2005|
-||Frank Wisner, Jr.|US Undersecretary of State for International Security Affairs, US Ambassador to India, the Phillipines, Egypt and Zambia, Vice-Chairman of AIG, Director of EOG Resources (formerly Enron Oil and Gas)|
+||Fitzroy MacLean|1995 Hakluyt founder; Hakluyt Supervisory Board; Died 1997|
+||Minoru Makihara|Former Chairman, Mitsubishi; 2004 Hakluyt International Advisory Board; Hakluyt Supervisory Board|
+||William Purves|1968-1998 Chairman, HSBC Holdings; 1994-1997 Chariman Midland Bank; 1999 Hakluyt Foundation; 1999 Chairman, Hakluyt; Hakluyt Supervisory Board|
+||Robin Renwick|British Ambassador to South Africa (1987-1991), British Ambassador to the United States (1991-1995), House of Lords Member (1997-);2000 Hakluyt Supervisory Board|
+||Mike Reynolds|1995 Hakluyt founder; Former MI6 station head, Germany|
+||Sir Ralph Robins|Chairman, Cable & Wireless; Chairman Rolls-Royce; 2002 Hakluyt Supervisory Board|
+||Tom Rhodes||
+||Elizabeth Smith|Hakluyt Supervisory Board until end of 2002|
+||Lord Trotman|Former Board Member IBM, Ford, NYSE, 2002 President of Hakluyt; Hakluyt Supervisory Board; Died May 2005|
+||John Weston|Former Non-executive Director of Hakluyt, former British ambassador to NATO and the UN, joined Hakluyt in 2005; Hakluyt Supervisory Board|
+||John Weston|2000-2001 Non-executive Director Hakluyt; Member Hakluyt Foundation; Hakluyt Supervisory Board|
+||Christopher Wilkins|Former member Welsh Guards; businessman; 1995-6 Hakluyt|
+||Frank Wisner, Jr.|US Undersecretary of State for International Security Affairs, US Ambassador to India, the Phillipines, Egypt and Zambia, Vice-Chairman of AIG, Director of EOG Resources (formerly Enron Oil and Gas); 2005 Hakluyt; Supervisory Board|
 ### Sources:  
 [Richard Hakluyt on Wikipedia](https://en.wikipedia.org/wiki/Richard_Halkuyt), wikipedia.org, retrieved 7 Oct 2019.  
 [Haklyt Society](https://hakluyt.com), hakluyt.com, retrieved 7 Oct 2019.  
