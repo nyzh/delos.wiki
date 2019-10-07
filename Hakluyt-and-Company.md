@@ -8,18 +8,30 @@ It is perhaps difficult to underestimate the importance and influence of Richard
 ## Hakluyt Society
 The Hakluty Society was founded in 1846. The Society "seeks to advance knowledge and education by the publication of scholarly editions of primary records of vogyages, travels and other geographical material." So, they indeed mirror the contributions of their namesake. The Society maintains a website at www.hakluyt.com. That the Society was founded three centuries after the birth of Halkuyt is a testimony to his enduring reputation.
 ## Hakluyt & Company
-Hakluyt & Company is described as a "strategic intelligence and advisory firm". It has been a "trading name" of Holdingham Group Limited since 2011. Public sources identify numerous key figures, directors, advisors, etc. Some of these persons are indicated on Halkuyt & Co's website, www.halkuytandco.com. Other persons of interest here are associated with Halkuyt publicly (Alexander Downer, Stefan Halper, for example) but are not identified on their website. Halkuyt was founded by former MI6 (British Secret Intelligence Service) officers. Hakluyt advertises a global presence and world-wide intelligence service experience. Hakluyt Cyber maintains a separate web domain, hakluytcyber.com, and advertises "expert advice for business leaders" in the area of cyber risk-management. 
+Hakluyt & Company is described as a "strategic intelligence and advisory firm". Founded in 1995, Hakluyt & Company has been a "trading name" of Holdingham Group Limited since 2011. Public sources identify numerous key figures, directors, advisors, etc. Some of these persons are indicated on Halkuyt & Co's website, www.halkuytandco.com. Other persons of interest here are associated with Halkuyt publicly (Alexander Downer, Stefan Halper, for example) but are not identified on their website. Halkuyt was founded by former MI6 (British Secret Intelligence Service) officers. Hakluyt advertises a global presence and world-wide intelligence service experience. As founder Christopher James described in 2000, "The idea was to do for industry what we had done for the government." Hakluyt Cyber maintains a separate web domain, hakluytcyber.com, and advertises "expert advice for business leaders" in the area of cyber risk-management. 
   
 It is perhaps fitting that such a profit-oriented association of intelligence gatherers choose the Halkuyt. For in addition to his education, influence, and experience in international matters, Halkuyt is also remembered to have himself worked, while English ambassador to France, in "making _diligent inquirie_ of such things as might yield any light unto our westerne discoveries in America."
+  
+Hakluyt connections to the oil industry may be elucidated by a study of several incidents including one in 2001, where the Times of London wrote regarding allegations of spying on "Green" groups by Shell UK, which had engaged Hakluyt. Several associates of Hakluyt have connections to both British Petroleum (BP) and Shell UK.
 ### Notable Persons of Interest
-Although not listed on the company's website, these persons, linked to Halkuyt, feature more or less prominently in the area of our inquiry.
+Although not listed on the company's website, these persons, linked to Halkuyt, feature more or less prominently in the area of our inquiry.  
+
 ||||
 |---|---|---|
 ||Edward Baumgartner|Contractor|
 ||Jonathan Clarke|US Representative|
+||Brian Cubbon|Founder|
 ||Sir Richard Dearlove|Advisor|
 ||Stefan Halper|Advisor|
 ||Luke Harding|Contractor|
+||Christopher James|Founder|
+||George Jellicoe|Founder|
+||Fitzroy MacLean|Founder|
+||Robin Renwick|British Ambassador to South Africa (1987-1991), British Ambassador to the United States (1991-1995), House of Lords Member (1997-)|
+||Mike Reynolds|Founder|
+||Lord Trotman|Former Board Member IBM, Ford, NYSE, 2002 President of Hakluyt, Died May 2005|
+||John Weston|Former Non-executive Director of Hakluyt, former British ambassador to NATO and the UN, joined Hakluyt in 2005|
+||Frank Wisner, Jr.|US Undersecretary of State for International Security Affairs, US Ambassador to India, the Phillipines, Egypt and Zambia, Vice-Chairman of AIG, Director of EOG Resources (formerly Enron Oil and Gas)|
 ### Sources:  
 [Richard Hakluyt on Wikipedia](https://en.wikipedia.org/wiki/Richard_Halkuyt), wikipedia.org, retrieved 7 Oct 2019.  
 [Haklyt Society](https://hakluyt.com), hakluyt.com, retrieved 7 Oct 2019.  
@@ -27,3 +39,6 @@ Although not listed on the company's website, these persons, linked to Halkuyt, 
 [Hakluyt Cyber Website](https://hakluytcyber.com), hakluytcyber.com, retrieved 7 Oct 2019.  
 [Hakluyt & Company on Wikipedia](https://en.wikipedia.org/wiki/Hakluyt_%26_Company), wikipedia.org, retrieved 7 Oct 2019.  
 [Hakluyt & Company Limited, Companies House](https://beta.companieshouse.gov.uk/company/07795291), companieshouse.gov.uk, retrieved 5 Oct 2019.  
+[Hakluyt & Company Ltd on Wikispooks](https://wikispooks.com/wiki/Hakluyt_%26_Company_Ltd), wikispooks.com, retrieved 7 Oct 2019.  
+[Robin Renwick on Wikispooks](https://wikispooks.com/wiki/Robin_Renwick), wikispooks.com, retrieved 6 Oct 2019.  
+[Masters of the Great Game Turn to Business](http://archives.econ.utah.edu/archives/a-list/2002w34/msg00011.htm) Stephen Overell, Financial Times, 22 Mar 2000.
