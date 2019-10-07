@@ -12,44 +12,48 @@
 ||Cheryl Atkinson|
 ||Rush Atkinson|
 ### B
-|||
-|---|---|
-|[[james-a-baker.png]]|James A. Baker|
-||William Pelham Barr|
-||Edward Baumgartner|
-||Joseph Robinette Biden|
-||William Binney|
-||Sidney Blumenthal|
-||John O. Brennan|
-||Natalia Budaeva|
-||Chris Burrows|
+||||
+|---|---|---|
+|[[images/james-a-baker.png]]|James A. Baker||
+||William Pelham Barr||
+||Edward Baumgartner|Hakluyt|
+||Joseph Robinette Biden||
+||William Binney||
+||Sidney Blumenthal||
+||John O. Brennan||
+||Natalia Budaeva||
+||Chris Burrows||
 ### C
-||
-|---|
-|Francesco Cappotto|
-|Sarah A. Carter|
-|Thomas Catan|
-|Alexandra Chalupa|
-|Vitaly Ivanovich Churkin|
-|James R. Clapper|
-|Jonathan Clarke|
-|Hillary Rodham Clinton|
-|William Jefferson Clinton|
-|Sam Clovis|
-|Michael Cohen|
-|James B. Comey|
-|Giuseppe Conte|
-|David Corn|
+||||
+|---|---|---|
+||Francesco Cappotto||
+||Sarah A. Carter||
+||Thomas Catan||
+||Peter Cazalet|Hakluyt|
+||Alexandra Chalupa||
+||Vitaly Ivanovich Churkin||
+||James R. Clapper||
+||Jonathan Clarke|Hakluyt|
+||Hillary Rodham Clinton||
+||William Jefferson Clinton||
+||Sam Clovis||
+||Michael Cohen||
+||James B. Comey||
+||Jeremy Connell|Hakluyt|
+||Giuseppe Conte||
+||David Corn||
+||Keith Craig|Hakluyt|
+||Sir Brian Cubbon|Hakluyt|
 ### D
-|||
-|---|---|
-||Sir Richard Dearlove|
-||Giovanni de Gennaro|
-||Ryan Dickey|
-|[[images/alexander-downer.png]]|Alexander Downer|
-||Michael Dreeben|
-||Igor Dveykin|
-||Scott Dworkin|
+||||
+|---|---|---|
+||Sir Richard Dearlove|MI6; Hakluyt|
+||Giovanni de Gennaro||
+||Ryan Dickey||
+|[[images/alexander-downer.png]]|Alexander Downer||
+||Michael Dreeben||
+||Igor Dveykin||
+||Scott Dworkin||
 ### E
 ||
 |---|
@@ -63,42 +67,53 @@
 |Kyle Freeny|
 |Peter Fritsch|
 ### G
-||
-|---|
-|Paolo Gentiloni|
-|Gino Germani|
-|Andrew Goldstein|
-|Glenn Greenwald|
-|Rudolph Giuliani|
-|Trey Gowdy|
+||||
+|---|---|---|
+||Christopher Gent|Hakluyt|
+||Paolo Gentiloni||
+||Gino Germani||
+||Sir Paul Getty|Hakluyt|
+||Andrew Goldstein||
+||Glenn Greenwald||
+||Rudolph Giuliani||
+||Trey Gowdy||
 ### H
-||
-|---|
-|Stefan Halper|
-|Luke Harding|
-|Gina Haspel|
-|Shawn Henry|
-|Catherine Herridge|
-|Eric Holder|
-|Lisa Holtyn|
-|Michael Horowitz|
+||||
+|---|---|---|
+||Stefan Halper|Hakluyt|
+||Sir Anthony Hammond|Hakluyt|
+||Luke Harding|Hakluyt|
+||Gina Haspel||
+||Shawn Henry||
+||Catherine Herridge||
+||Eric Holder||
+||Peter Homes|Hakluyt|
+||Lisa Holtyn||
+||Michael Horowitz||
+||Mark Hubband|Journalist; Hakluyt|
+||Rupert Huxter|Hakluyt|
 ### I
-||
-|---|
-|Michael Isakoff|
+||||
+|---|---|---|
+||Lord Peter Inge|Hakluyt|
+||Michael Isikoff||
 ### J
-||
-|---|
-|Mary Jacoby|
-|Larry Johnson|
+||||
+|---|---|---|
+||Mary Jacoby||
+||Christopher James|Hakluyt|
+||Earl Jellicoe|Hakluyt|
+||George Jellicoe|Hakluyt|
+||Larry Johnson||
 ### K
-||
-|---|
-|Kathleen A. Kavalec|
-|Robert Kelner|
-|Neil King Jr.|
-|Adam Kinzinger|
-|David Kramer|
+||||
+|---|---|---|
+||Kathleen A. Kavalec||
+||Robert Kelner||
+||Neil King Jr.||
+||Adam Kinzinger||
+||Martin Kohlhaussen|Hakluyt|
+||David Kramer||
 ### L
 ||
 |---|
@@ -193,14 +208,14 @@
 |Vladislav Surkov|
 |Michael Sussmann|
 ### T
-||
-|---|
-|Strobe Talbott|
-|Anthony Trenga|
-|Vyacheslav Trubnikov|
-|Donald John Trump|
-|Evan Turgeon|
-|Azra Turk|
+|||
+|---|---|
+||Strobe Talbott|
+||Anthony Trenga|
+||Vyacheslav Trubnikov|
+||Donald John Trump|
+||Evan Turgeon|
+|[[images/azra-turk.png]]|Azra Turk|
 ### U
 ||
 |---|
