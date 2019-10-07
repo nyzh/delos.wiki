@@ -4,10 +4,16 @@ Welcome to Delos! This library provides a resource of documents and analyses rel
 ### The Five Eyes
 #### [[Hakluyt-and-Company]]
 #### Orbis Business Intelligence
-### Intelligence Operations
-#### Crossfire Hurricane
+### "Spygate"-Related Intelligence Operations
 #### Eye Pyramid
-#### Charlemagne
+#### Operation Charlemagne
+#### Crossfire Hurricane
+##### Michael Flynn 
+##### George Papadopoulos
+##### Carter Page
+##### Trump Tower
+#### Mueller & Co.
+#### Impeachment Fiascos
 ### Appendices
 #### [[Cast-of-Characters]]
 #### Timeline
