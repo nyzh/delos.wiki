@@ -4,9 +4,12 @@ Welcome to Delos! This library provides documents and analyses relating particul
 ## The Five Eyes, 1941-Present
 ### Backstory
 #### WWII and the New World Order
-### [[Hakluyt-and-Company]], 1995-
-### Montrose Associates, 2003-
-### Orbis Business Intelligence, 2009-
+### The Greater Intelligencers
+#### [[Hakluyt-and-Company]], 1995-
+#### Montrose Associates, 2003-
+#### Orbis Business Intelligence, 2009-
+### The Lesser Intelligencers
+#### Fusion GPS
 ## The Clinton Years
 ### Backstory
 #### Watergate
@@ -41,7 +44,12 @@ Welcome to Delos! This library provides documents and analyses relating particul
 ###### Mueller & Co.
 - The Team
 - The Report
+###### Ukraine
 ###### "Impeachment"
+#### The Collaborators
+##### The Main-Stream Media
+##### The Democrat Party
+##### The "Never Trumpers"
 #### The "Persistence"
 ##### Economic Improvement
 ##### National Security in Peacetime
