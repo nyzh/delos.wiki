@@ -26,17 +26,20 @@ Welcome to Delos! This library provides documents and analyses relating particul
 ### Backstory
 #### The Trump Organization
 #### The 2016 Presidential Campaign
-### The Resistance
-#### "Spygate"
-##### Eye Pyramid
-##### Operation Charlemagne
-##### Crossfire Hurricane
-###### Michael Flynn 
-###### George Papadopoulos
-###### Carter Page
-###### Trump Tower
-##### Mueller & Co.
-##### "Impeachment"
+### The Trump Administration, 2017-Present 
+#### The Resistance
+##### "Spygate"
+###### Eye Pyramid
+###### Operation Charlemagne
+###### Crossfire Hurricane
+- Michael Flynn 
+- George Papadopoulos
+- Carter Page
+- Trump Tower
+###### Mueller & Co.
+- The Team
+- The Report
+###### "Impeachment"
 ## Appendices
 ### [[Cast-of-Characters]]
 ### Timeline
