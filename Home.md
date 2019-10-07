@@ -6,7 +6,7 @@ Welcome to Delos! This library provides documents and analyses relating particul
 #### WWII and the New World Order
 ### [[Hakluyt-and-Company]], 1995-
 ### Montrose Associates, 2003-
-### Orbis Business Intelligence
+### Orbis Business Intelligence, 2009-
 ## The Clinton Years
 ### Backstory
 #### Watergate
@@ -36,6 +36,7 @@ Welcome to Delos! This library provides documents and analyses relating particul
 - Michael Flynn 
 - George Papadopoulos
 - Carter Page
+- Paul Manfort
 - Trump Tower
 ###### Mueller & Co.
 - The Team
