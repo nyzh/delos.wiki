@@ -8,7 +8,7 @@
 ||Dimitri Alperovitch|
 ||Trisha Anderson|
 ||Greg Andres|
-||Julian Assange|
+|[[images/julian-assange.png]]|Julian Assange|
 ||Cheryl Atkinson|
 ||Rush Atkinson|
 ### B
