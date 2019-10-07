@@ -19,13 +19,17 @@ Welcome to Delos! This library provides documents and analyses relating particul
 ### Backstory
 #### Preston Bush
 #### George H. W. Bush
+##### Yale University
 #### George W. Bush
 ### The George W. Bush Administration, 2001-2009
+#### WMD
 ## The Obama Years
 ### Backstory
 #### Origins
 #### Harvard
 ### The Obama Administration, 2009-2017
+#### The Iran Deal
+#### Uranium One
 ## The Trump Years
 ### Backstory
 #### The Trump Organization
