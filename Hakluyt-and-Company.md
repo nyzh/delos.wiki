@@ -1,20 +1,20 @@
-What does the ancient surname have to do with 21st Century American comings and goings? Well, there is an association I will explore with you later that includes this name. But the backstory may be as interesting as the story. So, before we get to "Hakluyt & Company", advised by some particular individuals whose names will reappear in these pages frequently, and before we get to the scholarly "Hakluyt Society" of mid-19th Century origins, we will begin at the beginning.
+What does the ancient surname have to do with 21st Century American comings and goings? Here, the backstory may be as interesting as the story. So, before we get to "Hakluyt & Company", advised individuals whose names will reappear in these pages frequently, and before we get to the scholarly "Hakluyt Society" of mid-19th Century origins, we will begin at the beginning.
   
 "'Begin at the beginning,' the King said, gravely, 'and go on till you come to the end; then stop.'"  
 Alice in Wonderland, by A. A. Milne  
   
 ## Richard Hakluyt
-It is perhaps difficult to underestimate the importance and influence of Richard Halkuyt. Of Welsh descent, Richard was norn in 1553 in Eyton, Herefordshire, the second of four sons. Though both his parents had died while he was still a child, through the sponsorship of professional associations to which his father had belonged, Richard received a Westminster School and Christ Church, Oxford education. Hakluyt published notable works in geography an obtained intimate knowledge and expertise in international affairs. Hakluyt championed the cause of English colonization and "ardently promoted the planting of the English race in the unsettled parts of North America." His argument for colonization rested on these tenets: to extend the new Protestant Christianity to the New World, create a basis for expansion of trade, and provide a source of raw materials.
+It is perhaps difficult to underestimate the importance and influence of Richard Hakluyt. Of Welsh descent, Richard was born in 1553 in Eyton, Herefordshire, the second of four sons. Though both his parents had died while he was still a child, through the sponsorship of professional associations to which his father had belonged, Richard received a Westminster School and Christ Church, Oxford education. Hakluyt published notable works in geography an obtained intimate knowledge and expertise in international affairs. Hakluyt championed the cause of English colonization and "ardently promoted the planting of the English race in the unsettled parts of North America." His argument for colonization rested on these tenets: to extend the new Protestant Christianity to the New World, create a basis for expansion of trade, and provide a source of raw materials.
 ## Hakluyt Society
-The Hakluty Society was founded in 1846. The Society "seeks to advance knowledge and education by the publication of scholarly editions of primary records of vogyages, travels and other geographical material." So, they indeed mirror the contributions of their namesake. The Society maintains a website at www.hakluyt.com. That the Society was founded three centuries after the birth of Halkuyt is a testimony to his enduring reputation.
+The Hakluyt Society was founded in 1846. The Society "seeks to advance knowledge and education by the publication of scholarly editions of primary records of voyages, travels and other geographical material." So, they indeed mirror the contributions of their namesake. The Society maintains a website at www.hakluyt.com. That the Society was founded three centuries after the birth of Hakluyt is a testimony to his enduring reputation.
 ## Hakluyt & Company
-Hakluyt & Company is described as a "strategic intelligence and advisory firm". Founded in 1995, Hakluyt & Company has been a "trading name" of Holdingham Group Limited since 2011. Public sources identify numerous key figures, directors, advisors, etc. Some of these persons are indicated on Halkuyt & Co's website, www.halkuytandco.com. Other persons of interest here are associated with Halkuyt publicly (Alexander Downer, Stefan Halper, for example) but are not identified on their website. Halkuyt was founded by former MI6 (British Secret Intelligence Service) officers. Hakluyt advertises a global presence and world-wide intelligence service experience. As founder Christopher James described in 2000, "The idea was to do for industry what we had done for the government." Hakluyt Cyber maintains a separate web domain, hakluytcyber.com, and advertises "expert advice for business leaders" in the area of cyber risk-management. 
+Hakluyt & Company is described as a "strategic intelligence and advisory firm". Founded in 1995, Hakluyt & Company has been a "trading name" of Holdingham Group Limited since 2011. Public sources identify numerous key figures, directors, advisers, etc. Some of these persons are indicated on Hakluyt & Co's website, www.halkuytandco.com. Other persons of interest here are associated with Hakluyt publicly (Alexander Downer, Stefan Halper, for example) but are not identified on their website. Hakluyt was founded by former MI6 (British Secret Intelligence Service) officers. Hakluyt advertises a global presence and world-wide intelligence service experience. As founder Christopher James described in 2000, "The idea was to do for industry what we had done for the government." Hakluyt Cyber maintains a separate web domain, hakluytcyber.com, and advertises "expert advice for business leaders" in the area of cyber risk-management. 
   
-It is perhaps fitting that such a profit-oriented association of intelligence gatherers choose the Halkuyt. For in addition to his education, influence, and experience in international matters, Halkuyt is also remembered to have himself worked, while English ambassador to France, in "making _diligent inquirie_ of such things as might yield any light unto our westerne discoveries in America."
+It is perhaps fitting that such a profit-oriented association of intelligence gatherers choose the Hakluyt. For in addition to his education, influence, and experience in international matters, Hakluyt is also remembered to have himself worked, while English ambassador to France, in "making _diligent inquirie_ of such things as might yield any light unto our westerne discoveries in America."
   
 Hakluyt connections to the oil industry may be elucidated by a study of several incidents including one in 2001, where the Times of London wrote regarding allegations of spying on "Green" groups by Shell UK, which had engaged Hakluyt. Several associates of Hakluyt have connections to both British Petroleum (BP) and Shell UK.
 ### Notable Persons of Interest
-Although not listed on the company's website, these persons, linked to Halkuyt, feature more or less prominently in the area of our inquiry.  
+Although not listed on the company's website, these persons, linked to Hakluyt, feature more or less prominently in the area of our inquiry.  
 
 ||||
 |---|---|---|
@@ -27,8 +27,8 @@ Although not listed on the company's website, these persons, linked to Halkuyt, 
 ||Sir Richard Dearlove|Advisor|
 ||Christopher Gent|Former CEO, Vodaphone; 2005 Hakluyt; Hakluyt Supervisor Board|
 ||Sir Paul Getty|Grandson of late American oil tycoon, John Paul Getty; 2002 Non-executive Director of Hakluyt|
-||Stefan Halper|Advisor|
-||Sir Anthony Hammond|Paid legal advisor, Hakluyt|
+||Stefan Halper|Adviser|
+||Sir Anthony Hammond|Paid legal adviser, Hakluyt|
 ||Luke Harding|Contractor|
 ||Mark Hubband|Journalist; 2006 joined Hakluyt|
 ||Peter Holmes|Former Shell Senior Managing Director and Chairman; 1997 Hakluyt; President Hakluyt Foundation; Hakluyt Supervisory Board|
@@ -38,10 +38,10 @@ Although not listed on the company's website, these persons, linked to Halkuyt, 
 ||Earl Jellicoe|Head of committee to reform intelligence and security under Margaret Thatcher|
 ||George Jellicoe|Founder|
 ||Martin Kohlhaussen|Executive Director, Commerzbank; 2002 Hakluyt Supervisory Board|
-||Michael Maclay|1997-2003, Hakluyt; Former special advisor to minister for foreign affairs under John Major; 2003 founded Montrose Associates|
+||Michael Maclay|1997-2003, Hakluyt; Former special adviser to minister for foreign affairs under John Major; 2003 founded Montrose Associates|
 ||Fitzroy MacLean|1995 Hakluyt founder; Hakluyt Supervisory Board; Died 1997|
 ||Minoru Makihara|Former Chairman, Mitsubishi; 2004 Hakluyt International Advisory Board; Hakluyt Supervisory Board|
-||William Purves|1968-1998 Chairman, HSBC Holdings; 1994-1997 Chariman Midland Bank; 1999 Hakluyt Foundation; 1999 Chairman, Hakluyt; Hakluyt Supervisory Board|
+||William Purves|1968-1998 Chairman, HSBC Holdings; 1994-1997 Chairman Midland Bank; 1999 Hakluyt Foundation; 1999 Chairman, Hakluyt; Hakluyt Supervisory Board|
 ||Robin Renwick|British Ambassador to South Africa (1987-1991), British Ambassador to the United States (1991-1995), House of Lords Member (1997-);2000 Hakluyt Supervisory Board|
 ||Mike Reynolds|1995 Hakluyt founder; Former MI6 station head, Germany|
 ||Sir Ralph Robins|Chairman, Cable & Wireless; Chairman Rolls-Royce; 2002 Hakluyt Supervisory Board|
@@ -54,7 +54,7 @@ Although not listed on the company's website, these persons, linked to Halkuyt, 
 ||Frank Wisner, Jr.|US Undersecretary of State for International Security Affairs, US Ambassador to India, the Phillipines, Egypt and Zambia, Vice-Chairman of AIG, Director of EOG Resources (formerly Enron Oil and Gas); 2005 Hakluyt; Supervisory Board|
 ### Sources:  
 [Richard Hakluyt on Wikipedia](https://en.wikipedia.org/wiki/Richard_Halkuyt), wikipedia.org, retrieved 7 Oct 2019.  
-[Haklyt Society](https://hakluyt.com), hakluyt.com, retrieved 7 Oct 2019.  
+[Hakluyt Society](https://hakluyt.com), hakluyt.com, retrieved 7 Oct 2019.  
 [Hakluyt & Company Website](https://hakluytandco.com), hakluytandco.com, retrieved 7 Oct 2019.  
 [Hakluyt Cyber Website](https://hakluytcyber.com), hakluytcyber.com, retrieved 7 Oct 2019.  
 [Hakluyt & Company on Wikipedia](https://en.wikipedia.org/wiki/Hakluyt_%26_Company), wikipedia.org, retrieved 7 Oct 2019.  
