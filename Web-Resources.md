@@ -20,7 +20,8 @@ https://wikispooks.com/wiki/Peter_Cazalet
 [FBI reopens Clinton email investigation](https://www.washingtontimes.com/news/2016/oct/28/james-comey-fbi-director-reopens-clinton-email-inv/) The Washington Times, 28 Oct 2016.  
 [McCabe: 'I was fired because I opened a case against the president'](https://www.politico.com/story/2019/02/17/mccabe-fired-trump-fbi-1173596) Politico, 17-Feb-2019.  
 #### Lt. Gen. Michael Flynn
-[Flynn Sentencing Recommendations](https://commons.wikimedia.org/wiki/File:Flynn_Sentencing_Recommendation.pdf), Brandon Van Grack, Zainab N. Ahmad, Special Counsel's Office, U.S. Department of Justice, 
+[Flynn Sentencing Recommendations](https://commons.wikimedia.org/wiki/File:Flynn_Sentencing_Recommendation.pdf), Brandon Van Grack, Zainab N. Ahmad, Special Counsel's Office, U.S. Department of Justice  
+[Flynn Addendum to Recommendations](https://commons.wikimedia.org/wiki/File:Flynn_Addendum_to_Sentencing_Recommendation.pdf) Brandon Van Grack, Zainab N. Ahmad, Special Counsel's Office, U.S. Department of Justice  
 [John Solomon: DIA has document completely exonerating Michael Flynn but REFUSES to release it](https://thenationalsentinel.com/2018/12/14/john-solomon-dia-has-document-completely-exonerating-michael-flynn-but-refuses-to-release-it/) The National Sentinal, 14-December-2018.  
 [Judge Slams Government Argument That Michael Flynn in 'Conconspirator' in Former Partner's Trial](https://saraacarter.com/judge-slams-government-argument-that-michael-flynn-is-coconspirator-in-former-partners-trial/) Sara Carter, 10-July-2019.
 #### Fusion GPS
