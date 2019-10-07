@@ -80,7 +80,7 @@
 ### H
 ||||
 |---|---|---|
-||Stefan Halper|Hakluyt|
+|[[images/stefan-halper.png]]|Stefan Halper|Hakluyt|
 ||Sir Anthony Hammond|Hakluyt|
 ||Luke Harding|Hakluyt|
 ||Gina Haspel||
