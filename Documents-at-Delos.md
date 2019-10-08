@@ -8,7 +8,7 @@
   
 [Kathleen A. Kavalec Written Interview Notes with Christopher Steele](docs/Kavalec-USDoS-C06751858.pdf), UNCLASSIFIED US Dept of State, Case No F-2018-04736 Doc No C06751858, 6 May 2019.  
 
-[SecureWorks Threat Group-4127 Targets Hillary Clinton Presidential Campaign](docs/Threat.Group-4127.Targets.Hillary.Clinton.Presidential.Campaign.-.Dell.Secureworks.pdf) SecureWorks Counter Thread Unit Thread Intelligence, 16 Jun 2016.  
+[SecureWorks Threat Group-4127 Targets Hillary Clinton Presidential Campaign](docs/Threat.Group-4127.Targets.Hillary.Clinton.Presidential.Campaign.-.Dell.Secureworks.pdf) SecureWorks Counter Threat Unit Threat Intelligence, 16 Jun 2016.  
   
 [Yuriy Sevruk Meeting Memo 6 Apr 2019](docs/427616178-Ukraine-PGO-Memo-Translation.pdf), scribd.com by John Solomon, 26 Sep 2019.
 
