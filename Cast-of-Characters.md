@@ -5,7 +5,7 @@
 ||Yaacov Abelbaum|
 |[[images/zainab-ahmad.png]]|Zainab N. Ahmad|
 ||Rinat Akhmetshin|
-||Dimitri Alperovitch|
+|[[images/dmitri-alperovitch.png]]|Dimitri Alperovitch|
 ||Trisha Anderson|
 ||Greg Andres|
 |[[images/julian-assange.png]]|Julian Assange|
