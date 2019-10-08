@@ -57,6 +57,7 @@ https://wikispooks.com/wiki/Robin_Renwick
 ### U
 #### Ukraine
 https://www.redstate.com/elizabeth-vaughn/2019/09/27/newly-obtained-documents-burismas-legal-team-state-dept-ukrainian-government-torpedo-joe-bidens-story/  
+https://thehill.com/opinion/campaign/463307-solomon-these-once-secret-memos-cast-doubt-on-joe-bidens-ukraine-story  
 ### W
 ### Wisner
 https://wikispooks.com/wiki/Frank_Wisner  
