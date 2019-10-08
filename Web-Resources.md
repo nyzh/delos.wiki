@@ -54,6 +54,9 @@ http://powerbase.info/index.php/William_Purves
 ### R
 #### Robin Renwick
 https://wikispooks.com/wiki/Robin_Renwick  
+### S
+#### "Spygate" - Timeline
+https://docs.google.com/spreadsheets/d/1JOdacaSPRccFxVTth38aXU8mWcxhk76lJuGrxYeJ7AU/edit#gid=1015576364  
 ### U
 #### Ukraine
 https://www.redstate.com/elizabeth-vaughn/2019/09/27/newly-obtained-documents-burismas-legal-team-state-dept-ukrainian-government-torpedo-joe-bidens-story/  
