@@ -12,6 +12,8 @@ https://wikispooks.com/wiki/Peter_Cazalet
 #### Charlemagne/Eye Pyramid
 [Why Did Trump Wait So Long To Declassify?](https://meaninginhistory.blogspot.com/2019/05/why-did-trump-wait-so-long-to-declassify.html) 9 Jan 2017.  
 [Il piano del governo per spartirsi i vertici dei servizi segreti](https://rep.repubblica.it/pwa/generale/2019/05/14/news/il_piano_del_governo_per_spartirsi_i_vertici_dei_servizi_segreti-226295035/?refresh_ce) La Repubblica, 14-May-2019.  
+#### Crowdstrike
+https://www.voanews.com/usa/cyber-firm-rewrites-part-disputed-russian-hacking-report  
 ### F
 ### Federal Bureau of Investigation, US (FBI)
 [FBI's Medal of Meritorious Achievement Prefetto Giovanni "Gianni" De Gennaro, Chief of the Italian National Police](https://archives.fbi.gov/archives/news/pressrel/press-releases/fbis-medal-of-meritorious-achievement) FBI Archives, 8 Dec 2006.  
@@ -58,7 +60,10 @@ https://wikispooks.com/wiki/Robin_Renwick
 http://stateofthenation2012.com/?p=125605  https://fullspectrumdominoes.wordpress.com/2019/07/22/the-butowsky-bombshell/  
 ### S
 #### SecureWorks
+https://thebaffler.com/salvos/from-russia-with-panic-levine  
 https://github.com/aptnotes/data/issues/58  
+https://www.secureworks.com/research/threat-group-4127-targets-hillary-clinton-presidential-campaign  
+https://www.secureworks.com/research/threat-group-4127-targets-google-accounts  
 #### "Spygate" - Timeline
 https://docs.google.com/spreadsheets/d/1JOdacaSPRccFxVTth38aXU8mWcxhk76lJuGrxYeJ7AU/edit#gid=1015576364  
 ### U
