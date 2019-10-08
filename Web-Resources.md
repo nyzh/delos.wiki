@@ -54,6 +54,9 @@ http://powerbase.info/index.php/William_Purves
 ### R
 #### Robin Renwick
 https://wikispooks.com/wiki/Robin_Renwick  
+### U
+#### Ukraine
+https://www.redstate.com/elizabeth-vaughn/2019/09/27/newly-obtained-documents-burismas-legal-team-state-dept-ukrainian-government-torpedo-joe-bidens-story/  
 ### W
 ### Wisner
 https://wikispooks.com/wiki/Frank_Wisner  
