@@ -57,6 +57,8 @@ https://wikispooks.com/wiki/Robin_Renwick
 #### Seth Rich
 http://stateofthenation2012.com/?p=125605  https://fullspectrumdominoes.wordpress.com/2019/07/22/the-butowsky-bombshell/  
 ### S
+#### SecureWorks
+https://github.com/aptnotes/data/issues/58  
 #### "Spygate" - Timeline
 https://docs.google.com/spreadsheets/d/1JOdacaSPRccFxVTth38aXU8mWcxhk76lJuGrxYeJ7AU/edit#gid=1015576364  
 ### U
