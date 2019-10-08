@@ -1,6 +1,10 @@
 [Edward Butowsky Complaint in re Seth Rich, Wikileaks, Julian Assange, Ellen Ratner](docs/417578836-Butowsky-Complaint.pdf), US District Court Eastern District of Texas, Sherman Division, Case No 4:19-cv-00180-ALM-KPJ Document 61-1 Filed 07/15/19, scribd.com by The Conservative Treehouse, 15 Jul 2019.  
   
-[In re: Michael Flynn Doc 85 Flynn 302s](docs/412589985-Flynn-Doc-85.pdf) US Federal Bureau of Investigation Case 1:17-cr-00232-EGS Document 85 Filed 06/06/19, scribd.com by Roscoe B Davis, 6 Jun 2019.    
+[In re: Michael Flynn, FBI 302](docs/412589985-Flynn-Doc-85.pdf) US Federal Bureau of Investigation Case 1:17-cr-00232-EGS Document 85 Filed 06/06/19, scribd.com by Roscoe B Davis, 6 Jun 2019.   
+  
+[In re: Michael Flynn, Sentencing Recommendations Memo](docs/Flynn-Sentencing-Recommendation.pdf) US District Court for the District of Columbia, Case 1:17-cr-00232-EGS Document 46 Filed 12/04/18, documentcloud.org, retrieved 8 Oct 2019.  
+  
+[In re: Michael Flynn, Brief in Support of Motion to Compel Brady Material and Order to Show Cause](docs/423830982-US-v-Flynn-Brief-in-Support-of-Motion-to-Compel-Brady-Material-and-Order-to-Show-Cause.pdf)  US District Court for the District of Columbia, Case 1:17-cr-00232-EGS Document 109 Filed 08/30/19, scribd.com by Techno Fog, 30 Aug 2019.  
   
 [Kathleen A. Kavalec Written Interview Notes with Christopher Steele](docs/Kavalec-USDoS-C06751858.pdf), UNCLASSIFIED US Dept of State, Case No F-2018-04736 Doc No C06751858, 6 May 2019.  
 
