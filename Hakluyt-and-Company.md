@@ -74,5 +74,7 @@ Although not listed on the company's website, these persons, linked to Hakluyt, 
 [Robin Renwick on Wikispooks](https://wikispooks.com/wiki/Robin_Renwick), wikispooks.com, retrieved 6 Oct 2019.  
 [Masters of the Great Game Turn to Business](http://archives.econ.utah.edu/archives/a-list/2002w34/msg00011.htm) Stephen Overell, Financial Times, 22 Mar 2000.  
 [EOG Resources on Wikipedia](https://en.wikipedia.org/wiki/EOG_Resources), wikipedia.com, retrieved 7 Oct 2019.  
-[Downer Joings Eddington at Spy Company](https://www.smh.com.au/national/downer-joins-eddington-at-spy-company-20081014-506f.html), www.smh.com.au, retrieved 7 Oct 2019.  
+[Downer Joings Eddington at Spy Company](https://www.smh.com.au/national/downer-joins-eddington-at-spy-company-20081014-506f.html), www.smh.com.au, retrieved 7 Oct 2019. 
+[In re: Hakluyt](https://twitter.com/johnwhuber/status/994010728251187202?lang=en), "Undercover Huber", Twitter, 8 May 2018.
+  
   
