@@ -186,7 +186,7 @@
 ||Susan Rice||
 ||Stephen Roh||
 ||Rod Rosenstein||
-||James Rybicki||
+||James E. Rybicki||
 ### S
 ||
 |---|
