@@ -102,7 +102,7 @@
 ||||
 |---|---|---|
 ||Mary Jacoby||
-||Christopher James|Hakluyt|
+|[[images/christopher-james.png]]|Christopher James|Hakluyt|
 ||Earl Jellicoe|Hakluyt|
 ||George Jellicoe|Hakluyt|
 ||Larry Johnson||
