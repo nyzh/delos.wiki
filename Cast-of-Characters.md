@@ -109,7 +109,7 @@
 ### K
 ||||
 |---|---|---|
-||Kathleen A. Kavalec||
+|[[images/kathleen-kavalec.png]]|Kathleen A. Kavalec||
 ||Robert Kelner||
 ||Neil King Jr.||
 ||Adam Kinzinger||
@@ -188,28 +188,28 @@
 ||Rod Rosenstein||
 ||James E. Rybicki||
 ### S
-||
-|---|
-|Arvinder Sambei|
-|Igor Sechin|
-|Jeff Sessions|
-|Adam Schiff|
-|Benjamin Schmidt|
-|Steven Schrage|
-|Begona Corina Segurola|
-|Adam Shaw|
-|Cody Shearer|
-|Glenn R. Simpson|
-|Ben Smith|
-|Claire Smith|
-|John Solomon|
-|Christopher Steele|
-|Roger Stone|
-|Peter Strzok|
-|Cass Sunstein|
-|Emmett Sullivan|
-|Vladislav Surkov|
-|Michael Sussmann|
+||||
+|---|---|---|
+|[[images/arvinder-sambei.png]]|Arvinder Sambei||
+||Igor Sechin||
+||Jeff Sessions||
+||Adam Schiff||
+||Benjamin Schmidt||
+||Steven Schrage||
+||Begona Corina Segurola||
+||Adam Shaw||
+||Cody Shearer||
+||Glenn R. Simpson||
+||Ben Smith||
+||Claire Smith||
+||John Solomon||
+||Christopher Steele||
+||Roger Stone||
+||Peter Strzok||
+||Cass Sunstein||
+||Emmett Sullivan||
+||Vladislav Surkov||
+||Michael Sussmann||
 ### T
 ||||
 |---|---|---|
