@@ -60,6 +60,7 @@ https://docs.house.gov/meetings/IG/IG00/20180322/108023/HRPT-115-1_1-p1-U3.pdf
 [So Who Was 'Azra Turk' Working For?](https://dailycaller.com/2019/05/03/azra-turk-cia-fbi-papadopoulos/) Chuck Ross, Daily Caller, 3 May 2019.  
 [Stefan Halper's 'Assistant' In Papadopoulos Spy Operation Has Been Outed](https://dailycaller.com/2019/05/02/stefan-halper-spygate-papadopoulos/) Chuck Ross, Daily Caller, 2 May 2019.  
 [NYT FBI Government Investigator Trump](https://www.nytimes.com/2019/05/02/us/politics/fbi-government-investigator-trump.html?action=click&module=Top%20Stories&pgtype=Homepage)  
+https://turcopolier.typepad.com/sic_semper_tyrannis/2019/04/muellers-lies-about-george-papadopolous-by-larry-c-johnson.html  
 #### William Purves
 http://powerbase.info/index.php/William_Purves  
 ### R
