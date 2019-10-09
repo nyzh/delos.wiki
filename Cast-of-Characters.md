@@ -185,8 +185,8 @@
 ||Brian Richardson||
 ||Susan Rice||
 ||Stephen Roh||
-||Rod Rosenstein||
-||James E. Rybicki||
+|[[images/rod-rosenstein.png]]|Rod Rosenstein||
+|[[images/james-rybicki.png]]|James E. Rybicki||
 ### S
 ||||
 |---|---|---|
