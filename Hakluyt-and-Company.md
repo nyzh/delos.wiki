@@ -18,9 +18,9 @@ Hakluyt connections to the oil industry may be elucidated by a study of several 
   
 ### Links of Interest
   
-George Papadopoulos, in his book, "Deep State Target", connects both Alexendar Downer and Stefan Halper with Hakluyt & Co.. In Chapter 6, "The Devil Down Under", Papadopoulos relates, "He [Downer] tells me he’s connected to a British security firm called Hakluyt. He boasts about being a board member and that the firm has a great presence in London and close ties to the Obama administration." In Chapter 8, "The Halper Set-Up", we read, "I [Papapdopoulos] learn that Halper is also connected to Hakluyt—the same intelligence shop that Downer, claiming he was a board member, bragged to me about."  
+George Papadopoulos, in his book, "Deep State Target", connects both Alexendar Downer and Stefan Halper with Hakluyt & Co.. In Chapter 6, "The Devil Down Under", Papadopoulos relates, "He [Downer] tells me he’s connected to a British security firm called Hakluyt. He boasts about being a board member and that the firm has a great presence in London and close ties to the Obama administration." As of this writing, wikipedia.com also notes that Downer was an "Adviser" to Hakluyt from 2008 through 2014. Papadopoulus' encounter indicates Downer's association with Hakluyt continued to at least that time frame. In Chapter 8, "The Halper Set-Up", we read, "I [Papapdopoulos] learn that Halper is also connected to Hakluyt—the same intelligence shop that Downer, claiming he was a board member, bragged to me about."  
     
-[[images/links-hakluyt-downer-halper.png]]
+[[images/link-hakluyt-downer-halper.png]]
   
 ### Notable Persons of Interest
   
@@ -45,7 +45,7 @@ Although not listed on the company's website, these persons, linked to Hakluyt, 
 ||Mark Hubband|Journalist; 2006 joined Hakluyt|
 ||Rupert Huxter|Secretary to Minister of Trade Peter Mandelson, under Tony Blair; Scientific councillor at British Embassy, Paris|
 ||Lord Peter Inge|Former Chief of Defence Staff; 1999 Hakluyt Foundation; Aegis Board of Directors; Hakluyt Supervisory Board|
-||Christopher James|Founded Hakluyt, 1995; Formerly ran MI6 business relations;2006 retired as managing director, Hakluyt, joining International Advisory Board|
+|[[images/christopher-james.png]]|Christopher James|Founded Hakluyt, 1995; Formerly ran MI6 business relations;2006 retired as managing director, Hakluyt, joining International Advisory Board|
 ||Earl Jellicoe|Head of committee to reform intelligence and security under Margaret Thatcher|
 ||George Jellicoe|Founder|
 ||Martin Kohlhaussen|Executive Director, Commerzbank; 2002 Hakluyt Supervisory Board|
@@ -75,4 +75,6 @@ Although not listed on the company's website, these persons, linked to Hakluyt, 
 [Masters of the Great Game Turn to Business](http://archives.econ.utah.edu/archives/a-list/2002w34/msg00011.htm) Stephen Overell, Financial Times, 22 Mar 2000.  
 [EOG Resources on Wikipedia](https://en.wikipedia.org/wiki/EOG_Resources), wikipedia.com, retrieved 7 Oct 2019.  
 [Downer Joings Eddington at Spy Company](https://www.smh.com.au/national/downer-joins-eddington-at-spy-company-20081014-506f.html), www.smh.com.au, retrieved 7 Oct 2019.  
+[In re: Hakluyt](https://twitter.com/johnwhuber/status/994010728251187202?lang=en), https://twitter.com/JohnWHuber/status/994010728251187202, "Undercover Huber", Twitter, 8 May 2018.
+  
   
