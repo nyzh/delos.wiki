@@ -76,7 +76,7 @@ Welcome to Delos! This library provides documents and analyses relating particul
 ###### Michael Horowitz
 ###### John Durham
 ## Appendices
-### [[Cast-of-Characters]]
+### [[Cast of Characters]]
 ### [[Timeline]]
 ### Maps
 ### Locations
