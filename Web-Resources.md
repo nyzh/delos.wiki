@@ -73,6 +73,8 @@ https://thebaffler.com/salvos/from-russia-with-panic-levine
 https://github.com/aptnotes/data/issues/58  
 https://www.secureworks.com/research/threat-group-4127-targets-hillary-clinton-presidential-campaign  
 https://www.secureworks.com/research/threat-group-4127-targets-google-accounts  
+#### "Spygate"/"Windsorgate"
+https://aim4truth.org/2019/03/29/windsorgate-is-espionage/  
 #### "Spygate" - Timeline
 https://docs.google.com/spreadsheets/d/1JOdacaSPRccFxVTth38aXU8mWcxhk76lJuGrxYeJ7AU/edit#gid=1015576364  
 ### U
