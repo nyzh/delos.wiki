@@ -96,7 +96,7 @@
 ### I
 ||||
 |---|---|---|
-||Nagi Khalid Idris|Founder of EN Education Group Limited<br>Offers George Papadopoulos a position at the London Centre of International Law Practice (LCILP)<br>Introduces Papadopoulos to Arvinder Sambei<br>Encourages Papadopoulos to meet Joseph Mifsud|
+||Nagi Khalid Idris|Founder of EN Education Group Limited<br>Offers George Papadopoulos a position at the London Centre of International Law Practice (LCILP)<br>Introduces Papadopoulos to Arvinder Sambei and Joseph Mifsud|
 ||Lord Peter Inge|Hakluyt|
 ||Michael Isikoff||
 ### J
@@ -106,7 +106,7 @@
 |[[images/christopher-james.png]]|Christopher James|Hakluyt|
 ||Earl Jellicoe|Hakluyt|
 ||George Jellicoe|Hakluyt|
-||Larry Johnson||
+||Larry C. Johnson||
 ### K
 ||||
 |---|---|---|
@@ -124,22 +124,22 @@
 |Evelyn Lieberman|
 |Dafna Linzer|
 ### M
-||
-|---|
-|Paul Manafort|
-|Simona Mangiante|
-|Iryna Mazur|
-|Andrew McCabe|
-|John McCain|
-|Nadia McConnell|
-|Donald McGahn|
-|Scott Meisler|
-|Joseph Mifsud|
-|Lukas Mikelionis|
-|Cheryl Mills|
-|Marco Minniti|
-|Robert S. Mueller|
-|Shailagh Murray|
+||||
+|---|---|---|
+||Paul Manafort||
+||Simona Mangiante||
+||Iryna Mazur||
+||Andrew McCabe||
+||John McCain||
+||Nadia McConnell||
+||Donald McGahn||
+||Scott Meisler||
+||Joseph Mifsud|Offers George Papapdopoulos to set up a meeting between Trump and Putin<br>Introduces Papadopoulos to "Olga Vinogradova", ostensibly Vladimir Putin's niece|
+||Lukas Mikelionis||
+||Cheryl Mills||
+||Marco Minniti||
+||Robert S. Mueller||
+||Shailagh Murray||
 ### N
 ||||
 |---|---|---|
@@ -226,17 +226,19 @@
 |---|
 |Ursula Ungaro|
 ### V
-||
-|---|
-|Brandon Van Grack|
-|Melanne Verveer|
-|Natalia Veselnitskaya|
-|Ivanna Voronovych|
+||||
+|---|---|---|
+||Brandon Van Grack||
+||Melanne Verveer||
+||Natalia Veselnitskaya||
+||Olga Vinogradova|A name used by a woman introduced to George Papadopoulos by Joseph Mifsud|
+||Ivanna Voronovych||
 ### W
 ||
 |---|
 |Celeste Wallander|
 |Debbie Wasserman-Schultz|
+|Clint Watts|
 |Anthony Weiner|
 |Andrew Weissman|
 |Brian Wilson|
