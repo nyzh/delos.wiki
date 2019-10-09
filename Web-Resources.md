@@ -43,6 +43,9 @@ https://beta.companieshouse.gov.uk/company/07795291
 https://www.standard.co.uk/news/london/mi6-a-death-in-china-and-the-very-secretive-mayfair-company-full-of-spooks-7603151.html  
 https://en.wikipedia.org/wiki/EOG_Resources 
 https://twitter.com/JohnWHuber/status/994010728251187202  
+### L
+### London Centre of International Law Practice (LCILP)
+https://web.archive.org/web/20150301040115/http://www.lcilp.org/staff/
 ### M
 #### Joseph Mifsud
 [L’introvabile Mifsud? Nascosto a Roma](https://www.ilfoglio.it/cronache/2019/04/18/news/lintrovabile-mifsud-nascosto-a-roma-250313/) Il Foglio, 18-April-2019.
