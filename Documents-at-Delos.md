@@ -9,7 +9,11 @@
 [In re: Michael Flynn, Brief in Support of Motion to Compel Brady Material and Order to Show Cause](docs/423830982-US-v-Flynn-Brief-in-Support-of-Motion-to-Compel-Brady-Material-and-Order-to-Show-Cause.pdf)  US District Court for the District of Columbia, Case 1:17-cr-00232-EGS Document 109 Filed 08/30/19, scribd.com by Techno Fog, 30 Aug 2019.  
   
 [Kathleen A. Kavalec Written Interview Notes with Christopher Steele](docs/Kavalec-USDoS-C06751858.pdf), UNCLASSIFIED US Dept of State, Case No F-2018-04736 Doc No C06751858, 6 May 2019.  
-
+  
+[Kathleen A. Kavalec Less Redacted Memo](docs/409364009-Kavalec-Less-Redacted-Memo.pdf) UNCLASSIFIED US Department of State Case No F-2018-04736 Doc No C06679743 6 May 2019.  
+  
+[In re: Kavalec Emails to Bruce Ohr](docs/410876042-JW-v-DOJ-Ohr-Steele-01854-1.pdf) US Department of Justice interim response to FOIA request, FOIA 01854 Judicial Watch v. DOJ (Ohr, Steele), 13 May 2019.   
+  
 [SecureWorks Threat Group-4127 Targets Hillary Clinton Presidential Campaign](docs/Threat.Group-4127.Targets.Hillary.Clinton.Presidential.Campaign.-.Dell.Secureworks.pdf) SecureWorks Counter Threat Unit Threat Intelligence, 16 Jun 2016.  
   
 [Yuriy Sevruk Meeting Memo 6 Apr 2019](docs/427616178-Ukraine-PGO-Memo-Translation.pdf), scribd.com by John Solomon, 26 Sep 2019.
