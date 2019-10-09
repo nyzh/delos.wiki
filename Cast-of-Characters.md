@@ -26,6 +26,7 @@
 ### C
 ||||
 |---|---|---|
+|[[images/christian-cantor.png]]|Christian Cantor|Israeli Embassy, London<br>Acquaintance of George Papadopoulos<br>Boyfriend of Erika Thompson<br>Introduced Papapdopoulos to Erika Thompson|
 ||Francesco Cappotto||
 ||Sarah A. Carter||
 ||Thomas Catan||
@@ -50,7 +51,7 @@
 ||Sir Richard Dearlove|MI6; Hakluyt|
 ||Giovanni de Gennaro||
 ||Ryan Dickey||
-|[[images/alexander-downer.png]]|Alexander Downer||
+|[[images/alexander-downer.png]]|Alexander Downer|Australian High Commissioner in London<br>Met with George Papadopoulos and Erika Thompson in London|
 ||Michael Dreeben||
 ||Igor Dveykin||
 ||Scott Dworkin||
@@ -210,14 +211,15 @@
 |Vladislav Surkov|
 |Michael Sussmann|
 ### T
-|||
-|---|---|
-||Strobe Talbott|
-||Anthony Trenga|
-||Vyacheslav Trubnikov|
-||Donald John Trump|
-||Evan Turgeon|
-|[[images/azra-turk.png]]|Azra Turk|
+||||
+|---|---|---|
+||Strobe Talbott||
+|[[images/erika-thompson.png]]|Erika Thompson|Political counsellor at the Australian High Commission in London<br>Girlfriend of Christian Cantor<br>Met George Papadopoulos in London with Alexander Downer|
+||Anthony Trenga||
+||Vyacheslav Trubnikov||
+||Donald John Trump||
+||Evan Turgeon||
+|[[images/azra-turk.png]]|Azra Turk||
 ### U
 ||
 |---|
