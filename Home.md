@@ -31,6 +31,7 @@ Welcome to Delos! This library provides documents and analyses relating particul
 ### The Obama Administration, 2009-2017
 #### Benghazi
 #### Uranium One
+#### "Midyear Exam"
 #### The Iran Deal
 #### Ukraine
 ## The Trump Years
