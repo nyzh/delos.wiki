@@ -89,7 +89,7 @@
 ||Eric Holder||
 ||Peter Homes|Hakluyt|
 ||Lisa Holtyn||
-||Michael Horowitz||
+|[[images/michael-horowitz.png]]|Michael Horowitz||
 ||Mark Hubband|Journalist; Hakluyt|
 ||Rupert Huxter|Hakluyt|
 ### I
@@ -139,10 +139,11 @@
 |Robert S. Mueller|
 |Shailagh Murray|
 ### N
-||
-|---|
-|Jerold Nadler|
-|Victoria Nuland|
+||||
+|---|---|---|
+||Jerold Nadler||
+||Victoria Nuland||
+|[[images/devin-nunes.png]]|Devin Nunes||
 ### O
 ||
 |---|
@@ -171,19 +172,20 @@
 |---|
 |James Quarles|
 ### R
-||
-|---|
-|Bijan Rafiekian|
-|Gregg Re|
-|Mattero Renzi|
-|Jeannie Rhee|
-|Ben Rhodes|
-|Seth Rich|
-|Brian Richardson|
-|Susan Rice|
-|Stephen Roh|
-|Rod Rosenstein|
-|James Rybicki|
+||||
+|---|---|---|
+||Bijan Rafiekian||
+||Gregg Re||
+|[[images/robin-renwick.png]]|Robin Renwick||
+||Mattero Renzi||
+||Jeannie Rhee||
+||Ben Rhodes||
+||Seth Rich||
+||Brian Richardson||
+||Susan Rice||
+||Stephen Roh||
+||Rod Rosenstein||
+||James Rybicki||
 ### S
 ||
 |---|
