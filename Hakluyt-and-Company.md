@@ -10,13 +10,20 @@ The Hakluyt Society was founded in 1846. The Society "seeks to advance knowledge
 ## Hakluyt & Company
 Hakluyt & Company is described as a "strategic intelligence and advisory firm". Founded in 1995, Hakluyt & Company has been a "trading name" of Holdingham Group Limited since 2011. Public sources identify numerous key figures, directors, advisers, etc. Some of these persons are indicated on Hakluyt & Co's website, www.halkuytandco.com. Other persons of interest here are associated with Hakluyt publicly (Alexander Downer, Stefan Halper, for example) but are not identified on their website. Hakluyt was founded by former MI6 (British Secret Intelligence Service) officers. Hakluyt advertises a global presence and world-wide intelligence service experience. As founder Christopher James described in 2000, "The idea was to do for industry what we had done for the government." Hakluyt Cyber maintains a separate web domain, hakluytcyber.com, and advertises "expert advice for business leaders" in the area of cyber risk-management. 
   
-It is perhaps fitting that such a profit-oriented association of intelligence gatherers choose the Hakluyt. For in addition to his education, influence, and experience in international matters, Hakluyt is also remembered to have himself worked, while English ambassador to France, in "making _diligent inquirie_ of such things as might yield any light unto our westerne discoveries in America."
+[[images/hakluyt-founders.jpg]]  
+  
+It is perhaps fitting that such a profit-oriented association of intelligence gatherers choose the Hakluyt. For in addition to his education, influence, and experience in international matters, Hakluyt is also remembered to have himself worked, while English ambassador to France, in "making _diligent inquirie_ of such things as might yield any light unto our westerne discoveries in America."  
   
 Hakluyt connections to the oil industry may be elucidated by a study of several incidents including one in 2001, where the Times of London wrote regarding allegations of spying on "Green" groups by Shell UK, which had engaged Hakluyt. Several associates of Hakluyt have connections to both British Petroleum (BP) and Shell UK.  
   
-[[images/hakluyt-founders.jpg]]
-
+### Links of Interest
+  
+George Papadopoulos, in his book, "Deep State Target", connects both Alexendar Downer and Stefan Halper with Hakluyt & Co.. In Chapter 6, "The Devil Down Under", Papadopoulos relates, "He [Downer] tells me he’s connected to a British security firm called Hakluyt. He boasts about being a board member and that the firm has a great presence in London and close ties to the Obama administration." In Chapter 8, "The Halper Set-Up", we read, "I [Papapdopoulos] learn that Halper is also connected to Hakluyt—the same intelligence shop that Downer, claiming he was a board member, bragged to me about."  
+    
+[[images/links-hakluyt-downer-halper.png]]
+  
 ### Notable Persons of Interest
+  
 Although not listed on the company's website, these persons, linked to Hakluyt, feature more or less prominently in the area of our inquiry.  
 
 |<img width=200px/>|||
