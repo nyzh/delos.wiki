@@ -34,6 +34,13 @@ Welcome to Delos! This library provides documents and analyses relating particul
 #### "Midyear Exam"
 #### The Iran Deal
 #### Ukraine
+##### Burisma
+###### Hunter Biden
+###### J. Cofer Black
+###### Paul Pelosi, Jr.
+###### Thomas Eager
+###### Atlantic Council
+###### Open Society Foundation
 ## The Trump Years
 ### Backstory
 #### The Trump Organization
@@ -57,7 +64,7 @@ Welcome to Delos! This library provides documents and analyses relating particul
 ###### "Impeachment"
 #### The Collaborators
 ##### The Main-Stream Media
-##### The Democrat Party
+##### The Democratic Party
 ##### The "Never Trumpers"
 #### The "Persistence"
 ##### Economic Improvement
@@ -70,7 +77,9 @@ Welcome to Delos! This library provides documents and analyses relating particul
 ###### John Durham
 ## Appendices
 ### [[Cast-of-Characters]]
-### Timeline
+### [[Timeline]]
+### Maps
+### Locations
 ### [[Web Resources]]
 ### [[Documents-at-Delos]]
 ### [[Glossary]]
