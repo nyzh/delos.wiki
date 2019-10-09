@@ -96,7 +96,7 @@
 ### I
 ||||
 |---|---|---|
-||Nagi Khalid Idris|Founder of EN Education Group Limited<br>Offers George Papadopoulos a position at the London Centre of International Law Practice (LCILP)<br>Introduces Papadopoulos to Arvinder Sambei and Joseph Mifsud|
+|[[images/nagi-khalid-idris.png]]|Nagi Khalid Idris|Founder of EN Education Group Limited<br>Offers George Papadopoulos a position at the London Centre of International Law Practice (LCILP)<br>Introduces Papadopoulos to Arvinder Sambei and Joseph Mifsud|
 ||Lord Peter Inge|Hakluyt|
 ||Michael Isikoff||
 ### J
@@ -106,7 +106,7 @@
 |[[images/christopher-james.png]]|Christopher James|Hakluyt|
 ||Earl Jellicoe|Hakluyt|
 ||George Jellicoe|Hakluyt|
-||Larry C. Johnson||
+|[[images/larry-c-johnson.png]]|Larry C. Johnson||
 ### K
 ||||
 |---|---|---|
@@ -136,7 +136,7 @@
 ||Scott Meisler||
 ||Joseph Mifsud|Offers George Papapdopoulos to set up a meeting between Trump and Putin<br>Introduces Papadopoulos to "Olga Vinogradova", ostensibly Vladimir Putin's niece|
 ||Lukas Mikelionis||
-||Stephen Miller||
+|[[images/stephen-miller.png]]|Stephen Miller||
 ||Cheryl Mills||
 ||Marco Minniti||
 ||Robert S. Mueller||
