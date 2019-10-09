@@ -26,7 +26,7 @@
 ### C
 ||||
 |---|---|---|
-|[[images/christian-cantor.png]]|Christian Cantor|Israeli Embassy, London<br>Acquaintance of George Papadopoulos<br>Boyfriend of Erika Thompson<br>Introduced Papapdopoulos to Erika Thompson|
+|[[images/christian-cantor.png]]|Christian Cantor|Israeli Embassy, London<br>Acquaintance of George Papadopoulos<br>Boyfriend of Erika Thompson in 2016<br>Introduced Papapdopoulos to Erika Thompson|
 ||Francesco Cappotto||
 ||Sarah A. Carter||
 ||Thomas Catan||
@@ -214,7 +214,7 @@
 ||||
 |---|---|---|
 ||Strobe Talbott||
-|[[images/erika-thompson.png]]|Erika Thompson|Political counsellor at the Australian High Commission in London<br>Girlfriend of Christian Cantor<br>Met George Papadopoulos in London with Alexander Downer|
+|[[images/erika-thompson.png]]|Erika Thompson|Political counsellor at the Australian High Commission in London<br>Girlfriend of Christian Cantor in 2016<br>Met George Papadopoulos in London with Alexander Downer|
 ||Anthony Trenga||
 ||Vyacheslav Trubnikov||
 ||Donald John Trump||
