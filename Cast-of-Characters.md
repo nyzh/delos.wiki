@@ -96,6 +96,7 @@
 ### I
 ||||
 |---|---|---|
+||Nagi Khalid Idris|Founder of EN Education Group Limited<br>Offers George Papadopoulos a position at the London Centre of International Law Practice (LCILP)<br>Introduces Papadopoulos to Arvinder Sambei<br>Encourages Papadopoulos to meet Joseph Mifsud|
 ||Lord Peter Inge|Hakluyt|
 ||Michael Isikoff||
 ### J
