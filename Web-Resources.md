@@ -41,7 +41,8 @@ https://www.news.com.au/world/britain-is-concerned-about-australias-links-to-hak
 https://www.theguardian.com/news/2007/apr/15/letters.theobserver  
 https://beta.companieshouse.gov.uk/company/07795291  
 https://www.standard.co.uk/news/london/mi6-a-death-in-china-and-the-very-secretive-mayfair-company-full-of-spooks-7603151.html  
-https://en.wikipedia.org/wiki/EOG_Resources  
+https://en.wikipedia.org/wiki/EOG_Resources 
+https://twitter.com/JohnWHuber/status/994010728251187202  
 ### M
 #### Joseph Mifsud
 [L’introvabile Mifsud? Nascosto a Roma](https://www.ilfoglio.it/cronache/2019/04/18/news/lintrovabile-mifsud-nascosto-a-roma-250313/) Il Foglio, 18-April-2019.
