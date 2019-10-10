@@ -2,10 +2,13 @@ Welcome to Delos! This library provides documents and analyses relating particul
 
 # Contents
 ## The Five Eyes, 1941-Present
+<!--
 ### Backstory
 #### WWII and the New World Order
+-->
 ### The Greater Intelligencers
 #### [[Hakluyt-and-Company]], 1995-
+<!--
 #### Montrose Associates, 2003-
 #### Orbis Business Intelligence, 2009-
 ### The Lesser Intelligencers
@@ -75,6 +78,7 @@ Welcome to Delos! This library provides documents and analyses relating particul
 ###### The Appointment of William Barr
 ###### Michael Horowitz
 ###### John Durham
+-->
 ## Appendices
 ### [[Cast of Characters]]
 ### [[Timeline]]
