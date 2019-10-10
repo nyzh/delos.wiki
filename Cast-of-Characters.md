@@ -221,6 +221,7 @@
 |---|---|---|
 ||Strobe Talbott||
 |[[images/erika-thompson.png]]|Erika Thompson|Political counsellor at the Australian High Commission in London<br>Girlfriend of Christian Cantor in 2016<br>Met George Papadopoulos in London with Alexander Downer|
+||Iva Timofeev|Introduced by Joseph Mifsud by email to George Papadopoulus|
 ||Anthony Trenga||
 ||Vyacheslav Trubnikov||
 |[[images/donald-trump.png]]|Donald John Trump||
