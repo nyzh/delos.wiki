@@ -238,7 +238,7 @@
 ||||
 |---|---|---|
 |[[images/celeste-wallander.png]]|Celeste Wallander||
-||Debbie Wasserman-Schultz||
+|[[images/debbie-wasserman-schultz.png]]|Debbie Wasserman-Schultz||
 ||Clint Watts||
 |[[images/anthony-weiner.png]]|Anthony Weiner||
 ||Andrew Weissman||
