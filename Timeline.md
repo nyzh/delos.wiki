@@ -41,6 +41,8 @@
 |27 Jul 2017|Washington D.C.|George Papadopoulos intercepted at Dulles Airport by FBI agents who searched his luggage. Papadopoulos infers from their frustrated demeanor they did not find what they expected. Papadopoulos recognized two agents as those who questioned him earlier in Chicago. He recalls one saying, "This is what happens when you work for Trump" and "This is what happens when you work with Russians."|
 ||||
 |14 Nov 2017|Washington D.C.|Jeff Sessions testifies before the House Judiciary Cmte on Justice Department oversight. Sessions testified that he pushed back on Papadopoulos' earlier suggestion to contact the Russians.|
-  
+||||
+|||Downer posts photo of him and Turkish Ambassador on the day Papadopoulos is named a subject of an investigation.<br>Does this suggest a connection to Turkish intelligence?<br>Was "Azra Turk" a Turish intelligence asset used to observe/confirm Halper hooking Papadopoulos?|
+
 Papadopoulos, Deep State Target.
 
