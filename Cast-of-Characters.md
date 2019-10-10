@@ -48,8 +48,8 @@
 ### D
 ||||
 |---|---|---|
-||Sir Richard Dearlove|MI6; Hakluyt|
-||Giovanni de Gennaro||
+|[[images/richard-dearlove.png]]|Sir Richard Dearlove|MI6; Hakluyt|
+|[[images/giovanni-de-gennaro.png]]|Giovanni De Gennaro||
 ||Ryan Dickey||
 |[[images/alexander-downer.png]]|Alexander Downer|Australian High Commissioner in London<br>Met with George Papadopoulos and Erika Thompson in London|
 ||Michael Dreeben||
