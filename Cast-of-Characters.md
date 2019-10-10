@@ -224,7 +224,7 @@
 ||Strobe Talbott||
 ||Charles Tawill|FBI Informant<br>Offered trip to Israel to Papadopoulos<br>Gave Papadopoulos $10,000 USD in cash<br>Reported by Wikileaks to be a State Department Informant|
 |[[images/erika-thompson.png]]|Erika Thompson|Political counsellor at the Australian High Commission in London<br>Girlfriend of Christian Cantor in 2016<br>Met George Papadopoulos in London with Alexander Downer|
-||Iva Timofeev|Introduced by Joseph Mifsud by email to George Papadopoulos|
+||Ivan Timofeev|Introduced by Joseph Mifsud by email to George Papadopoulos|
 ||Anthony Trenga||
 ||Vyacheslav Trubnikov||
 |[[images/donald-trump.png]]|Donald John Trump||
