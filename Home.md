@@ -80,10 +80,10 @@ Welcome to Delos! This library provides documents and analyses relating particul
 ###### John Durham
 -->
 ## Appendices
-### [[Cast of Characters]]
-### [[Documents-at-Delos]]
-### [[Glossary]]
-### [[Locations]]
-### [[Maps]]
-### [[Timeline]]
-### [[Web Resources]]
+#### [[Cast of Characters]]
+#### [[Documents-at-Delos]]
+#### [[Glossary]]
+#### [[Locations]]
+#### [[Maps]]
+#### [[Timeline]]
+#### [[Web Resources]]
