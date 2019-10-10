@@ -148,14 +148,14 @@
 ||Victoria Nuland||
 |[[images/devin-nunes.png]]|Devin Nunes||
 ### O
-||
-|---|
-|Barack Obama|
-|Francesca Maria Occionero|
-|Giulio Occhionero|
-|Bruce Genesoke Ohr|
-|Nellie Hauke Ohr|
-|Robert Otto|
+||||
+|---|---|---|
+|[[images/barack-obama.png]]|Barack Obama||
+||Francesca Maria Occhionero||
+||Giulio Occhionero||
+||Bruce Genesoke Ohr||
+||Nellie Hauke Ohr||
+||Robert Otto||
 ### P
 ||
 |---|
