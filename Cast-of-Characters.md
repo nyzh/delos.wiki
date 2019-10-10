@@ -244,7 +244,7 @@
 ||Andrew Weissman||
 ||Brian Wilson||
 ||Jonathan Winer||
-||Benjamin Wittes||
+|[[images/benjamin-wittes.png]]|Benjamin Wittes||
 ||Sir Andrew Wood||
 |[[images/christopher-wray.png]]|Christopher A. Wray||
 ### Y
