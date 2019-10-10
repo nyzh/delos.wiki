@@ -1,5 +1,7 @@
 |Date|Location|Description|
 |---|---|---|
+|1999|Rome|Link Campus University is founded as the Rome branch of the University of Malta. It later becomes an independent, privately-owned, for-profit institution, training CIA, FBI and MI6 agents and offering an MA in intelligence and security until 2016. Link has hosted CIA-sponsored events on campus including a three-day symposium in 2004, "New Frontiers of Intelligence Analysis," attended by Washington Post reporter David Ignatius, who reported that the featured speaker was CIA Deputy Director for Intelligence, Jami Miscik.|
+||||
 |22 Oct 2013||George Papadopoulos with the Hudson Institute presents thesis of alignment with Israel, Cyprus and Greece at the "Power Shifts in the Eastern Mediterranean" conference. Papadopoulos is untrusting of an Islamist Turkey under Ergodan.|
 ||||
 |2014||Papadopoulus promotes capitalizing on Israel's newly found Mediterranean oil reserves through a pipeline not through Turkey, but to Egypt and Greece, ostensibly to be built by Noble Energy, a major sponsor of Hudson Institute. Papadopoulos indicates in "Deep State Target" that ExxonMobil, Chevron, BP and Shell "want in" and "Australian energy companies also make approaches." Note Shell, BP and Australian connections to Hakluyt and their associates Downer and Halper.|
@@ -9,7 +11,17 @@
 |26 Oct 2015|London|Energy Stream hosts the London Oil and Gas Forum at Rag Army & Navy Club. At this point, Papadopoulos senses his positions are at odds with US State Department policies. These feelings are reinforced by interactions with Matthew Bryza, former US Ambassador to Azerbaijan.|
 |Dec 2015||George Papadopoulos is approached by Nagi Khalid Idris who offers him a position at London Centre of International Law and Practice (LCILP).|
 ||||
-|24 Mar 2016|London|George Papadopoulos meets with "Olga Vinogradova" and Joseph Mifsud at the Grange Holborn Hotel.||
+|2016|Alexandria, Virginia|George Papadopoulos works briefly for the Ben Carson US Presidential campaign before returning to the LCILP.|
+|March 2016|London|At LCILP, Papadopoulos writes again to Lewandowski, who responds and puts Papadopoulos in contact with Michael Glassner, Trump campaign cmte executive director. Sam Clovis is putting together a foriegn policy team. Nagi is hostile to idea of Papadopoulos working for Trump. Clovis offers Papadopoulos an unpaid advisory role. The next day, Nagi urges Papadopolous to meet Joseph Mifsud in Rome and introduces Arvinder Sambei.|
+|12 Mar 2016|Rome|Papadopoulos arrives at Link Campus University<br>Nagi introduces Joseph Mifsud<br>Mifsud and Papadopoulus dine at Trattoria al Moro<br>Mifsud offers to set up a meeting between Trump and Putin.|
+|14 Mar 2016||Papadopoulos emails Sam Clovis reporting having met Vincenzo Scotti, Italy's foreign minister.|
+|Mar 2016|London|Papadopoulos returns to London. Mifsud emails Papadopoulos that he wants to introduce someone important<br>At LCILP, Nagi claims Papadopoulus will meet Putin's niece.|
+|24 Mar 2016|London|George Papadopoulos meets with "Olga Vinogradova" and Joseph Mifsud at the Grange Holborn Hotel.|
+|30 Mar 2016|Washington, D.C.|Papadopoulos arrives at the Dupont Hotel.|
+|31 Mar 2016|Washington, D.C.|Papadopoulos meets Trump and his campaign foreign policy team at the Trump International Hotel. Papadopoulos suggests arranging a meeting with the Russians. Jeff Sessions approves the idea. Papadopoulos meets Stephen Miller, who asks to be kept in the loop.|
+|01 Apr 2016|Israel|Papadopoulos travels to Isreal to speak at an energy policy conferance wth Ernest Moniz, former Obama US Energy Secretary. Papadopoulos articulates Trump policy on Israel, China and Russia.|
+|05 Apr 2016|London|Carter Page contacts Papadopoulos and warns ("threatens"?) about reaching out to Russia.|
+
 |12 Apr 2016|London|Vinogradova emails Papadopoulos stating the Russian Federation "would love to welcome" Donald Trump<br>Papadopoulos communicates this to Stephen Miller|
 |26 Apr 2016|London|Papadopoulos and Mifsud breakfast at Andaz Hotel, near Liverpool Street Station<br>Mifsud tells Papadopoulus that the Russians have "dirt" on Hillary Clinton in thousands of "Emails of Clinton"|
 ||||
@@ -28,6 +40,7 @@
 |Jul 2017||Papadopoulos leaves the $10,000 with a lawyer in Greece before traveling home.|
 |27 Jul 2017|Washington D.C.|George Papadopoulos intercepted at Dulles Airport by FBI agents who searched his luggage. Papadopoulos infers from their frustrated demeanor they did not find what they expected. Papadopoulos recognized two agents as those who questioned him earlier in Chicago. He recalls one saying, "This is what happens when you work for Trump" and "This is what happens when you work with Russians."|
 ||||
+|14 Nov 2017|Washington D.C.|Jeff Sessions testifies before the House Judiciary Cmte on Justice Department oversight. Sessions testified that he pushed back on Papadopoulos' earlier suggestion to contact the Russians.|
   
 Papadopoulos, Deep State Target.
 
