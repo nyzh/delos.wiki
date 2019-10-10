@@ -1,26 +1,26 @@
 ### A
-|||
-|---|---|
-|[[images/huma-abedin.png]]|Huma Abedin|
-||Yaacov Abelbaum|
-|[[images/zainab-ahmad.png]]|Zainab N. Ahmad|
-||Rinat Akhmetshin|
-|[[images/dmitri-alperovitch.png]]|Dimitri Alperovitch|
-||Trisha Anderson|
-||Greg Andres|
-|[[images/julian-assange.png]]|Julian Assange|
-||Cheryl Atkinson|
-||Rush Atkinson|
+||||
+|---|---|---|
+|[[images/huma-abedin.png]]|Huma Abedin||
+||Yaacov Abelbaum||
+|[[images/zainab-ahmad.png]]|Zainab N. Ahmad||
+||Rinat Akhmetshin||
+|[[images/dmitri-alperovitch.png]]|Dimitri Alperovitch|Crowdstrike Founder|
+||Trisha Anderson||
+||Greg Andres||
+|[[images/julian-assange.png]]|Julian Assange|Wikileaks Founder|
+||Cheryl Atkinson||
+||Rush Atkinson||
 ### B
 ||||
 |---|---|---|
 |[[images/james-a-baker.png]]|James A. Baker||
 |[[images/william-barr.png]]|William Pelham Barr||
 ||Edward Baumgartner|Hakluyt|
-|[[images/joseph-biden.png]]|Joseph Robinette Biden||
+|[[images/joseph-biden.png]]|Joseph Robinette Biden|US Vice-President under Barack Obama|
 ||William Binney||
 |[[images/sidney-blumenthal.png]]|Sidney Blumenthal||
-|[[images/john-brennan.png]]|John O. Brennan||
+|[[images/john-brennan.png]]|John O. Brennan|CIA Director under Barack Obama|
 ||Natalia Budaeva||
 ||Chris Burrows||
 ### C
@@ -36,10 +36,10 @@
 |[[images/james-clapper.png]]|James R. Clapper||
 ||Jonathan Clarke|Hakluyt|
 |[[images/hillary-clinton.png]]|Hillary Rodham Clinton||
-|[[images/bill-clinton.png]]|William Jefferson Clinton||
+|[[images/bill-clinton.png]]|William Jefferson Clinton|US President, 1993-2001|
 ||Sam Clovis||
 |[[images/michael-cohen.png]]|Michael Cohen||
-||James B. Comey||
+||James B. Comey|FBI Director under Barack Obama|
 ||Jeremy Connell|Hakluyt|
 |[[images/giuseppe-conte.png]]|Giuseppe Conte||
 ||David Corn||
@@ -56,17 +56,17 @@
 ||Igor Dveykin||
 ||Scott Dworkin||
 ### E
-||
-|---|
-|Marc Elias|
+||||
+|---|---|---|
+||Marc Elias||
 ### F
-||
-|---|
-|Diane Feinstein|
-|Clarice Feldman|
-|Lt. Gen. Michael Flynn|
-|Kyle Freeny|
-|Peter Fritsch|
+||||
+|---|---|---|
+||Diane Feinstein|California Senator<br>Senate Intelligence Cmte Chair|
+||Clarice Feldman||
+||Lt. Gen. Michael Flynn|Director National Intelligence under Barack Obama<br>Opposed Iran Nuclear Deal<br>Support Donald Trump Presidential campaign|
+||Kyle Freeny||
+||Peter Fritsch||
 ### G
 ||||
 |---|---|---|
@@ -91,12 +91,12 @@
 ||Peter Homes|Hakluyt|
 ||Lisa Holtyn||
 |[[images/michael-horowitz.png]]|Michael Horowitz||
-||Mark Hubband|Journalist; Hakluyt|
+||Mark Hubband|Journalist<br>Hakluyt|
 ||Rupert Huxter|Hakluyt|
 ### I
 ||||
 |---|---|---|
-|[[images/nagi-khalid-idris.png]]|Nagi Khalid Idris|Founder of EN Education Group Limited<br>Offers George Papadopoulos a position at the London Centre of International Law Practice (LCILP)<br>Introduces Papadopoulos to Arvinder Sambei and Joseph Mifsud|
+|[[images/nagi-khalid-idris.png]]|Nagi Khalid Idris|Founder of EN Education Group Limited<br>Founder of London Centre of Internaltional Law and Practice (LCILP)<br>Offers George Papadopoulos a position at LCILP<br>Introduces Papadopoulos to Arvinder Sambei and Joseph Mifsud|
 ||Lord Peter Inge|Hakluyt|
 ||Michael Isikoff||
 ### J
@@ -123,7 +123,7 @@
 ||Edward Lieberman||
 ||Evelyn Lieberman||
 ||Dafna Linzer||
-|[[images/loretta-lynch.png]]|Loretta Lynch|
+|[[images/loretta-lynch.png]]|Loretta Lynch|US Attorney General under Barack Obama|
 ### M
 ||||
 |---|---|---|
@@ -131,50 +131,50 @@
 ||Simona Mangiante||
 ||Iryna Mazur||
 ||Andrew McCabe||
-|[[images/john-mccain.png]]|John McCain||
+|[[images/john-mccain.png]]|John McCain|US Senator, Arizona|
 ||Nadia McConnell||
 ||Donald McGahn||
 ||Scott Meisler||
-||Joseph Mifsud|Offers George Papapdopoulos to set up a meeting between Trump and Putin<br>Introduces Papadopoulos to "Olga Vinogradova", ostensibly Vladimir Putin's niece|
+||Joseph Mifsud|"Maltese Professor"<br>Offers Papapdopoulos a meeting betw Trump and Putin<br>Introduces Papadopoulos to "Olga Vinogradova", ostensibly Vladimir Putin's niece|
 ||Lukas Mikelionis||
 |[[images/stephen-miller.png]]|Stephen Miller||
 ||Cheryl Mills||
 ||Marco Minniti||
-||Robert S. Mueller||
+||Robert S. Mueller|Former FBI Director<br>Special Prosecutor investigating "Russian Interference" in 2016 US Presidential election|
 ||Shailagh Murray||
 ### N
 ||||
 |---|---|---|
-||Jerold Nadler||
+||Jerold Nadler|US Representative<br>House Judicial Cmte Chair|
 ||Victoria Nuland||
-|[[images/devin-nunes.png]]|Devin Nunes||
+|[[images/devin-nunes.png]]|Devin Nunes|US Representative<br>House Judicial Cmte member|
 ### O
 ||||
 |---|---|---|
-|[[images/barack-obama.png]]|Barack Obama||
+|[[images/barack-obama.png]]|Barack Obama|US President, 2009-2017|
 ||Francesca Maria Occhionero||
 ||Giulio Occhionero||
 ||Bruce Genesoke Ohr||
 ||Nellie Hauke Ohr||
 ||Robert Otto||
 ### P
-||
-|---|
-|Carter Page|
-|Lisa Page|
-|Alessandro Pansa|
-|George Papadopoulos|
-|Frederico Pereno|
-|Roberta Pinotti|
-|John Podesta|
-|Sidney Powell|
-|Samantha Power|
-|Elizabeth Prelogar|
-|Bill Priestap|
+||||
+|---|---|---|
+||Carter Page||
+||Lisa Page||
+||Alessandro Pansa||
+||George Papadopoulos|Hudson Institute energy policy expert<br>Trump Presidential campaign adviser|
+||Frederico Pereno||
+||Roberta Pinotti||
+||John Podesta||
+||Sidney Powell|Attorney<br>Represeted Lt. Gen. Michael Flynn|
+||Samantha Power||
+||Elizabeth Prelogar||
+||Bill Priestap||
 ### Q
-||
-|---|
-|James Quarles|
+||||
+|---|---|---|
+||James Quarles||
 ### R
 ||||
 |---|---|---|
@@ -184,7 +184,7 @@
 ||Mattero Renzi||
 ||Jeannie Rhee||
 ||Ben Rhodes||
-||Seth Rich||
+||Seth Rich|Democratic National Committee employee|
 ||Brian Richardson||
 ||Susan Rice||
 ||Stephen Roh||
@@ -195,18 +195,18 @@
 |---|---|---|
 |[[images/arvinder-sambei.png]]|Arvinder Sambei||
 ||Igor Sechin||
-||Jeff Sessions||
-||Adam Schiff||
+||Jeff Sessions|1st US Attorney General under Donald Trump|
+||Adam Schiff|US Representative<br>House Intelligence Cmte Chair|
 ||Benjamin Schmidt||
 ||Steven Schrage||
 ||Begona Corina Segurola||
 ||Adam Shaw||
 ||Cody Shearer||
-||Glenn R. Simpson||
+||Glenn R. Simpson|Fusion GPS Founder|
 ||Ben Smith||
 ||Claire Smith||
-||John Solomon||
-||Christopher Steele||
+||John Solomon|Investigative Reporter, The Hill|
+||Christopher Steele|Former British Intelligence (MI6) officer<br>Orbis Founder<br>Produced the "Steele Dossier"|
 ||Roger Stone||
 |[[images/peter-strzok.png]]|Peter Strzok||
 ||Cass Sunstein||
@@ -222,11 +222,11 @@
 ||Vyacheslav Trubnikov||
 |[[images/donald-trump.png]]|Donald John Trump||
 ||Evan Turgeon||
-|[[images/azra-turk.png]]|Azra Turk||
+|[[images/azra-turk.png]]|Azra Turk|Accompanied Stefan Halper in meeting with George Papadopoulos<br>Attempted to elicit information from Papadopoulos relating to Trump campaign ties to Russia|
 ### U
-||
-|---|
-|Ursula Ungaro|
+||||
+|---|---|---|
+||Ursula Ungaro||
 ### V
 ||||
 |---|---|---|
@@ -249,11 +249,11 @@
 ||Sir Andrew Wood||
 |[[images/christopher-wray.png]]|Christopher A. Wray||
 ### Y
-||
-|---|
-|Sally Yates|
+||||
+|---|---|---|
+||Sally Yates||
 ### Z
-||
-|---|
-|Ilya Zaslavskiy|
-|Aaron S. J. Zelinsky|
+||||
+|---|---|---|
+||Ilya Zaslavskiy||
+||Aaron S. J. Zelinsky||
