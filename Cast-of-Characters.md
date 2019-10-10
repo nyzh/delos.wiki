@@ -130,7 +130,7 @@
 ||Simona Mangiante||
 ||Iryna Mazur||
 ||Andrew McCabe||
-||John McCain||
+|[[images/john-mccain.png]]|John McCain||
 ||Nadia McConnell||
 ||Donald McGahn||
 ||Scott Meisler||
