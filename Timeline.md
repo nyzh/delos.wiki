@@ -21,7 +21,7 @@
 |31 Mar 2016|Washington, D.C.|Papadopoulos meets Trump and his campaign foreign policy team at the Trump International Hotel. Papadopoulos suggests arranging a meeting with the Russians. Jeff Sessions approves the idea. Papadopoulos meets Stephen Miller, who asks to be kept in the loop.|
 |01 Apr 2016|Israel|Papadopoulos travels to Isreal to speak at an energy policy conferance wth Ernest Moniz, former Obama US Energy Secretary. Papadopoulos articulates Trump policy on Israel, China and Russia.|
 |05 Apr 2016|London|Carter Page contacts Papadopoulos and warns ("threatens"?) about reaching out to Russia.|
-
+||||
 |12 Apr 2016|London|Vinogradova emails Papadopoulos stating the Russian Federation "would love to welcome" Donald Trump<br>Papadopoulos communicates this to Stephen Miller|
 |26 Apr 2016|London|Papadopoulos and Mifsud breakfast at Andaz Hotel, near Liverpool Street Station<br>Mifsud tells Papadopoulus that the Russians have "dirt" on Hillary Clinton in thousands of "Emails of Clinton"|
 ||||
