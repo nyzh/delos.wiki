@@ -51,6 +51,7 @@
 |---|---|---|
 |[[images/richard-dearlove.png]]|Sir Richard Dearlove|MI6; Hakluyt|
 |[[images/giovanni-de-gennaro.png]]|Giovanni De Gennaro||
+||Oleg Deripaska|Russian billionaire<br>Employed Paul Manafort|
 ||Ryan Dickey||
 |[[images/alexander-downer.png]]|Alexander Downer|Australian High Commissioner in London<br>Met with George Papadopoulos and Erika Thompson in London|
 ||Michael Dreeben||
@@ -83,16 +84,16 @@
 ### H
 ||||
 |---|---|---|
-|[[images/stefan-halper.png]]|Stefan Halper|Hakluyt|
+|[[images/stefan-halper.png]]|Stefan Halper|Former CIA Employee<br>Hakluyt<br>FBI Informant<br>Met with Papadopoulos, Carter Page and Sam Clovis|
 ||Sir Anthony Hammond|Hakluyt|
 ||Luke Harding|Hakluyt|
-||Gina Haspel||
+||Gina Haspel|CIA Director under Donald Trump|
 ||Shawn Henry||
-||Catherine Herridge||
-||Eric Holder||
+||Catherine Herridge|Reporter|
+||Eric Holder|US Attorney General under Barack Obama|
 ||Peter Homes|Hakluyt|
 ||Lisa Holtyn||
-|[[images/michael-horowitz.png]]|Michael Horowitz||
+|[[images/michael-horowitz.png]]|Michael Horowitz|US Justice Department Inspector General under Donald Trump|
 ||Mark Hubband|Journalist<br>Hakluyt|
 ||Rupert Huxter|Hakluyt|
 ### I
@@ -100,7 +101,7 @@
 |---|---|---|
 |[[images/nagi-khalid-idris.png]]|Nagi Khalid Idris|Founder of EN Education Group Limited<br>Founder of London Centre of Internaltional Law and Practice (LCILP)<br>Offers George Papadopoulos a position at LCILP<br>Introduces Papadopoulos to Arvinder Sambei and Joseph Mifsud|
 ||Lord Peter Inge|Hakluyt|
-||Michael Isikoff||
+||Michael Isikoff|Reporter|
 ### J
 ||||
 |---|---|---|
@@ -108,7 +109,7 @@
 |[[images/christopher-james.png]]|Christopher James|Hakluyt|
 ||Earl Jellicoe|Hakluyt|
 ||George Jellicoe|Hakluyt|
-|[[images/larry-c-johnson.png]]|Larry C. Johnson||
+|[[images/larry-c-johnson.png]]|Larry C. Johnson|Writer/Reporter|
 ### K
 ||||
 |---|---|---|
@@ -135,7 +136,7 @@
 ||Andrew McCabe||
 |[[images/john-mccain.png]]|John McCain|US Senator, Arizona|
 ||Nadia McConnell||
-||Donald McGahn||
+||Donald McGahn|Attorney|
 ||Scott Meisler||
 ||Joseph Mifsud|"Maltese Professor"<br>Offers Papapdopoulos a meeting betw Trump and Putin<br>Introduces Papadopoulos to "Olga Vinogradova", ostensibly Vladimir Putin's niece|
 ||Lukas Mikelionis||
@@ -221,8 +222,9 @@
 ||||
 |---|---|---|
 ||Strobe Talbott||
+||Charles Tawill|FBI Informant<br>Offered trip to Israel to Papadopoulos<br>Gave Papadopoulos $10,000 USD in cash<br>Reported by Wikileaks to be a State Department Informant|
 |[[images/erika-thompson.png]]|Erika Thompson|Political counsellor at the Australian High Commission in London<br>Girlfriend of Christian Cantor in 2016<br>Met George Papadopoulos in London with Alexander Downer|
-||Iva Timofeev|Introduced by Joseph Mifsud by email to George Papadopoulus|
+||Iva Timofeev|Introduced by Joseph Mifsud by email to George Papadopoulos|
 ||Anthony Trenga||
 ||Vyacheslav Trubnikov||
 |[[images/donald-trump.png]]|Donald John Trump||
