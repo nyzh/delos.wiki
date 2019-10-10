@@ -23,6 +23,7 @@
 |[[images/john-brennan.png]]|John O. Brennan|CIA Director under Barack Obama|
 ||Natalia Budaeva||
 ||Chris Burrows||
+||Maria Butina||
 ### C
 ||||
 |---|---|---|
@@ -75,6 +76,7 @@
 ||Gino Germani||
 ||Sir Paul Getty|Hakluyt|
 ||Andrew Goldstein||
+||Jeffrey D. (J.D.) Gordon||
 ||Glenn Greenwald||
 ||Rudolph Giuliani||
 ||Trey Gowdy||
@@ -165,6 +167,7 @@
 ||Alessandro Pansa||
 ||George Papadopoulos|Hudson Institute energy policy expert<br>Trump Presidential campaign adviser|
 ||Frederico Pereno||
+||Walid Phares||
 ||Roberta Pinotti||
 ||John Podesta||
 ||Sidney Powell|Attorney<br>Represeted Lt. Gen. Michael Flynn|
