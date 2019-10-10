@@ -18,7 +18,7 @@ https://www.crowdstrike.com/blog/bears-midst-intrusion-democratic-national-commi
 https://thebaffler.com/salvos/from-russia-with-panic-levine  
 https://www.voanews.com/usa/cyber-firm-rewrites-part-disputed-russian-hacking-report  
 ### F
-### Federal Bureau of Investigation, US (FBI)
+#### Federal Bureau of Investigation, US (FBI)
 [FBI's Medal of Meritorious Achievement Prefetto Giovanni "Gianni" De Gennaro, Chief of the Italian National Police](https://archives.fbi.gov/archives/news/pressrel/press-releases/fbis-medal-of-meritorious-achievement) FBI Archives, 8 Dec 2006.  
 [James A. Baker Appointed as FBI’s General Counsel](https://archives.fbi.gov/archives/news/pressrel/press-releases/james-a.-baker-appointed-as-fbis-general-counsel) FBI Archives, 15 Jan 2015.  
 [Statement by FBI Director James B. Comey on the Investigation of Secretary Hillary Clinton’s Use of a Personal E-Mail System](https://www.fbi.gov/news/pressrel/press-releases/statement-by-fbi-director-james-b-comey-on-the-investigation-of-secretary-hillary-clinton2019s-use-of-a-personal-e-mail-system), 5 Jul 2016.  
@@ -45,7 +45,7 @@ https://www.standard.co.uk/news/london/mi6-a-death-in-china-and-the-very-secreti
 https://en.wikipedia.org/wiki/EOG_Resources 
 https://twitter.com/JohnWHuber/status/994010728251187202  
 ### L
-### London Centre of International Law Practice (LCILP)
+#### London Centre of International Law Practice (LCILP)
 https://web.archive.org/web/20150301040115/http://www.lcilp.org/staff/
 ### M
 #### Joseph Mifsud
@@ -84,7 +84,7 @@ https://docs.google.com/spreadsheets/d/1JOdacaSPRccFxVTth38aXU8mWcxhk76lJuGrxYeJ
 https://www.redstate.com/elizabeth-vaughn/2019/09/27/newly-obtained-documents-burismas-legal-team-state-dept-ukrainian-government-torpedo-joe-bidens-story/  
 https://thehill.com/opinion/campaign/463307-solomon-these-once-secret-memos-cast-doubt-on-joe-bidens-ukraine-story  
 ### W
-### Wisner
+#### Wisner
 https://wikispooks.com/wiki/Frank_Wisner  
 https://wikispooks.com/wiki/Operation_Mockingbird  
 https://en.wikipedia.org/wiki/Frank_G._Wisner#References  
