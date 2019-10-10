@@ -1,7 +1,7 @@
 ### A
 |||
 |---|---|
-|<a title="Maggie Hallahan [CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)], via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Huma_Abedin_DNC_2016_Pre_Hillary_Clinton_Speech_at_Democratic_National_Convention_(July_28,_2016).jpg"><img height="100" alt="Huma Abedin DNC 2016 Pre Hillary Clinton Speech at Democratic National Convention (July 28, 2016)" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Huma_Abedin_DNC_2016_Pre_Hillary_Clinton_Speech_at_Democratic_National_Convention_%28July_28%2C_2016%29.jpg/256px-Huma_Abedin_DNC_2016_Pre_Hillary_Clinton_Speech_at_Democratic_National_Convention_%28July_28%2C_2016%29.jpg"></a>|Huma Abedin|
+|[[images/huma-abedin.png]]|Huma Abedin|
 ||Yaacov Abelbaum|
 |[[images/zainab-ahmad.png]]|Zainab N. Ahmad|
 ||Rinat Akhmetshin|
@@ -15,12 +15,12 @@
 ||||
 |---|---|---|
 |[[images/james-a-baker.png]]|James A. Baker||
-||William Pelham Barr||
+|[[images/william-barr.png]]|William Pelham Barr||
 ||Edward Baumgartner|Hakluyt|
-||Joseph Robinette Biden||
+|[[images/joseph-biden.png]]|Joseph Robinette Biden||
 ||William Binney||
-||Sidney Blumenthal||
-||John O. Brennan||
+|[[images/sidney-blumenthal.png]]|Sidney Blumenthal||
+|[[images/john-brennan.png]]|John O. Brennan||
 ||Natalia Budaeva||
 ||Chris Burrows||
 ### C
@@ -32,16 +32,16 @@
 ||Thomas Catan||
 ||Peter Cazalet|Hakluyt|
 ||Alexandra Chalupa||
-||Vitaly Ivanovich Churkin||
+|[[images/vitaly-churkin.png]]|Vitaly Ivanovich Churkin||
 |[[images/james-clapper.png]]|James R. Clapper||
 ||Jonathan Clarke|Hakluyt|
-||Hillary Rodham Clinton||
-||William Jefferson Clinton||
+|[[images/hillary-clinton.png]]|Hillary Rodham Clinton||
+|[[images/bill-clinton.png]]|William Jefferson Clinton||
 ||Sam Clovis||
-||Michael Cohen||
+|[[images/michael-cohen.png]]|Michael Cohen||
 ||James B. Comey||
 ||Jeremy Connell|Hakluyt|
-||Giuseppe Conte||
+|[[images/giuseppe-conte.png]]|Giuseppe Conte||
 ||David Corn||
 ||Keith Craig|Hakluyt|
 ||Sir Brian Cubbon|Hakluyt|
