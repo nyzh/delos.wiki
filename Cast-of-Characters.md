@@ -33,7 +33,7 @@
 ||Peter Cazalet|Hakluyt|
 ||Alexandra Chalupa||
 ||Vitaly Ivanovich Churkin||
-||James R. Clapper||
+|[[images/james-clapper.png]]|James R. Clapper||
 ||Jonathan Clarke|Hakluyt|
 ||Hillary Rodham Clinton||
 ||William Jefferson Clinton||
@@ -207,7 +207,7 @@
 ||John Solomon||
 ||Christopher Steele||
 ||Roger Stone||
-||Peter Strzok||
+|[[images/peter-strzok.png]]|Peter Strzok||
 ||Cass Sunstein||
 ||Emmett Sullivan||
 ||Vladislav Surkov||
