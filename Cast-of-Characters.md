@@ -219,7 +219,7 @@
 |[[images/erika-thompson.png]]|Erika Thompson|Political counsellor at the Australian High Commission in London<br>Girlfriend of Christian Cantor in 2016<br>Met George Papadopoulos in London with Alexander Downer|
 ||Anthony Trenga||
 ||Vyacheslav Trubnikov||
-||Donald John Trump||
+|[[images/donald-trump.png]]|Donald John Trump||
 ||Evan Turgeon||
 |[[images/azra-turk.png]]|Azra Turk||
 ### U
