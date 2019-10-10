@@ -246,7 +246,7 @@
 ||Jonathan Winer||
 ||Benjamin Wittes||
 ||Sir Andrew Wood||
-||Christopher A. Wray||
+|[[images/christopher-wray.png]]|Christopher A. Wray||
 ### Y
 ||
 |---|
