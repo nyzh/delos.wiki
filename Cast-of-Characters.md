@@ -240,7 +240,7 @@
 |[[images/celeste-wallander.png]]|Celeste Wallander||
 ||Debbie Wasserman-Schultz||
 ||Clint Watts||
-||Anthony Weiner||
+|[[images/anthony-weiner.png]]|Anthony Weiner||
 ||Andrew Weissman||
 ||Brian Wilson||
 ||Jonathan Winer||
