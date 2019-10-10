@@ -235,18 +235,18 @@
 ||Olga Vinogradova|A name used by a woman introduced to George Papadopoulos by Joseph Mifsud|
 ||Ivanna Voronovych||
 ### W
-||
-|---|
-|Celeste Wallander|
-|Debbie Wasserman-Schultz|
-|Clint Watts|
-|Anthony Weiner|
-|Andrew Weissman|
-|Brian Wilson|
-|Jonathan Winer|
-|Benjamin Wittes|
-|Sir Andrew Wood|
-|Christopher A. Wray|
+||||
+|---|---|---|
+|[[images/celeste-wallander.png]]|Celeste Wallander||
+||Debbie Wasserman-Schultz||
+||Clint Watts||
+||Anthony Weiner||
+||Andrew Weissman||
+||Brian Wilson||
+||Jonathan Winer||
+||Benjamin Wittes||
+||Sir Andrew Wood||
+||Christopher A. Wray||
 ### Y
 ||
 |---|
