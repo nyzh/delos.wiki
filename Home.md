@@ -7,6 +7,9 @@ Welcome to Delos! This library provides documents and analyses relating particul
 #### WWII and the New World Order
 -->
 ### The Greater Intelligencers
+```
+"Old spies never die, they just incorporate." -delos
+```
 #### [[Hakluyt-and-Company]], 1995-
 <!--
 #### Montrose Associates, 2003-
