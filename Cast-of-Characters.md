@@ -190,7 +190,7 @@
 ||Seth Rich|Democratic National Committee employee|
 ||Brian Richardson||
 ||Susan Rice||
-||Stephen Roh||
+||Stephen Roh|Part owner of Link Campus University<br>Attorney for Joseph Mifsud<br>Authored a book asserting Mifsud's allegiance to Western intelligence|
 |[[images/rod-rosenstein.png]]|Rod Rosenstein||
 |[[images/james-rybicki.png]]|James E. Rybicki||
 ### S
