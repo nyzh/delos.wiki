@@ -21,12 +21,18 @@
 |31 Mar 2016|Washington, D.C.|Papadopoulos meets Trump and his campaign foreign policy team at the Trump International Hotel. Papadopoulos suggests arranging a meeting with the Russians. Jeff Sessions approves the idea. Papadopoulos meets Stephen Miller, who asks to be kept in the loop.|
 |01 Apr 2016|Israel|Papadopoulos travels to Isreal to speak at an energy policy conferance wth Ernest Moniz, former Obama US Energy Secretary. Papadopoulos articulates Trump policy on Israel, China and Russia.|
 |05 Apr 2016|London|Carter Page contacts Papadopoulos and warns ("threatens"?) about reaching out to Russia.|
-||||
+|Apr 2016|London|Papadopoulos emails Mifsud and Olga Vinogradova. Responses arrive from Olga's email, but are suspicious because of their perfect English.|
+|11 Apr 2016||Mifsud responds with news he is traveling to Moscow on the 18th for a Valdai Discussion Club meeting, sponsored by the Russian International Affairs Council, funded by Russia's Ministry of Foreign Affairs.|
 |12 Apr 2016|London|Vinogradova emails Papadopoulos stating the Russian Federation "would love to welcome" Donald Trump<br>Papadopoulos communicates this to Stephen Miller|
+|18 Apr 2016|London|Mifsud introduces Papadopoulos by email to Ivan Timofeev, program director at Russian Int'l Affairs Council. Timofeev describes his connections to the Ministry of Foreign Affairs, suggests a meeting in London or Moscow. Papadopoulos relays news to Trump campaign.|
 |26 Apr 2016|London|Papadopoulos and Mifsud breakfast at Andaz Hotel, near Liverpool Street Station<br>Mifsud tells Papadopoulus that the Russians have "dirt" on Hillary Clinton in thousands of "Emails of Clinton"|
 ||||
-|May 2016|London|"Two military attaches at the US embassy in London, Terrance Dudley and Gregory Baker" reach out to George Papadopoulus to set up a meeting.|
-|May 2016|London|Dudley and George Baker meet Papadopoulos at the Army and Navy Club.|
+|01 May 2016||Trump delivers foreign policy address, co-authored by Papadopoulos, at Center for National Interest.|
+|May 2016||Christian Cantor calls Papadopoulos and says he wants to introduce Papadopoulos to his girlfriend, Erika Thompson. Cantor, Thompson and Papadopoulos meet at the pub. Erika is introduced as a member of the Australian High Commission (Embassy) and assistant to High Commissioner (Ambassador) Alexander Downer.
+|03 May 2016||Times of London political editor Francis Elliott calls Papadopoulos for an interview They meet at an Italian restaurant in Oxford Circus. Elliott asks if David Cameron should apologize for making harsh remarks about Trump. Papadopoulos responds that Cameron's remarks were unbecoming and eh shouldn't interfere. The Times website: "Say Sorry to Trump or Risk Special Relationship, Cameron Told."|
+|05 May 2016|London|"Two military attaches at the US embassy in London, Terrance Dudley and Gregory Baker" reach out to George Papadopoulus to set up a meeting.|
+|May 2016|London|Terrence Dudley and Gregory Baker from US Embassy meet Papadopoulos at the Army and Navy Club.|
+|6 May 2016||Erika Thompson sends email invite to Papadopoulos|
 |10 May 2016|London|George Papadopoulos meets Erika Thompson and Alexander Downer at the Kensington Wine Rooms.<br>Downer claims Papadopoulos told him Russians have a "surprise" or some damaging material related to Hillary Clinton." Papadopoulos claims no memory of making such statements.|
 |May 2016||Papadopoulus sends multiple emails to Corey Lewandowski. Larry C. Johnson|
 |May 2016||NSA and GCHQ intercept Papadopoulos' emails. Larry C. Johnson|
