@@ -117,12 +117,13 @@
 ||Martin Kohlhaussen|Hakluyt|
 ||David Kramer||
 ### L
-||
-|---|
-|Patrick Lawrence|
-|Edward Lieberman|
-|Evelyn Lieberman|
-|Dafna Linzer|
+||||
+|---|---|---|
+||Patrick Lawrence||
+||Edward Lieberman||
+||Evelyn Lieberman||
+||Dafna Linzer||
+|[[images/loretta-lynch.png]]|Loretta Lynch|
 ### M
 ||||
 |---|---|---|
