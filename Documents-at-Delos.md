@@ -28,7 +28,7 @@
   
 [Kurt Volker Testimony before House of Representatives Committees](docs/428765582-Full-Statement-from-U-S-Ukraine-Envoy-Ambassador-Kurt-Volker-on-October-3-2019.pdf), scribd.com by The Federalist, 3 Oct 2019.  
   
-[US v. Papadopoulous Statement of the Offense](docs/United_States_of_America_v._George_Papadopolous.pdf) US District Court for the District of Columbia, Case 1:17-cr-00182-RDM *SEALED* Document 19 Filed 10/05/17.  
+[US v. Papadopoulous Statement of the Offense](docs/United_States_of_America_v._George_Papadopoulos.pdf) US District Court for the District of Columbia, Case 1:17-cr-00182-RDM *SEALED* Document 19 Filed 10/05/17.  
   
 
 
