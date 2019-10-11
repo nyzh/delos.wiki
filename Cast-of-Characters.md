@@ -139,7 +139,7 @@
 ||Nadia McConnell||
 ||Donald McGahn|Attorney|
 ||Scott Meisler||
-||Joseph Mifsud|"Maltese Professor"<br>Offers Papapdopoulos a meeting betw Trump and Putin<br>Introduces Papadopoulos to "Olga Vinogradova", ostensibly Vladimir Putin's niece|
+|[[images/joseph-mifsud.png]]|Joseph Mifsud|"Maltese Professor"<br>Offers Papapdopoulos a meeting betw Trump and Putin<br>Introduces Papadopoulos to "Olga Vinogradova", ostensibly Vladimir Putin's niece|
 ||Lukas Mikelionis||
 |[[images/stephen-miller.png]]|Stephen Miller||
 |[[images/sergei-millian.png]]|Sergei Millian|"Source D" in the Steele Dossier|
