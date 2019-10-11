@@ -38,9 +38,18 @@
 |May 2016||NSA and GCHQ intercept Papadopoulos' emails. Larry C. Johnson|
 |||Papadopoulos' emails are unmasked. Larry C. Johnson|
 ||||
+|31 Oct 2016||Mother Jones reporter David Corn reports that a "former senior intelligence officer for a Western country who specialized in Russian counterintelligence" provided the FBI with memos asserting Trump had covert relationships with Russia.|
+||||
 |06 Jan 2017|Washington D.C.|James Comey, John Brennan and James Clapper meet with Donald Trump. Comey lingers to inform Trump alone of salacious Steele Dossier allegations.|
 |07 Jan 2017|Washington D.C.|James Comey "memorializes" his 6-Jan meeting with President Trump in an email sent to Andrew McCabe, James A. Baker and James E. Rybicki|
+[10 Jan 2017||Website Buzzfeed publishes the Steele Document that Corn cited.?
 |10 Jan 2017||CNN runs story about the 6-Jan meeting (Trump, Comey, McCabe, Baker, Rybicki), "Intel chiefs present Trump with claims of Russian efforts to compromise him."|
+||||
+|Dec 2016||Papadopoulos meets Fr. Alex Karloutsos, Public Affairs head of Greek Orthodox Archdiocese of America. Karloutsos is close to the Clintons and Joseph Biden but also meets with Mike Pence.
+||||
+|20 Jan 2017||Donald Trump is inaugurated the 45th US President|
+|21 Jan 2017||Sergei Millian reachs out to Papadopoulos for drinks. They meet at Russia House near Dupont Circle with a friend of Sergei's. Sergei says he just met with John McCain along with Mike Costache and Sergei's friend, who remarks that Sergei works for the FBI.| 
+|24 Jan 2017||Wall Street Journal reports Sergei Millian is source D and E of Steele Dossier and that his real name is Siarhei Kukutz of Atlanta and New York.|
 ||||
 |Jul 2017|Tel Aviv|George Papadopoulos is given $10,000 USD as a retainer.|
 |Jul 2017||Papadopoulos leaves the $10,000 with a lawyer in Greece before traveling home.|
