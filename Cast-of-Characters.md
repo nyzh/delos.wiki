@@ -9,7 +9,7 @@
 ||Trisha Anderson||
 ||Greg Andres||
 |[[images/julian-assange.png]]|Julian Assange|Wikileaks Founder|
-||Cheryl Atkinson||
+||Sharyl Attkisson||
 ||Rush Atkinson||
 ### B
 ||||
