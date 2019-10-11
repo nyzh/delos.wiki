@@ -1,8 +1,10 @@
-Hillary Clinton Emails - DNC Breach  
+2016 Election - Clinton Campaign and DNC Breach  
   
 [SecureWorks Threat Group-4127 Targets Hillary Clinton Presidential Campaign](docs/Threat.Group-4127.Targets.Hillary.Clinton.Presidential.Campaign.-.Dell.Secureworks.pdf) SecureWorks Counter Threat Unit Threat Intelligence, 16 Jun 2016.  
   
 [US DOJ OIG A Review of Various Actions by the Federal Bureau of Investigation and Department of Justice in Advance of the 2016 Election](docs/A_Review_of_Various_Actions_by_the_FBI_and_DOJ_in_Advance_of_the_2016_Election.pdf) US Department of Justice Office of the Inspector General, Oversight and Review Division, 11 Jun 2018.
+  
+[US House Report on Russian Active Measures Minority Report](docs/HRPT-115-2_Minority_Views.pdf) US House of Representatives Permanent Select Committee on Intelligence, Devin Nunes Chair, 26 Mar 2018.  
   
 Hillary Clinton Emails - Seth Rich  
   
