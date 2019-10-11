@@ -27,3 +27,8 @@
 [US DOJ OIG A Review of Various Actions by the Federal Bureau of Investigation and Department of Justice in Advance of the 2016 Election](docs/A_Review_of_Various_Actions_by_the_FBI_and_DOJ_in_Advance_of_the_2016_Election.pdf) US Department of Justice Office of the Inspector General, Oversight and Review Division, 11 Jun 2018.
   
 [Kurt Volker Testimony before House of Representatives Committees](docs/428765582-Full-Statement-from-U-S-Ukraine-Envoy-Ambassador-Kurt-Volker-on-October-3-2019.pdf), scribd.com by The Federalist, 3 Oct 2019.  
+  
+[US v. Papadopoulous Satetemnet of the Offense](docs/United_States_of_America_v._George_Papadopolous.pdf) US District Court for the District of Columbia, Case 1:17-cr-00182-RDM *SEALED* Document 19 Filed 10/05/17.  
+  
+
+
