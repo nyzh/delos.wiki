@@ -84,7 +84,7 @@
 ### H
 ||||
 |---|---|---|
-||David Ha'ivri|Political Strategist<br>Introduced Charles Tawil to George Papadopoulos|
+|[[images/david-haivri.png]]|David Ha'ivri|Political Strategist<br>Introduced Charles Tawil to George Papadopoulos|
 |[[images/stefan-halper.png]]|Stefan Halper|Former CIA Employee<br>Hakluyt<br>FBI Informant<br>Met with Papadopoulos, Carter Page and Sam Clovis|
 ||Sir Anthony Hammond|Hakluyt|
 ||Luke Harding|Hakluyt|
