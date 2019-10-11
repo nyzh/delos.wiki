@@ -10,7 +10,6 @@
 |Sep 2015|London|George Papadopoulos joins energy conference hosting company Energy Stream.|
 |26 Oct 2015|London|Energy Stream hosts the London Oil and Gas Forum at Rag Army & Navy Club. At this point, Papadopoulos senses his positions are at odds with US State Department policies. These feelings are reinforced by interactions with Matthew Bryza, former US Ambassador to Azerbaijan.|
 |Dec 2015||George Papadopoulos is approached by Nagi Khalid Idris who offers him a position at London Centre of International Law and Practice (LCILP).|
-||||
 |2016|Alexandria, Virginia|George Papadopoulos works briefly for the Ben Carson US Presidential campaign before returning to the LCILP.|
 |March 2016|London|At LCILP, Papadopoulos writes again to Lewandowski, who responds and puts Papadopoulos in contact with Michael Glassner, Trump campaign cmte executive director. Sam Clovis is putting together a foriegn policy team. Nagi is hostile to idea of Papadopoulos working for Trump. Clovis offers Papadopoulos an unpaid advisory role. The next day, Nagi urges Papadopolous to meet Joseph Mifsud in Rome and introduces Arvinder Sambei.|
 |12 Mar 2016|Rome|Papadopoulos arrives at Link Campus University<br>Nagi introduces Joseph Mifsud<br>Mifsud and Papadopoulus dine at Trattoria al Moro<br>Mifsud offers to set up a meeting between Trump and Putin.|
@@ -26,7 +25,6 @@
 |12 Apr 2016|London|Vinogradova emails Papadopoulos stating the Russian Federation "would love to welcome" Donald Trump<br>Papadopoulos communicates this to Stephen Miller|
 |18 Apr 2016|London|Mifsud introduces Papadopoulos by email to Ivan Timofeev, program director at Russian Int'l Affairs Council. Timofeev describes his connections to the Ministry of Foreign Affairs, suggests a meeting in London or Moscow. Papadopoulos relays news to Trump campaign.|
 |26 Apr 2016|London|Papadopoulos and Mifsud breakfast at Andaz Hotel, near Liverpool Street Station<br>Mifsud tells Papadopoulus that the Russians have "dirt" on Hillary Clinton in thousands of "Emails of Clinton"|
-||||
 |01 May 2016||Trump delivers foreign policy address, co-authored by Papadopoulos, at Center for National Interest.|
 |May 2016||Christian Cantor calls Papadopoulos and says he wants to introduce Papadopoulos to his girlfriend, Erika Thompson. Cantor, Thompson and Papadopoulos meet at the pub. Erika is introduced as a member of the Australian High Commission (Embassy) and assistant to High Commissioner (Ambassador) Alexander Downer.
 |03 May 2016||Times of London political editor Francis Elliott calls Papadopoulos for an interview They meet at an Italian restaurant in Oxford Circus. Elliott asks if David Cameron should apologize for making harsh remarks about Trump. Papadopoulos responds that Cameron's remarks were unbecoming and eh shouldn't interfere. The Times website: "Say Sorry to Trump or Risk Special Relationship, Cameron Told."|
@@ -37,6 +35,17 @@
 |May 2016||Papadopoulus sends multiple emails to Corey Lewandowski. Larry C. Johnson|
 |May 2016||NSA and GCHQ intercept Papadopoulos' emails. Larry C. Johnson|
 |||Papadopoulos' emails are unmasked. Larry C. Johnson|
+|||Sources suggest Downer was in direct contact with Elizabeth Dibble, US Deputy Cheif of Mission at US Embassy in London. Dibble was in close touch with Gregory Baker and Terrance Dudley.|
+|May 2016||Papadopoulos to Athens for a working vacation, schedules meeting with Greek Defense Minister Panos Kammenos. Kammenos wants to discuss moving US nukes from Incirlik to Souda Bay, Crete. Kammenos arranges meetings for Papadopoulos with Egyptian contacts.|
+|May 2016||Papadopoulos meets with US Defense Attache of US Embassy Greece Capt. Robert Palm, Jr and helps intermediate a meeting between Palm and Kammenos.|
+|26 May 2016|Athens|Papadopolous meets Greek Foreign Minister Nikolaos Kotzias, but mentions the Russians may have Clinton emails.|
+|Jun 2016|Chicago|Papadopolous relocates to his mother's home and plans to attend the Republican National Convention.|
+|20 Jun 2016||Trump Campaign Manager Corey Lewandowksi is fired.|
+|15 Jul 2016||"Sergei Millian" sends a LinkedIn note to Papadopoulos claiming close connections to Russian leadership and offers assistance.|
+|20 Jul 2016||Papadopoulos speaks at the "Defining America's Role in Global Affairs" at City Club in Cleveland with US Senator Bob Corker, Senate Foreign Relations Cmte Chair, Pennsylvania Representative Tom Marino and Florida Rep Ted Yoho and EU Representative to Washington David O'Sullivan. Japanese Diplomat Nagano Masamitsu invites Papadopolous for coffee. At the RNC, Papadopoulos extends connections with the Trump team.|
+|Jul 2016|New York|Papadopoulos meets Sergei Millian at the Andaz Hotel. Millian says he knows Michael Cohen very well and represented Trump's real estate project Trump Hollywood in Russia and can introduce Papadopoulos to a lot of people in Russia.|
+|Jul 2016||Millian emails Papadopoulos with invitation to an energy conference in Moscow. Rick Dearborn response, "No. Don't waste your time."|
+
 ||||
 |31 Oct 2016||Mother Jones reporter David Corn reports that a "former senior intelligence officer for a Western country who specialized in Russian counterintelligence" provided the FBI with memos asserting Trump had covert relationships with Russia.|
 ||||
