@@ -4,9 +4,11 @@
   
 [US DOJ OIG A Review of Various Actions by the Federal Bureau of Investigation and Department of Justice in Advance of the 2016 Election](docs/A_Review_of_Various_Actions_by_the_FBI_and_DOJ_in_Advance_of_the_2016_Election.pdf) US Department of Justice Office of the Inspector General, Oversight and Review Division, 11 Jun 2018.
   
+[US House Report on Russian Active Measures](docs/HRPT-115-1_1-p1-U3.pdf) US House of Representatives Permanent Select Committee on Intelligence, 26 Mar 2018.
+  
 [US House Report on Russian Active Measures Minority Report](docs/HRPT-115-2_Minority_Views.pdf) US House of Representatives Permanent Select Committee on Intelligence, Devin Nunes Chair, 26 Mar 2018.  
   
-Hillary Clinton Emails - Seth Rich  
+2016 Election - Seth Rich Investigation  
   
 [Edward Butowsky Complaint in re Seth Rich, Wikileaks, Julian Assange, Ellen Ratner](docs/417578836-Butowsky-Complaint.pdf), US District Court Eastern District of Texas, Sherman Division, Case No 4:19-cv-00180-ALM-KPJ Document 61-1 Filed 07/15/19, scribd.com by The Conservative Treehouse, 15 Jul 2019.  
   
