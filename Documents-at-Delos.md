@@ -28,7 +28,9 @@ Operation Crossfire Hurricane - Steele Dossier
   
 Operation Crossfire Hurricane - George Papadopoulos  
   
-[US v. Papadopoulous Statement of the Offense](docs/United_States_of_America_v._George_Papadopoulos.pdf) US District Court for the District of Columbia, Case 1:17-cr-00182-RDM *SEALED* Document 19 Filed 10/05/17.  
+[US v. Papadopoulos Criminal Information](docs/George_Papadopoulos_Criminal_Information.pdf) US District Court for the District of Columbia, Case 1:17-cr-00182-RDM *SEALED* Document 8 filed 10/03/17, scribd.com, retrieved 8 Oct 2019.  
+  
+[US v. Papadopoulous Statement of the Offense](docs/United_States_of_America_v._George_Papadopoulos.pdf) US District Court for the District of Columbia, Case 1:17-cr-00182-RDM *SEALED* Document 19 Filed 10/05/17, scribd.com, retrieved 8 Oct 2019.  
   
 [US House Committees Interview of George Papadopoulos](docs/Papadopoulos-10.25.18-Interview-Transcript-Redacted.pdf) US House of Representatives Judiciary and Government Reform and Oversight Cmtes, 25 Oct 2018.  
   
