@@ -38,12 +38,12 @@
 ||Jonathan Clarke|Hakluyt|
 |[[images/hillary-clinton.png]]|Hillary Rodham Clinton||
 |[[images/bill-clinton.png]]|William Jefferson Clinton|US President, 1993-2001|
-||Sam Clovis||
+|[[images/sam-clovis.png]]|Sam Clovis||
 |[[images/michael-cohen.png]]|Michael Cohen||
 ||James B. Comey|FBI Director under Barack Obama|
 ||Jeremy Connell|Hakluyt|
 |[[images/giuseppe-conte.png]]|Giuseppe Conte||
-||David Corn||
+|[[images/david-corn.png]]|David Corn||
 ||Keith Craig|Hakluyt|
 ||Sir Brian Cubbon|Hakluyt|
 ### D
@@ -132,7 +132,7 @@
 ||||
 |---|---|---|
 ||Paul Manafort||
-||Simona Mangiante||
+|[[images/simona-mangiante.png]]|Simona Mangiante||
 ||Iryna Mazur||
 ||Andrew McCabe||
 |[[images/john-mccain.png]]|John McCain|US Senator, Arizona|
@@ -142,7 +142,7 @@
 ||Joseph Mifsud|"Maltese Professor"<br>Offers Papapdopoulos a meeting betw Trump and Putin<br>Introduces Papadopoulos to "Olga Vinogradova", ostensibly Vladimir Putin's niece|
 ||Lukas Mikelionis||
 |[[images/stephen-miller.png]]|Stephen Miller||
-||Sergei Millian|"Source D" in the Steele Dossier|
+|[[images/sergei-millian.png]]|Sergei Millian|"Source D" in the Steele Dossier|
 ||Cheryl Mills||
 ||Marco Minniti||
 ||Robert S. Mueller|Former FBI Director<br>Special Prosecutor investigating "Russian Interference" in 2016 US Presidential election|
@@ -165,12 +165,12 @@
 ### P
 ||||
 |---|---|---|
-||Carter Page||
+|[[images/carter-page.png]]|Carter Page||
 ||Lisa Page||
 ||Alessandro Pansa||
-||George Papadopoulos|Hudson Institute energy policy expert<br>Trump Presidential campaign adviser|
+|[[images/george-papadopoulos.png]]|George Papadopoulos|Hudson Institute energy policy expert<br>Trump Presidential campaign adviser|
 ||Frederico Pereno||
-||Walid Phares||
+|[[images/walid-phares.png]]|Walid Phares||
 ||Roberta Pinotti||
 ||John Podesta||
 ||Sidney Powell|Attorney<br>Represeted Lt. Gen. Michael Flynn|
@@ -193,7 +193,7 @@
 ||Seth Rich|Democratic National Committee employee|
 ||Brian Richardson||
 ||Susan Rice||
-||Stephen Roh|Part owner of Link Campus University<br>Attorney for Joseph Mifsud<br>Authored a book asserting Mifsud's allegiance to Western intelligence|
+|[[images/stephan-roh.png]]|Stephen Roh|Part owner of Link Campus University<br>Attorney for Joseph Mifsud<br>Authored a book asserting Mifsud's allegiance to Western intelligence|
 |[[images/rod-rosenstein.png]]|Rod Rosenstein||
 |[[images/james-rybicki.png]]|James E. Rybicki||
 ### S
@@ -223,9 +223,9 @@
 ||||
 |---|---|---|
 ||Strobe Talbott||
-||Charles Tawill|FBI Informant<br>Met Papadopolous in Mykonos<br>Offered trip to Israel to Papadopoulos<br>Gave Papadopoulos $10,000 USD in cash<br>Reported by Wikileaks to be a State Department Informant<br>Consultant, Gestomar (LinkedIn)|
+|[[images/charles-tawil.png]]|Charles Tawil|FBI Informant<br>Met Papadopolous in Mykonos<br>Offered trip to Israel to Papadopoulos<br>Gave Papadopoulos $10,000 USD in cash<br>Reported by Wikileaks to be a State Department Informant<br>Consultant, Gestomar (LinkedIn)|
 |[[images/erika-thompson.png]]|Erika Thompson|Political counsellor at the Australian High Commission in London<br>Girlfriend of Christian Cantor in 2016<br>Met George Papadopoulos in London with Alexander Downer|
-||Ivan Timofeev|Introduced by Joseph Mifsud by email to George Papadopoulos|
+|[[images/ivan-timofeev.png]]|Ivan Timofeev|Introduced by Joseph Mifsud by email to George Papadopoulos|
 ||Anthony Trenga||
 ||Vyacheslav Trubnikov||
 |[[images/donald-trump.png]]|Donald John Trump||
