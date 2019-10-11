@@ -142,7 +142,7 @@
 |[[images/joseph-mifsud.png]]|Joseph Mifsud|"Maltese Professor"<br>Offers Papapdopoulos a meeting betw Trump and Putin<br>Introduces Papadopoulos to "Olga Vinogradova", ostensibly Vladimir Putin's niece|
 ||Lukas Mikelionis||
 |[[images/stephen-miller.png]]|Stephen Miller||
-|[[images/sergei-millian.png]]|Sergei Millian|"Source D" in the Steele Dossier|
+|[[images/sergei-millian.png]]|Sergei Millian|Sources "D" and "E" in the Steele Dossier|
 ||Cheryl Mills||
 ||Marco Minniti||
 ||Robert S. Mueller|Former FBI Director<br>Special Prosecutor investigating "Russian Interference" in 2016 US Presidential election|
