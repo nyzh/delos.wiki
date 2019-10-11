@@ -55,6 +55,14 @@ https://www.emptywheel.net/2018/01/02/two-months-after-papadopoulos-plea-reveale
 https://docs.house.gov/meetings/IG/IG00/20180322/108023/HRPT-115-1_1-p1-U3.pdf  
 ### P
 #### George Papadopoulos
+[Mark Meadows mention](https://247sports.com/college/texas-tech/Board/102960/Contents/Charles-Tawil-124080687/)  
+[Conservative Treehouse](https://theconservativetreehouse.com/2018/10/31/interesting-tweets-from-representative-mark-meadows-and-fbi-target-george-papadopoulos/)  
+[Wikileaks Cable Identifying Tawil as source](https://www.wikileaks.org/plusd/cables/06PRETORIA5018_a.html)  
+[Papadopolous interview with Dan Bongino](https://bongino.com/the-george-papadopoulos-interview-youve-been-waiting-for/)  
+[George and Simona interview with Jake Tapper](http://edition.cnn.com/TRANSCRIPTS/1809/07/csr.01.html) edition.cnn.com, retrieved 11 Oct 2019.  
+[Charles Tawil CIA Asset?](https://threadreaderapp.com/thread/1059215531105009665.html) theadreaderapp.com, retrieved 11 Oct 2019.  
+[Charles Tawil diputes Papadopoulos](https://www.timesofisrael.com/israeli-named-by-trump-russia-probe-convict-dismisses-absurd-spy-allegations/) timesofisrael.com, retrieved 11 Oct 2019.  
+[David Ha'irvri and Charles Tawil](https://dailycaller.com/2018/08/20/papadopoulos-foreign-payment/) dailycaller.com, retrieved 11 Oct 2019.  
 [Papadopoulos a Massad Target?](https://iranian.com/2018/08/28/israeli-spying-on-trump/) Israeli Spying on Trump, The Iranian, 28 Aug 2018.  
 [Notice in Response to the Court's Order of April 1, 2019](https://www.documentcloud.org/documents/5805014-Notice-Other.html) US District Court for the District of Columbia, 8-April-2019.  
 [Did George Papadopoulos Just Prove the FBI Lied?](https://www.thepostemail.com/2019/05/11/did-george-papadopoulos-just-prove-the-fbi-lied/) Rondeau, Sharon, "The Post & Email", 11-May-2019.  
