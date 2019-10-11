@@ -1,34 +1,44 @@
+Hillary Clinton Emails - DNC Breach  
+  
+[SecureWorks Threat Group-4127 Targets Hillary Clinton Presidential Campaign](docs/Threat.Group-4127.Targets.Hillary.Clinton.Presidential.Campaign.-.Dell.Secureworks.pdf) SecureWorks Counter Threat Unit Threat Intelligence, 16 Jun 2016.  
+  
+[US DOJ OIG A Review of Various Actions by the Federal Bureau of Investigation and Department of Justice in Advance of the 2016 Election](docs/A_Review_of_Various_Actions_by_the_FBI_and_DOJ_in_Advance_of_the_2016_Election.pdf) US Department of Justice Office of the Inspector General, Oversight and Review Division, 11 Jun 2018.
+  
+Hillary Clinton Emails - Seth Rich  
+  
 [Edward Butowsky Complaint in re Seth Rich, Wikileaks, Julian Assange, Ellen Ratner](docs/417578836-Butowsky-Complaint.pdf), US District Court Eastern District of Texas, Sherman Division, Case No 4:19-cv-00180-ALM-KPJ Document 61-1 Filed 07/15/19, scribd.com by The Conservative Treehouse, 15 Jul 2019.  
   
+Operation Crossfire Hurricane - Steele Dossier  
+  
+[Glenn Simpson Interview with US House Permanent Select Committee on Intelligence](docs/HTMG-115-IG00-20180118-SD001.pdf), UNCLASSIFIED US House of Representatives, 8 Nov 2017.  
+  
+[Glenn Simpson Interview with US House Permanent Select Committee on Intelligence](docs/HTMG-115-IG00-20180118-SD002.pdf), UNCLASSIFIED US House of Representatives, 14 Nov 2017.  
+  
+[Kathleen A. Kavalec Written Interview Notes with Christopher Steele](docs/Kavalec-USDoS-C06751858.pdf), UNCLASSIFIED US Dept of State, Case No F-2018-04736 Doc No C06751858, 6 May 2019.  
+
+[Kathleen A. Kavalec Less Redacted Memo](docs/409364009-Kavalec-Less-Redacted-Memo.pdf) UNCLASSIFIED US Department of State Case No F-2018-04736 Doc No C06679743 6 May 2019.  
+  
+[In re: Kavalec Emails to Bruce Ohr](docs/410876042-JW-v-DOJ-Ohr-Steele-01854-1.pdf) US Department of Justice interim response to FOIA request, FOIA 01854 Judicial Watch v. DOJ (Ohr, Steele), 13 May 2019.   
+  
 [James Comey Notes after 6 Jan 2017 Trump Tower Meeting](docs/Comey-Memo-7-Jan-2017.pdf), email from James Comey to Andrew McCabe, James A. Baker, James E. Rybicki, 7 Jan 2017.  
-    
+  
+Operation Crossfire Hurricane - George Papadopoulos  
+  
+[US v. Papadopoulous Statement of the Offense](docs/United_States_of_America_v._George_Papadopoulos.pdf) US District Court for the District of Columbia, Case 1:17-cr-00182-RDM *SEALED* Document 19 Filed 10/05/17.  
+  
+Operation Crossfire Hurricane - Michael Flynn  
+  
 [In re: Michael Flynn, FBI 302](docs/412589985-Flynn-Doc-85.pdf) US Federal Bureau of Investigation Case 1:17-cr-00232-EGS Document 85 Filed 06/06/19, scribd.com by Roscoe B Davis, 6 Jun 2019.   
   
 [In re: Michael Flynn, Sentencing Recommendations Memo](docs/Flynn-Sentencing-Recommendation.pdf) US District Court for the District of Columbia, Case 1:17-cr-00232-EGS Document 46 Filed 12/04/18, documentcloud.org, retrieved 8 Oct 2019.  
   
 [In re: Michael Flynn, Brief in Support of Motion to Compel Brady Material and Order to Show Cause](docs/423830982-US-v-Flynn-Brief-in-Support-of-Motion-to-Compel-Brady-Material-and-Order-to-Show-Cause.pdf)  US District Court for the District of Columbia, Case 1:17-cr-00232-EGS Document 109 Filed 08/30/19, scribd.com by Techno Fog, 30 Aug 2019.  
   
-[Kathleen A. Kavalec Written Interview Notes with Christopher Steele](docs/Kavalec-USDoS-C06751858.pdf), UNCLASSIFIED US Dept of State, Case No F-2018-04736 Doc No C06751858, 6 May 2019.  
-  
-[Kathleen A. Kavalec Less Redacted Memo](docs/409364009-Kavalec-Less-Redacted-Memo.pdf) UNCLASSIFIED US Department of State Case No F-2018-04736 Doc No C06679743 6 May 2019.  
-  
-[In re: Kavalec Emails to Bruce Ohr](docs/410876042-JW-v-DOJ-Ohr-Steele-01854-1.pdf) US Department of Justice interim response to FOIA request, FOIA 01854 Judicial Watch v. DOJ (Ohr, Steele), 13 May 2019.   
-  
-[SecureWorks Threat Group-4127 Targets Hillary Clinton Presidential Campaign](docs/Threat.Group-4127.Targets.Hillary.Clinton.Presidential.Campaign.-.Dell.Secureworks.pdf) SecureWorks Counter Threat Unit Threat Intelligence, 16 Jun 2016.  
-  
-[Yuriy Sevruk Meeting Memo 6 Apr 2019](docs/427616178-Ukraine-PGO-Memo-Translation.pdf), scribd.com by John Solomon, 26 Sep 2019.
-
-[Viktor Mikolajovich Shokin Witness Statement of 4 Sep 2019](docs/427618359-Shokin-Statement.pdf), scribd.com by John Solomon, 26 Sep 2019.
-
-[Glenn Simpson Interview with US House Permanent Select Committee on Intelligence](docs/HTMG-115-IG00-20180118-SD001.pdf), UNCLASSIFIED US House of Representatives, 8 Nov 2017.  
-  
-[Glenn Simpson Interview with US House Permanent Select Committee on Intelligence](docs/HTMG-115-IG00-20180118-SD002.pdf), UNCLASSIFIED US House of Representatives, 14 Nov 2017.  
-  
-[US DOJ OIG A Review of Various Actions by the Federal Bureau of Investigation and Department of Justice in Advance of the 2016 Election](docs/A_Review_of_Various_Actions_by_the_FBI_and_DOJ_in_Advance_of_the_2016_Election.pdf) US Department of Justice Office of the Inspector General, Oversight and Review Division, 11 Jun 2018.
+Impeachment Efforts - Ukraine  
   
 [Kurt Volker Testimony before House of Representatives Committees](docs/428765582-Full-Statement-from-U-S-Ukraine-Envoy-Ambassador-Kurt-Volker-on-October-3-2019.pdf), scribd.com by The Federalist, 3 Oct 2019.  
   
-[US v. Papadopoulous Statement of the Offense](docs/United_States_of_America_v._George_Papadopoulos.pdf) US District Court for the District of Columbia, Case 1:17-cr-00182-RDM *SEALED* Document 19 Filed 10/05/17.  
+[Yuriy Sevruk Meeting Memo 6 Apr 2019](docs/427616178-Ukraine-PGO-Memo-Translation.pdf), scribd.com by John Solomon, 26 Sep 2019.
   
-
-
+[Viktor Mikolajovich Shokin Witness Statement of 4 Sep 2019](docs/427618359-Shokin-Statement.pdf), scribd.com by John Solomon, 26 Sep 2019.
+  
