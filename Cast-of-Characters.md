@@ -84,6 +84,7 @@
 ### H
 ||||
 |---|---|---|
+||David Ha'ivri|Political Strategist<br>Introduced Charles Tawil to George Papadopoulos|
 |[[images/stefan-halper.png]]|Stefan Halper|Former CIA Employee<br>Hakluyt<br>FBI Informant<br>Met with Papadopoulos, Carter Page and Sam Clovis|
 ||Sir Anthony Hammond|Hakluyt|
 ||Luke Harding|Hakluyt|
@@ -222,7 +223,7 @@
 ||||
 |---|---|---|
 ||Strobe Talbott||
-||Charles Tawill|FBI Informant<br>Offered trip to Israel to Papadopoulos<br>Gave Papadopoulos $10,000 USD in cash<br>Reported by Wikileaks to be a State Department Informant|
+||Charles Tawill|FBI Informant<br>Met Papadopolous in Mykonos<br>Offered trip to Israel to Papadopoulos<br>Gave Papadopoulos $10,000 USD in cash<br>Reported by Wikileaks to be a State Department Informant<br>Consultant, Gestomar (LinkedIn)|
 |[[images/erika-thompson.png]]|Erika Thompson|Political counsellor at the Australian High Commission in London<br>Girlfriend of Christian Cantor in 2016<br>Met George Papadopoulos in London with Alexander Downer|
 ||Ivan Timofeev|Introduced by Joseph Mifsud by email to George Papadopoulos|
 ||Anthony Trenga||
