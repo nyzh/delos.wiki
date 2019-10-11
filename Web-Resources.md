@@ -55,6 +55,7 @@ https://www.emptywheel.net/2018/01/02/two-months-after-papadopoulos-plea-reveale
 https://docs.house.gov/meetings/IG/IG00/20180322/108023/HRPT-115-1_1-p1-U3.pdf  
 ### P
 #### George Papadopoulos
+[Papadopoulos a Massad Target?](https://iranian.com/2018/08/28/israeli-spying-on-trump/) Israeli Spying on Trump, The Iranian, 28 Aug 2018.  
 [Notice in Response to the Court's Order of April 1, 2019](https://www.documentcloud.org/documents/5805014-Notice-Other.html) US District Court for the District of Columbia, 8-April-2019.  
 [Did George Papadopoulos Just Prove the FBI Lied?](https://www.thepostemail.com/2019/05/11/did-george-papadopoulos-just-prove-the-fbi-lied/) Rondeau, Sharon, "The Post & Email", 11-May-2019.  
 [EXCLUSIVE: Cambridge Prof With CIA, MI6 Ties Met With Trump Adviser During Campaign, Beyond](https://dailycaller.com/2018/05/17/halper-trump-page-papadopoulos/) Chuck Ross, Daily Caller, 17 May 2019.  
