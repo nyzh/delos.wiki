@@ -53,6 +53,7 @@ https://web.archive.org/web/20150301040115/http://www.lcilp.org/staff/
 https://www.emptywheel.net/2018/01/02/two-months-after-papadopoulos-plea-revealed-mifsuds-past-still-being-scrubbed/  
 #### Mueller
 https://docs.house.gov/meetings/IG/IG00/20180322/108023/HRPT-115-1_1-p1-U3.pdf  
+https://heavy.com/news/2018/05/mueller-team-democrats/  
 ### P
 #### George Papadopoulos
 [Mark Meadows mention](https://247sports.com/college/texas-tech/Board/102960/Contents/Charles-Tawil-124080687/)  
