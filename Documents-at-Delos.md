@@ -26,6 +26,8 @@ Operation Crossfire Hurricane - George Papadopoulos
   
 [US v. Papadopoulous Statement of the Offense](docs/United_States_of_America_v._George_Papadopoulos.pdf) US District Court for the District of Columbia, Case 1:17-cr-00182-RDM *SEALED* Document 19 Filed 10/05/17.  
   
+[US House Committees Interview of George Papadopoulos](docs/Papadopoulos-10.25.18-Interview-Transcript-Redacted.pdf) US House of Representatives Judiciary and Government Reform and Oversight Cmtes, 25 Oct 2018.  
+  
 Operation Crossfire Hurricane - Michael Flynn  
   
 [In re: Michael Flynn, FBI 302](docs/412589985-Flynn-Doc-85.pdf) US Federal Bureau of Investigation Case 1:17-cr-00232-EGS Document 85 Filed 06/06/19, scribd.com by Roscoe B Davis, 6 Jun 2019.   
