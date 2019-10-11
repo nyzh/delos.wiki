@@ -38,6 +38,8 @@ Operation Crossfire Hurricane - Michael Flynn
   
 [US v. Michael Flynn Sentencing Recommendations Memo](docs/Flynn-Sentencing-Recommendation.pdf) US District Court for the District of Columbia, Case 1:17-cr-00232-EGS Document 46 Filed 12/04/18, documentcloud.org, retrieved 8 Oct 2019.  
   
+[US v. Michael Flynn Addendum to Government's Memorandum in Aid of Sentencing](docs/Flynn_Addendum_to_Sentencing_Recommendation.pdf) US District Court for the District of Columbia Case 1:17-cr-00232-EGS Document 46-1 Filed 12/04/18, scribd.com, retrieved 8 Oct 2019.  
+  
 [US v. Michael Flynn Defendant's Memorandum in Aid of Sentencing](docs/Flynn-50-Sentencing-Memo.pdf) US District Court for the District of Columbia Case 1:17-cr-00232-EGS Document 50 Filed 12/11/18, scribd.com, retrieved 8 Oct 2019.  
   
 [US v. Michael Flynn FBI 302](docs/412589985-Flynn-Doc-85.pdf) US District Court for the District of Columbia Case 1:17-cr-00232-EGS Document 85 Filed 06/06/19, scribd.com by Roscoe B Davis, 6 Jun 2019.   
