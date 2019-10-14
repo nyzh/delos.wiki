@@ -2,6 +2,8 @@
 |---|---|---|
 |1999|Rome|Link Campus University is founded as the Rome branch of the University of Malta. It later becomes an independent, privately-owned, for-profit institution, training CIA, FBI and MI6 agents and offering an MA in intelligence and security until 2016. Link has hosted CIA-sponsored events on campus including a three-day symposium in 2004, "New Frontiers of Intelligence Analysis," attended by Washington Post reporter David Ignatius, who reported that the featured speaker was CIA Deputy Director for Intelligence, Jami Miscik.|
 ||||
+|~2012||Simona Magiante meets Joseph Mifsud, introduced by Italian politician Gianni Pittella, MP, while Simona is an attorney working on child abduction cases in Brusels for the EU parliament.|
+||||
 |22 Oct 2013||George Papadopoulos with the Hudson Institute presents thesis of alignment with Israel, Cyprus and Greece at the "Power Shifts in the Eastern Mediterranean" conference. Papadopoulos is untrusting of an Islamist Turkey under Ergodan.|
 ||||
 |2014||Papadopoulus promotes capitalizing on Israel's newly found Mediterranean oil reserves through a pipeline not through Turkey, but to Egypt and Greece, ostensibly to be built by Noble Energy, a major sponsor of Hudson Institute. Papadopoulos indicates in "Deep State Target" that ExxonMobil, Chevron, BP and Shell "want in" and "Australian energy companies also make approaches." Note Shell, BP and Australian connections to Hakluyt and their associates Downer and Halper.|
@@ -10,6 +12,9 @@
 |Sep 2015|London|George Papadopoulos joins energy conference hosting company Energy Stream.|
 |26 Oct 2015|London|Energy Stream hosts the London Oil and Gas Forum at Rag Army & Navy Club. At this point, Papadopoulos senses his positions are at odds with US State Department policies. These feelings are reinforced by interactions with Matthew Bryza, former US Ambassador to Azerbaijan.|
 |Dec 2015||George Papadopoulos is approached by Nagi Khalid Idris who offers him a position at London Centre of International Law and Practice (LCILP).|
+||||
+|2016||Gianni Pittella suggests Simona Magiante work with Mifsud at LCILP. She moves there to start work but later becomes disenchanted.| 
+||||
 |2016|Alexandria, Virginia|George Papadopoulos works briefly for the Ben Carson US Presidential campaign before returning to the LCILP.|
 |March 2016|London|At LCILP, Papadopoulos writes again to Lewandowski, who responds and puts Papadopoulos in contact with Michael Glassner, Trump campaign cmte executive director. Sam Clovis is putting together a foriegn policy team. Nagi is hostile to idea of Papadopoulos working for Trump. Clovis offers Papadopoulos an unpaid advisory role. The next day, Nagi urges Papadopolous to meet Joseph Mifsud in Rome and introduces Arvinder Sambei.|
 |12 Mar 2016|Rome|Papadopoulos arrives at Link Campus University<br>Nagi introduces Joseph Mifsud<br>Mifsud and Papadopoulus dine at Trattoria al Moro<br>Mifsud offers to set up a meeting between Trump and Putin.|
@@ -79,11 +84,28 @@
 |20 Jan 2017||Donald Trump is inaugurated the 45th US President|
 |21 Jan 2017||Sergei Millian reachs out to Papadopoulos for drinks. They meet at Russia House near Dupont Circle with a friend of Sergei's. Sergei says he just met with John McCain along with Mike Costache and Sergei's friend, who remarks that Sergei works for the FBI.| 
 |24 Jan 2017||Wall Street Journal reports Sergei Millian is source D and E of Steele Dossier and that his real name is Siarhei Kukutz of Atlanta and New York.|
-|27 Jan 2017|Chicago|FBI phones Papadopoulos while at his mother's home. They are at the house. Two agents, Curtis Heide, Michael McSwain.
+|27 Jan 2017|Chicago|FBI phones Papadopoulos while at his mother's home. They are at the house. Two agents, Curtis Heide, Michael McSwain. They take Papadopoulos to FBI Chicago field office.|
+||Chicago|Question Papa about Russia and then Israel. He tells them about Mifsud and what Mifsud said the Russians had on Hillary Clinton. The agents don't react. Papadopoulos misremembers when he met Mifsud.|
+|31 Jan 2016||Curtis Heide calls Papadopoulos. Wants to meet, "bro". Papadopoulos wants his lawyer to attend but Heide pushes back. Papadopoulos agrees. Meet at George's Cafe in Andersonville. Heide says FBI wants Papadopoulos to wear a wire, go to London and entrap Mifsud. Heide reveals the FBI has been following Papadopoulos. Papadopolous' lawyers: George Berbas, Robert Stanley, Tom Breen, ask Papadopoulous to meet with FBI one more time.|
+|16 Feb 2017||FBI: Heide, McSwain, Kevin Clinesmith (FBI Lawyer) asks a lot about Mifsud's HRC email remark.|
+|~18 Feb 2017||Tom calls Papa with Clinesmith on the line. Clinesmith asks Papa if he remembers meeting Downer? Papa says yes. Clinesmith hangs up. Clinesmith is later booted off team for anti-Trump remarks. Papa closes his Facebook account.|
+|~19 Feb 2017||Papa has brunch in Lincoln Square with Omar Ahmed who gets a call from FBI about Papa. Another friend Jeffrey Wisemen gets a visit from the FBI at his house.|
+|10 Mar 2017||Papa gets notification from gmail that his account was hacked by "a governemnet entity". 
 ||||
-|Jul 2017|Tel Aviv|George Papadopoulos is given $10,000 USD as a retainer by Tawil.|
-|Jul 2017||Papadopoulos leaves the $10,000 with a lawyer in Greece before traveling home.|
-|27 Jul 2017|Washington D.C.|George Papadopoulos intercepted at Dulles Airport by FBI agents who searched his luggage. Papadopoulos infers from their frustrated demeanor they did not find what they expected. Papadopoulos recognized two agents as those who questioned him earlier in Chicago. He recalls one saying, "This is what happens when you work for Trump" and "This is what happens when you work with Russians."|
+|March 2017|Washington, D.C.|At AIPAC conf, david Ha'ivri contacts Papadopoulos about Charles Tawil, American-Israeli businessman. They fly to Chicago|
+|March 2017|Chicago|Lunch at Shallots in Skokie. Tawil is bald, 60-ish, wears glasses. Suit w/ bold red tie. Tawail says he attended Hadera Energy Conference in April 2016 "but Israeli intelligence wouldn't let me get near you." Tawil asks about ties to Russia, talks about his connections to Africa, mentions S.A. president Jacob Zuma. Charles photographs Papa and Ha'ivri togther.|
+|12 Apr 2017||Papa gets email from national reporter asking to meet.|
+|13 Apr 2017||Papa gets message from Rhonda Schwartz, head of investigations at ABC News, NYC, to meet.|
+|Apr 2017||1st reporter meets Papa, tells about FISA warrant on him by Mueller's team. They ask about Millian. Papa exits.|
+|Apr 2017||Papa to NYC to meet with Schwartz. Again about FISA warrant. Brian Ross enters, asks about bank/phone subpoenaes.|
+|May 2017||Jim Wolfe, security director of Senate Selecte Cmte on Intel calls Papa wanting documents. He agrees, but subpoenas arrive anyway. Papa plans to return to London. Papa is stopped at the airport by armed guards - military fatigues, black kevlar, assault rifles, asking about Papa's plans, his age, take his phone, contact information. They do not identify themselves.|
+|May 2017|Greece|Vacation with Simona. Papa is watched by four men. Papa gets a message from Tawil wanting to meet. Tawil flies to Mykonos to meet Papa. Note: Wikileaks connects Tawil to US Intel who provided info in South Africa. cf. Cable from US Ambassador to CIA, DIA, NSA and Sec State. Tawil seems to suggest Papa go on a business trip with him. Tawil offers money for Papa to "stand next to someone" and "We're going to figure something out." Tawil says he's a friend of Ugandan president Yoweri Museveni (tyrant). Talks about Jonathan Pollard(!) convicted US Intel analyst who sold classified docs to Israel. Tawil: "It wasn't our fault he got caught." Invites Papa to Israel to meet people and talk. Papa agrees to go and says (in his book) that he needs a contract and retainer. 
+||||
+|8 Jun 2017|Tel Aviv|Tawil takes Papap to meet Shai Arbel, ex-Israeli intel, runs Terrogence, used by CIA and FBI to monitor social media manipulation. Tawil books a hotel room, even though he lives in Tel Aviv. Weird. Offers Papa to stop by his room. George Papadopoulos is given $10,000 USD as a consulting retainer by Tawil. Papa accepts the cash.|
+|9 Jun 2017||Tawil and Pap fly to Cyprus to a remote town. Tawil pays cash for their rooms. Tawil says there will be more money for Papa if he introduces people to Jared Kushner and others.|
+|Mid June 2017||Papa to Thessaloniki for a trilateral energy summit with Benjamin Netanyahu and presidents of Greece and Cyprus. Papadopoulos leaves the $10,000 with a lawyer in Thessalonkiki and gets a receipt.|
+|Jun/Jul 2017|Naples|Papa and Simona; Papa meets her family. Visit to Capri, then back to Greece to meet some of his relatives. Papa to return to US - he has an interview scheduled with John Moody, executive VP of Fox News. Plane to Munich, then connection to D.C.|
+|27 Jul 2017|Washington D.C.|George Papadopoulos intercepted at Dulles Airport by FBI agents (Heide and McSwain and others) who searched his luggage. Papadopoulos infers from their frustrated demeanor they did not find what they expected. Papadopoulos recognized two agents as those who questioned him earlier in Chicago. He recalls one saying, "This is what happens when you work for Trump" and "This is what happens when you work with Russians."|
 ||||
 |14 Nov 2017|Washington D.C.|Jeff Sessions testifies before the House Judiciary Cmte on Justice Department oversight. Sessions testified that he pushed back on Papadopoulos' earlier suggestion to contact the Russians.|
 ||||
