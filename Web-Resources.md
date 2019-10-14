@@ -73,6 +73,8 @@ https://heavy.com/news/2018/05/mueller-team-democrats/
 [NYT FBI Government Investigator Trump](https://www.nytimes.com/2019/05/02/us/politics/fbi-government-investigator-trump.html?action=click&module=Top%20Stories&pgtype=Homepage)  
 https://turcopolier.typepad.com/sic_semper_tyrannis/2019/04/muellers-lies-about-george-papadopolous-by-larry-c-johnson.html  
 https://www.politico.com/story/2018/05/17/mueller-fbi-team-russia-probe-594345  
+https://www.zoominfo.com/p/Curtis-Heide/-1850032507  
+
 #### William Purves
 http://powerbase.info/index.php/William_Purves  
 ### R
