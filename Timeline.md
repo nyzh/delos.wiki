@@ -42,12 +42,32 @@
 |Jun 2016|Chicago|Papadopolous relocates to his mother's home and plans to attend the Republican National Convention.|
 |20 Jun 2016||Trump Campaign Manager Corey Lewandowksi is fired.|
 |15 Jul 2016||"Sergei Millian" sends a LinkedIn note to Papadopoulos claiming close connections to Russian leadership and offers assistance.|
-|20 Jul 2016||Papadopoulos speaks at the "Defining America's Role in Global Affairs" at City Club in Cleveland with US Senator Bob Corker, Senate Foreign Relations Cmte Chair, Pennsylvania Representative Tom Marino and Florida Rep Ted Yoho and EU Representative to Washington David O'Sullivan. Japanese Diplomat Nagano Masamitsu invites Papadopolous for coffee. At the RNC, Papadopoulos extends connections with the Trump team.|
-|Jul 2016|New York|Papadopoulos meets Sergei Millian at the Andaz Hotel. Millian says he knows Michael Cohen very well and represented Trump's real estate project Trump Hollywood in Russia and can introduce Papadopoulos to a lot of people in Russia.|
+|20 Jul 2016||Papadopoulos speaks at the "Defining America's Role in Global Affairs" at City Club in Cleveland with US Senator Bob Corker, Senate Foreign Relations Cmte Chair, Pennsylvania Representative Tom Marino and Florida Rep Ted Yoho and EU Representative to Washington David O'Sullivan. Japanese Diplomat Nagano Masamitsu invites Papadopolous for coffee. At the RNC, Papadopoulos extends connections with the Trump team. Dearborn. Glassner.|
+|~28 Jul 2016||Talia Leibovich, Asst Deputy Chief of Mission, Israeli Embassy, asks Papadopoulos to meet with Oded Joseph, deputy Israeli National Security Council Foreign Policy Division. Papadopoulos forwards to Dearborn and Glassner. They approve.|
+|Jul/Aug 2016|New York|Papadopoulos meets Sergei Millian at the Andaz Hotel. Again, phone-on-table. Millian says he knows Michael Cohen very well and represented Trump's real estate project Trump Hollywood in Russia and can introduce Papadopoulos to a lot of people in Russia.|
 |Jul 2016||Millian emails Papadopoulos with invitation to an energy conference in Moscow. Rick Dearborn response, "No. Don't waste your time."|
-
+||||
+|Aug 2016||Millian meets Papadopoulos in Astoria, Queens. Dinner and talk about Trump. Millian takes Papadopoulos for a drive and then stops to ask for a picture. Weird.|
+|Later in Aug 2016||Millian and Papadopoulos again meet, basement bar at Andaz hotel. Empty bar but another couple takes the table right next to them. Millian wants to talk about Russia. Papadopoulus pushes back.|
+||||
+|Sep 2016||Tobias Ellwood, British Foreign Ministry invites papdopoulus for a drink in New York. All about Russia. Papadopoulos relates Ellwood's concerns back to Dearborn.|
+|Sep 2016||Interfax contacts Bryan Lanza and Hope Hicks for an interview with Papadopoulos. Instructed to talk about sactions and US-Russia relations in Syria. Interviewed by Ksenia Baygarova at Hilton, Midtown NYC. 
+|Sep 2016||Stefan Halper emails Papapdopoulos with invite to London to discuss Leviathan natural gas field. Offers $3,000 and a flight to London. Halper: Reagan Admin spying on Carter; Close ties to Geo H.W. Bush. Father-in-law Ray Cline, top CIA during cold War; worked(?) with MI6. Close with Dearlove, while at Cambridge directing Cambridge Security Initiative - intel consulting group|
+|15 Sep 2016|London|Papadopoulos flies to London. Connaught Hotel. Messaged by "Azra Turk", Halper's "research assistant." They meet for a drink and she quizzes Papadopoulos about the campaign and Russia. |
+|Sep 2016|London|Papadopoulos and Halper meet at Traveler's Club in a private room. Azra Turk is present. Halper is hostile to Papadopoulos' position on energy vis-a-vis Turkey.|
+|Sep 2016|London|British Ministry of Foreign Affairs invites Papadopoulos to meet Tobias Ellwood. Papadopoulos wonders how they knew he was in town. They meet. Ellwood opposes Trump's support for Brexit. Odd because Ellwood is a Conservative. Questions turn to Iran and Russia.|
+|Sep 2016|London|Halper calls Papadopoulos back to invite to the Sofitel for a drink. They meet the next day. Phone on the table again. Leading questions on Russia. In context, news has "broke" about Russia "hacking" into the DNC.|
+|||Note: Halper had asked Papadopoulos for 1500 word report. Papadopoulos sent it, but never heard from Halper.|
+|||Papadopoulos' Egyptian contacts reach out. Egyptian president Abdel Fattah al-Sisi is going to NYC and wants to meet Trump. Papadopoulos emails Bannon and introduces him to Yasser El-Shemy, Egyptian Embassy in D.C. Bannon connects wiht El-Shemy and Egyptian Ambassador Yasser Reda to setup the meeting.|
+||See John Solomon article in The Hill ~Sep/Oct 2016 about Halper, Downer. Solomon reports that a Cambridge U. grad student who studied with Halper invited Carter Page to a London security conference. Page met with Halper and introduced him the Sam Clovis. Halper has a home in Falls Church, VA(?). Halper pitched himself to Clovis as a China expert. See article in Washington Examiner. Halper used this meeting as bona fides to reach out to Papadopoulos.|
+||||
+|7 Oct 2016||Washington Post publishes the "Grab them by the pussy" Trump-quote article." Sergei Millian calls for a meeting in Chicago re: business proposal.|
+|15 Oct 2016|Chicago|Millian and Papadopoulos meet at Trump Hotel & Tower. Millian wants to pay Papadopoulos $30,000 per month(!) to work as a PR consultant, funded by former Russian energy minister (not named). No contract. Flimsy pitch. Weird scarf indoors. Wearing a wire? Watched by group of four. Work for Trump and work for him. Papadopoulos says no. Millian backs out of dinner. |
 ||||
 |31 Oct 2016||Mother Jones reporter David Corn reports that a "former senior intelligence officer for a Western country who specialized in Russian counterintelligence" provided the FBI with memos asserting Trump had covert relationships with Russia.|
+||||
+|5 Nov 2016||Millian forwards email that he had sent to Hope Hicks to Papapdopoulos in response to a Financial Times article. Warns Papadopoulos to be cautious, watch his food, men in black, etc.|
+|9 Nov 2016||Trump wins the Presidential election.|
 ||||
 |06 Jan 2017|Washington D.C.|James Comey, John Brennan and James Clapper meet with Donald Trump. Comey lingers to inform Trump alone of salacious Steele Dossier allegations.|
 |07 Jan 2017|Washington D.C.|James Comey "memorializes" his 6-Jan meeting with President Trump in an email sent to Andrew McCabe, James A. Baker and James E. Rybicki|
@@ -59,8 +79,9 @@
 |20 Jan 2017||Donald Trump is inaugurated the 45th US President|
 |21 Jan 2017||Sergei Millian reachs out to Papadopoulos for drinks. They meet at Russia House near Dupont Circle with a friend of Sergei's. Sergei says he just met with John McCain along with Mike Costache and Sergei's friend, who remarks that Sergei works for the FBI.| 
 |24 Jan 2017||Wall Street Journal reports Sergei Millian is source D and E of Steele Dossier and that his real name is Siarhei Kukutz of Atlanta and New York.|
+|27 Jan 2017|Chicago|FBI phones Papadopoulos while at his mother's home. They are at the house. Two agents, Curtis Heide, Michael McSwain.
 ||||
-|Jul 2017|Tel Aviv|George Papadopoulos is given $10,000 USD as a retainer.|
+|Jul 2017|Tel Aviv|George Papadopoulos is given $10,000 USD as a retainer by Tawil.|
 |Jul 2017||Papadopoulos leaves the $10,000 with a lawyer in Greece before traveling home.|
 |27 Jul 2017|Washington D.C.|George Papadopoulos intercepted at Dulles Airport by FBI agents who searched his luggage. Papadopoulos infers from their frustrated demeanor they did not find what they expected. Papadopoulos recognized two agents as those who questioned him earlier in Chicago. He recalls one saying, "This is what happens when you work for Trump" and "This is what happens when you work with Russians."|
 ||||
