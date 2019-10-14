@@ -72,6 +72,7 @@ https://heavy.com/news/2018/05/mueller-team-democrats/
 [Stefan Halper's 'Assistant' In Papadopoulos Spy Operation Has Been Outed](https://dailycaller.com/2019/05/02/stefan-halper-spygate-papadopoulos/) Chuck Ross, Daily Caller, 2 May 2019.  
 [NYT FBI Government Investigator Trump](https://www.nytimes.com/2019/05/02/us/politics/fbi-government-investigator-trump.html?action=click&module=Top%20Stories&pgtype=Homepage)  
 https://turcopolier.typepad.com/sic_semper_tyrannis/2019/04/muellers-lies-about-george-papadopolous-by-larry-c-johnson.html  
+https://www.politico.com/story/2018/05/17/mueller-fbi-team-russia-probe-594345  
 #### William Purves
 http://powerbase.info/index.php/William_Purves  
 ### R
