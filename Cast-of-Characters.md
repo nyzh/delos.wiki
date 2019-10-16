@@ -9,7 +9,7 @@
 |[[images/trisha-anderson.png]]|Trisha Anderson||
 ||Greg Andres||
 |[[images/julian-assange.png]]|Julian Assange|Wikileaks Founder|
-||Sharyl Attkisson||
+|[[images/sharyl-attkisson.png]]|Sharyl Attkisson||
 ||Rush Atkinson||
 ### B
 ||||
@@ -138,6 +138,7 @@
 |[[images/john-mccain.png]]|John McCain|US Senator, Arizona|
 ||Nadia McConnell||
 ||Donald McGahn|Attorney|
+|[[images/michael-mcswain.png]]|Michael McSwain|FBI Agent<br>Interviewed George Papadopoulos|
 ||Scott Meisler||
 |[[images/joseph-mifsud.png]]|Joseph Mifsud|"Maltese Professor"<br>Offers Papapdopoulos a meeting betw Trump and Putin<br>Introduces Papadopoulos to "Olga Vinogradova", ostensibly Vladimir Putin's niece|
 ||Lukas Mikelionis||
