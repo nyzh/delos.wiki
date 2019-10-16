@@ -6,7 +6,7 @@
 |[[images/zainab-ahmad.png]]|Zainab N. Ahmad||
 ||Rinat Akhmetshin||
 |[[images/dmitri-alperovitch.png]]|Dimitri Alperovitch|Crowdstrike Founder|
-||Trisha Anderson||
+|[[images/trisha-anderson.png]]|Trisha Anderson||
 ||Greg Andres||
 |[[images/julian-assange.png]]|Julian Assange|Wikileaks Founder|
 ||Sharyl Attkisson||
@@ -239,7 +239,7 @@
 ||||
 |---|---|---|
 ||Brandon Van Grack||
-||Melanne Verveer||
+|[[images/melanne-verveer.png]]|Melanne Verveer||
 ||Natalia Veselnitskaya||
 ||Olga Vinogradova|A name used by a woman introduced to George Papadopoulos by Joseph Mifsud|
 ||Ivanna Voronovych||
