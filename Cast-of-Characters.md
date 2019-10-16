@@ -4,7 +4,7 @@
 |[[images/huma-abedin.png]]|Huma Abedin||
 ||Yaacov Abelbaum||
 |[[images/zainab-ahmad.png]]|Zainab N. Ahmad||
-||Rinat Akhmetshin||
+|[[images/rinat-akhmetshin.png]]|Rinat Akhmetshin||
 |[[images/dmitri-alperovitch.png]]|Dimitri Alperovitch|Crowdstrike Founder|
 |[[images/trisha-anderson.png]]|Trisha Anderson||
 ||Greg Andres||
@@ -51,7 +51,7 @@
 |---|---|---|
 |[[images/richard-dearlove.png]]|Sir Richard Dearlove|MI6; Hakluyt|
 |[[images/giovanni-de-gennaro.png]]|Giovanni De Gennaro||
-||Oleg Deripaska|Russian billionaire<br>Employed Paul Manafort|
+|[[images/oleg-deripaska.png]]|Oleg Deripaska|Russian billionaire<br>Employed Paul Manafort|
 ||Ryan Dickey||
 |[[images/alexander-downer.png]]|Alexander Downer|Australian High Commissioner in London<br>Met with George Papadopoulos and Erika Thompson in London|
 ||Michael Dreeben||
@@ -241,7 +241,7 @@
 |---|---|---|
 ||Brandon Van Grack||
 |[[images/melanne-verveer.png]]|Melanne Verveer||
-||Natalia Veselnitskaya||
+|[[images/natalia-veselnitskaya.png]]|Natalia Veselnitskaya||
 ||Olga Vinogradova|A name used by a woman introduced to George Papadopoulos by Joseph Mifsud|
 ||Ivanna Voronovych||
 ### W
