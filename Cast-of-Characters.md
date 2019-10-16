@@ -251,7 +251,7 @@
 |[[images/debbie-wasserman-schultz.png]]|Debbie Wasserman-Schultz||
 ||Clint Watts||
 |[[images/anthony-weiner.png]]|Anthony Weiner||
-||Andrew Weissmann||
+|[[images/andrew-weissmann.png]]|Andrew Weissmann||
 ||Brian Wilson||
 ||Jonathan Winer||
 |[[images/benjamin-wittes.png]]|Benjamin Wittes||
