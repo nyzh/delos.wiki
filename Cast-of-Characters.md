@@ -23,7 +23,7 @@
 |[[images/john-brennan.png]]|John O. Brennan|CIA Director under Barack Obama|
 ||Natalia Budaeva||
 ||Chris Burrows||
-||Maria Butina||
+|[[images/maria-butina.png]]|Maria Butina||
 ### C
 ||||
 |---|---|---|
@@ -181,7 +181,7 @@
 ### Q
 ||||
 |---|---|---|
-||James Quarles||
+|[[images/james-quarles.png]]|James Quarles||
 ### R
 ||||
 |---|---|---|
@@ -189,7 +189,7 @@
 ||Gregg Re||
 |[[images/robin-renwick.png]]|Robin Renwick||
 ||Mattero Renzi||
-||Jeannie Rhee||
+|[[images/jeannie-rhee.png]]|Jeannie Rhee||
 ||Ben Rhodes||
 ||Seth Rich|Democratic National Committee employee|
 ||Brian Richardson||
@@ -239,11 +239,11 @@
 ### V
 ||||
 |---|---|---|
-||Brandon Van Grack||
+|[[images/brandon-van-grack.png]]|Brandon Van Grack||
 |[[images/melanne-verveer.png]]|Melanne Verveer||
 |[[images/natalia-veselnitskaya.png]]|Natalia Veselnitskaya||
 ||Olga Vinogradova|A name used by a woman introduced to George Papadopoulos by Joseph Mifsud|
-||Ivanna Voronovych||
+|[[images/ivanna-voronovych.png]]|Ivanna Voronovych||
 ### W
 ||||
 |---|---|---|
