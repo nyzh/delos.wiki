@@ -56,7 +56,7 @@
 |[[images/alexander-downer.png]]|Alexander Downer|Australian High Commissioner in London<br>Met with George Papadopoulos and Erika Thompson in London|
 ||Michael Dreeben||
 ||Igor Dveykin||
-||Scott Dworkin||
+|[[images/scott-dworkin.png]]|Scott Dworkin||
 ### E
 ||||
 |---|---|---|
