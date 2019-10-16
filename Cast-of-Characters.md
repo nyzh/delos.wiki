@@ -7,7 +7,7 @@
 |[[images/rinat-akhmetshin.png]]|Rinat Akhmetshin||
 |[[images/dmitri-alperovitch.png]]|Dimitri Alperovitch|Crowdstrike Founder|
 |[[images/trisha-anderson.png]]|Trisha Anderson||
-||Greg Andres||
+|[[images/greg-andres.png]]|Greg Andres||
 |[[images/julian-assange.png]]|Julian Assange|Wikileaks Founder|
 |[[images/sharyl-attkisson.png]]|Sharyl Attkisson||
 ||Rush Atkinson||
