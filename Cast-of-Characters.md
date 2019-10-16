@@ -40,7 +40,7 @@
 |[[images/bill-clinton.png]]|William Jefferson Clinton|US President, 1993-2001|
 |[[images/sam-clovis.png]]|Sam Clovis||
 |[[images/michael-cohen.png]]|Michael Cohen||
-||James B. Comey|FBI Director under Barack Obama|
+|[[images/james-comey.png]]|James B. Comey|FBI Director under Barack Obama|
 ||Jeremy Connell|Hakluyt|
 |[[images/giuseppe-conte.png]]|Giuseppe Conte||
 |[[images/david-corn.png]]|David Corn||
