@@ -10,6 +10,7 @@
 |FBI|Federal Bureau of Investigation|(US)|
 |FSB|Federalnaya Sluzhba Bezopasnosti|Federal Security Service (RU)|
 |GCCS|Global Center on Cooperative Security|Attended in May 2017 by Zainab Ahmad|
+|LAD|London Academy of Diplomacy|Joseph Mifsud, Director|
 |LCILP|London Centre of International Law Practice|Avinder Sambei, Co-Director|
 |NRO|National Reconnaissance Office|(US)|
 |NSA|National Security Agency|(US)|
