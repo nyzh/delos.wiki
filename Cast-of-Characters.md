@@ -8,6 +8,7 @@
 |[[images/dmitri-alperovitch.png]]|Dimitri Alperovitch|Crowdstrike Founder|
 |[[images/trisha-anderson.png]]|Trisha Anderson||
 |[[images/greg-andres.png]]|Greg Andres||
+||Uzo Asone|Attorney<br>Office of the Special Counsel|
 |[[images/julian-assange.png]]|Julian Assange|Wikileaks Founder|
 |[[images/sharyl-attkisson.png]]|Sharyl Attkisson||
 ||Rush Atkinson||
@@ -108,6 +109,7 @@
 |---|---|---|
 ||Mary Jacoby||
 |[[images/christopher-james.png]]|Christopher James|Hakluyt|
+||Adam Jed||
 ||Earl Jellicoe|Hakluyt|
 ||George Jellicoe|Hakluyt|
 |[[images/larry-c-johnson.png]]|Larry C. Johnson|Writer/Reporter|
@@ -190,6 +192,7 @@
 |[[images/robin-renwick.png]]|Robin Renwick||
 ||Mattero Renzi||
 |[[images/jeannie-rhee.png]]|Jeannie Rhee||
+||Brian Richardson|Attorney, Office of the Special Counsel|
 ||Ben Rhodes||
 ||Seth Rich|Democratic National Committee employee|
 ||Brian Richardson||
