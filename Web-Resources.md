@@ -1,6 +1,9 @@
 ### A
 #### Yaacov Apelbaum
 https://apelbaum.wordpress.com/2018/03/17/the-mechanics-of-deception/
+### B
+#### Edward Baumgartner
+https://www.businessinsider.com/ed-baumgartner-fusion-gps-christopher-steele-russia-projects-2018-1  
 ### C
 #### Peter Cazalet
 https://prabook.com/web/peter_grenville.cazalet/644192  
@@ -12,6 +15,7 @@ https://wikispooks.com/wiki/Peter_Cazalet
 #### Charlemagne/Eye Pyramid
 [Why Did Trump Wait So Long To Declassify?](https://meaninginhistory.blogspot.com/2019/05/why-did-trump-wait-so-long-to-declassify.html) 9 Jan 2017.  
 [Il piano del governo per spartirsi i vertici dei servizi segreti](https://rep.repubblica.it/pwa/generale/2019/05/14/news/il_piano_del_governo_per_spartirsi_i_vertici_dei_servizi_segreti-226295035/?refresh_ce) La Repubblica, 14-May-2019.  
+http://www.servizisegreti.com/2015/09/da-ground-zero-al-giubileo-levoluzione-dellhomeland-security-in-risposta-alla-minaccia-terroristica/8245  
 #### Crowdstrike
 https://twitter.com/MaxBlumenthal/status/957014477081325570  
 https://www.crowdstrike.com/blog/bears-midst-intrusion-democratic-national-committee/  
