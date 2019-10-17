@@ -96,6 +96,8 @@ https://docs.google.com/spreadsheets/d/1JOdacaSPRccFxVTth38aXU8mWcxhk76lJuGrxYeJ
 #### Ukraine
 https://www.redstate.com/elizabeth-vaughn/2019/09/27/newly-obtained-documents-burismas-legal-team-state-dept-ukrainian-government-torpedo-joe-bidens-story/  
 https://thehill.com/opinion/campaign/463307-solomon-these-once-secret-memos-cast-doubt-on-joe-bidens-ukraine-story  
+https://www.zerohedge.com/news/2019-07-22/after-russia-narrative-implodes-buzzfeed-fingers-ukraine-2020-pro-trump-bogeyman  
+[[images/qresearch-ch-chalupa-001.png]]
 ### W
 #### Wisner
 https://wikispooks.com/wiki/Frank_Wisner  
