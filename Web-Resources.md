@@ -54,6 +54,7 @@ https://www.emptywheel.net/2018/01/02/two-months-after-papadopoulos-plea-reveale
 #### Mueller
 https://docs.house.gov/meetings/IG/IG00/20180322/108023/HRPT-115-1_1-p1-U3.pdf  
 https://heavy.com/news/2018/05/mueller-team-democrats/  
+https://www.dailykos.com/stories/2017/7/9/1678688/-Robert-Mueller-s-Team-A-Real-Life-Justice-League  
 ### P
 #### George Papadopoulos
 [Mark Meadows mention](https://247sports.com/college/texas-tech/Board/102960/Contents/Charles-Tawil-124080687/)  
