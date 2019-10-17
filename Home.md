@@ -84,7 +84,7 @@ Welcome to Delos! This library provides documents and analyses relating particul
 -->
 ## Appendices
 #### [[Cast of Characters]]
-#### [[Documents-at-Delos]]
+#### [[Documents at Delos]]
 #### [[Glossary]]
 #### [[Locations]]
 #### [[Maps]]
