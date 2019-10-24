@@ -8,6 +8,7 @@
 |[[images/dmitri-alperovitch.png]]|Dimitri Alperovitch|Crowdstrike Founder|
 |[[images/trisha-anderson.png]]|Trisha Anderson||
 |[[images/greg-andres.png]]|Greg Andres||
+||Uzo Asone|Attorney<br>Office of the Special Counsel|
 |[[images/julian-assange.png]]|Julian Assange|Wikileaks Founder|
 |[[images/sharyl-attkisson.png]]|Sharyl Attkisson||
 ||Rush Atkinson||
@@ -28,7 +29,7 @@
 ||||
 |---|---|---|
 |[[images/christian-cantor.png]]|Christian Cantor|Israeli Embassy, London<br>Acquaintance of George Papadopoulos<br>Boyfriend of Erika Thompson in 2016<br>Introduced Papapdopoulos to Erika Thompson|
-||Francesco Cappotto||
+||Francesco Cappotto|CNAIPIC|
 ||Sarah A. Carter||
 ||Thomas Catan||
 ||Peter Cazalet|Hakluyt|
@@ -108,6 +109,7 @@
 |---|---|---|
 ||Mary Jacoby||
 |[[images/christopher-james.png]]|Christopher James|Hakluyt|
+||Adam Jed||
 ||Earl Jellicoe|Hakluyt|
 ||George Jellicoe|Hakluyt|
 |[[images/larry-c-johnson.png]]|Larry C. Johnson|Writer/Reporter|
@@ -170,7 +172,7 @@
 ||Lisa Page||
 ||Alessandro Pansa||
 |[[images/george-papadopoulos.png]]|George Papadopoulos|Hudson Institute energy policy expert<br>Trump Presidential campaign adviser|
-||Frederico Pereno||
+||Frederico Pereno|CNAIPIC|
 |[[images/walid-phares.png]]|Walid Phares||
 ||Roberta Pinotti||
 ||John Podesta||
@@ -190,6 +192,7 @@
 |[[images/robin-renwick.png]]|Robin Renwick||
 ||Mattero Renzi||
 |[[images/jeannie-rhee.png]]|Jeannie Rhee||
+||Brian Richardson|Attorney, Office of the Special Counsel|
 ||Ben Rhodes||
 ||Seth Rich|Democratic National Committee employee|
 ||Brian Richardson||
@@ -201,12 +204,13 @@
 ||||
 |---|---|---|
 |[[images/arvinder-sambei.png]]|Arvinder Sambei||
-||Igor Sechin||
-||Jeff Sessions|1st US Attorney General under Donald Trump|
 ||Adam Schiff|US Representative<br>House Intelligence Cmte Chair|
 ||Benjamin Schmidt||
 ||Steven Schrage||
+||Vincenzo Scotti|President, Link Campus University|
+||Igor Sechin||
 ||Begona Corina Segurola||
+||Jeff Sessions|1st US Attorney General under Donald Trump|
 ||Adam Shaw||
 ||Cody Shearer||
 ||Glenn R. Simpson|Fusion GPS Founder|

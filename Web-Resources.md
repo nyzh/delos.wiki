@@ -1,6 +1,9 @@
 ### A
 #### Yaacov Apelbaum
 https://apelbaum.wordpress.com/2018/03/17/the-mechanics-of-deception/
+### B
+#### Edward Baumgartner
+https://www.businessinsider.com/ed-baumgartner-fusion-gps-christopher-steele-russia-projects-2018-1  
 ### C
 #### Peter Cazalet
 https://prabook.com/web/peter_grenville.cazalet/644192  
@@ -12,6 +15,7 @@ https://wikispooks.com/wiki/Peter_Cazalet
 #### Charlemagne/Eye Pyramid
 [Why Did Trump Wait So Long To Declassify?](https://meaninginhistory.blogspot.com/2019/05/why-did-trump-wait-so-long-to-declassify.html) 9 Jan 2017.  
 [Il piano del governo per spartirsi i vertici dei servizi segreti](https://rep.repubblica.it/pwa/generale/2019/05/14/news/il_piano_del_governo_per_spartirsi_i_vertici_dei_servizi_segreti-226295035/?refresh_ce) La Repubblica, 14-May-2019.  
+http://www.servizisegreti.com/2015/09/da-ground-zero-al-giubileo-levoluzione-dellhomeland-security-in-risposta-alla-minaccia-terroristica/8245  
 #### Crowdstrike
 https://twitter.com/MaxBlumenthal/status/957014477081325570  
 https://www.crowdstrike.com/blog/bears-midst-intrusion-democratic-national-committee/  
@@ -54,6 +58,7 @@ https://www.emptywheel.net/2018/01/02/two-months-after-papadopoulos-plea-reveale
 #### Mueller
 https://docs.house.gov/meetings/IG/IG00/20180322/108023/HRPT-115-1_1-p1-U3.pdf  
 https://heavy.com/news/2018/05/mueller-team-democrats/  
+https://www.dailykos.com/stories/2017/7/9/1678688/-Robert-Mueller-s-Team-A-Real-Life-Justice-League  
 ### P
 #### George Papadopoulos
 [Mark Meadows mention](https://247sports.com/college/texas-tech/Board/102960/Contents/Charles-Tawil-124080687/)  
@@ -92,12 +97,14 @@ https://www.secureworks.com/research/threat-group-4127-targets-google-accounts
 https://aim4truth.org/2019/03/29/windsorgate-is-espionage/  
 #### "Spygate" - Timeline
 https://docs.google.com/spreadsheets/d/1JOdacaSPRccFxVTth38aXU8mWcxhk76lJuGrxYeJ7AU/edit#gid=1015576364  
+https://beb.mobi/2018/09/  
+#### Steele Dossier
+https://www.coreysdigs.com/resources/  
 ### U
 #### Ukraine
 https://www.redstate.com/elizabeth-vaughn/2019/09/27/newly-obtained-documents-burismas-legal-team-state-dept-ukrainian-government-torpedo-joe-bidens-story/  
 https://thehill.com/opinion/campaign/463307-solomon-these-once-secret-memos-cast-doubt-on-joe-bidens-ukraine-story  
 https://www.zerohedge.com/news/2019-07-22/after-russia-narrative-implodes-buzzfeed-fingers-ukraine-2020-pro-trump-bogeyman  
-[[images/qresearch-ch-chalupa-001.png]]
 ### W
 #### Wisner
 https://wikispooks.com/wiki/Frank_Wisner  
