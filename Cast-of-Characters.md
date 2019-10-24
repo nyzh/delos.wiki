@@ -11,25 +11,26 @@
 ||Uzo Asone|Attorney<br>Office of the Special Counsel|
 |[[images/julian-assange.png]]|Julian Assange|Wikileaks Founder|
 |[[images/sharyl-attkisson.png]]|Sharyl Attkisson||
-||Rush Atkinson||
+|[[images/rush-atkinson.png]]|Rush Atkinson||
 ### B
 ||||
 |---|---|---|
 |[[images/james-a-baker.png]]|James A. Baker||
 |[[images/william-barr.png]]|William Pelham Barr||
-||Edward Baumgartner|Hakluyt|
+|[[images/edward-baumgartner.png]]|Edward Baumgartner|Hakluyt|
 |[[images/joseph-biden.png]]|Joseph Robinette Biden|US Vice-President under Barack Obama|
-||William Binney||
+|[[images/william-binney.png]]|William Binney||
 |[[images/sidney-blumenthal.png]]|Sidney Blumenthal||
 |[[images/john-brennan.png]]|John O. Brennan|CIA Director under Barack Obama|
-||Natalia Budaeva||
-||Chris Burrows||
+|[[images/natalia-budaeva.png]]|Natalia Budaeva||
+|[[images/chris-burrous.png]]|Chris Burrous||
 |[[images/maria-butina.png]]|Maria Butina||
 ### C
 ||||
 |---|---|---|
 |[[images/christian-cantor.png]]|Christian Cantor|Israeli Embassy, London<br>Acquaintance of George Papadopoulos<br>Boyfriend of Erika Thompson in 2016<br>Introduced Papapdopoulos to Erika Thompson|
 ||Francesco Cappotto|CNAIPIC|
+|[[images/peter-carr.png]]|Peter Carr||
 ||Sarah A. Carter||
 ||Thomas Catan||
 ||Peter Cazalet|Hakluyt|
@@ -55,7 +56,7 @@
 |[[images/oleg-deripaska.png]]|Oleg Deripaska|Russian billionaire<br>Employed Paul Manafort|
 ||Ryan Dickey||
 |[[images/alexander-downer.png]]|Alexander Downer|Australian High Commissioner in London<br>Met with George Papadopoulos and Erika Thompson in London|
-||Michael Dreeben||
+|[[images/michael-dreeben.png]]|Michael Dreeben||
 ||Igor Dveykin||
 |[[images/scott-dworkin.png]]|Scott Dworkin||
 ### E
@@ -77,7 +78,7 @@
 ||Paolo Gentiloni||
 ||Gino Germani||
 ||Sir Paul Getty|Hakluyt|
-||Andrew Goldstein||
+|[[images/andrew-goldstein.png]]|Andrew Goldstein||
 ||Jeffrey D. (J.D.) Gordon||
 ||Glenn Greenwald||
 ||Rudolph Giuliani||
@@ -162,8 +163,8 @@
 |[[images/barack-obama.png]]|Barack Obama|US President, 2009-2017|
 ||Francesca Maria Occhionero||
 ||Giulio Occhionero||
-||Bruce Genesoke Ohr||
-||Nellie Hauke Ohr||
+|[[images/bruce-ohr.png]]|Bruce Genesoke Ohr||
+|[[images/nellie-ohr.png]]|Nellie Hauke Ohr||
 ||Robert Otto||
 ### P
 ||||
@@ -178,7 +179,7 @@
 ||John Podesta||
 ||Sidney Powell|Attorney<br>Represeted Lt. Gen. Michael Flynn|
 ||Samantha Power||
-||Elizabeth Prelogar||
+|[[images/elizabeth-prelogar.png]]|Elizabeth Prelogar||
 ||Bill Priestap||
 ### Q
 ||||
@@ -217,7 +218,7 @@
 ||Ben Smith||
 ||Claire Smith||
 ||John Solomon|Investigative Reporter, The Hill|
-||Christopher Steele|Former British Intelligence (MI6) officer<br>Orbis Founder<br>Produced the "Steele Dossier"|
+|[[images/chris-steele.png]]|Christopher Steele|Former British Intelligence (MI6) officer<br>Orbis Founder<br>Produced the "Steele Dossier"|
 ||Roger Stone||
 |[[images/peter-strzok.png]]|Peter Strzok||
 ||Cass Sunstein||
@@ -269,4 +270,5 @@
 ||||
 |---|---|---|
 ||Ilya Zaslavskiy||
-||Aaron S. J. Zelinsky||
+|[[images/aaron-zebley.png]]|Aaron Zebley||
+|[[images/aaron-zelinsky.png]]|Aaron S. J. Zelinsky||
