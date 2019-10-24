@@ -269,6 +269,6 @@
 ### Z
 ||||
 |---|---|---|
-||Ilya Zaslavskiy||
+|[[images/ilya-zaslavskiy.png]]|Ilya Zaslavskiy||
 |[[images/aaron-zebley.png]]|Aaron Zebley||
 |[[images/aaron-zelinsky.png]]|Aaron S. J. Zelinsky||
