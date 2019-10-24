@@ -254,21 +254,21 @@
 |---|---|---|
 |[[images/celeste-wallander.png]]|Celeste Wallander||
 |[[images/debbie-wasserman-schultz.png]]|Debbie Wasserman-Schultz||
-||Clint Watts||
+|[[images/clint-watts.png]]|Clint Watts||
 |[[images/anthony-weiner.png]]|Anthony Weiner||
 |[[images/andrew-weissmann.png]]|Andrew Weissmann||
 ||Brian Wilson||
-||Jonathan Winer||
+|[[images/jonathan-winer.png]]|Jonathan Winer||
 |[[images/benjamin-wittes.png]]|Benjamin Wittes||
-||Sir Andrew Wood||
+|[[images/andrew-wood.png]]|Sir Andrew Wood|Chatham House|
 |[[images/christopher-wray.png]]|Christopher A. Wray||
 ### Y
 ||||
 |---|---|---|
-||Sally Yates||
+|[[images/sally-yates.png]]|Sally Yates||
 ### Z
 ||||
 |---|---|---|
-|[[images/ilya-zaslavskiy.png]]|Ilya Zaslavskiy||
+|[[images/ilya-zaslavskiy.png]]|Ilya Zaslavskiy|Chatham House|
 |[[images/aaron-zebley.png]]|Aaron Zebley||
 |[[images/aaron-zelinsky.png]]|Aaron S. J. Zelinsky||
