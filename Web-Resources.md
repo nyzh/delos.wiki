@@ -34,7 +34,8 @@ https://www.voanews.com/usa/cyber-firm-rewrites-part-disputed-russian-hacking-re
 [Flynn Sentencing Recommendations](https://commons.wikimedia.org/wiki/File:Flynn_Sentencing_Recommendation.pdf), Brandon Van Grack, Zainab N. Ahmad, Special Counsel's Office, U.S. Department of Justice  
 [Flynn Addendum to Recommendations](https://commons.wikimedia.org/wiki/File:Flynn_Addendum_to_Sentencing_Recommendation.pdf) Brandon Van Grack, Zainab N. Ahmad, Special Counsel's Office, U.S. Department of Justice  
 [John Solomon: DIA has document completely exonerating Michael Flynn but REFUSES to release it](https://thenationalsentinel.com/2018/12/14/john-solomon-dia-has-document-completely-exonerating-michael-flynn-but-refuses-to-release-it/) The National Sentinal, 14-December-2018.  
-[Judge Slams Government Argument That Michael Flynn in 'Conconspirator' in Former Partner's Trial](https://saraacarter.com/judge-slams-government-argument-that-michael-flynn-is-coconspirator-in-former-partners-trial/) Sara Carter, 10-July-2019.
+[Judge Slams Government Argument That Michael Flynn in 'Conconspirator' in Former Partner's Trial](https://saraacarter.com/judge-slams-government-argument-that-michael-flynn-is-coconspirator-in-former-partners-trial/) Sara Carter, 10-July-2019.  
+https://brassballs.blog/home/cia-woolsey-set-up-mike-flynn-intel-group-robert-rob-kelner-covington-burling-james-p-gillis-judge-anthony-trenga-bijan-kian-kiani-rafiekian-evan-turgeon-brandon-van-greck-bryan-t-alfredo-fbi-bruce-baird-roger-polack-inovo-kristen-verderame  
 #### Fusion GPS
 [Interview of Glenn Simpson Part 1](https://docs.house.gov/meetings/IG/IG00/20180118/106796/HMTG-115-IG00-20180118-SD001.pdf) House Permanent Select Committee on Intelligence, 8 Nov 2017.  
 [Interview of Glenn Simpson Part 2](https://docs.house.gov/meetings/IG/IG00/20180118/106796/HMTG-115-IG00-20180118-SD002.pdf) House Permanent Select Committee on Intelligence, 14 Nov 2017.  
