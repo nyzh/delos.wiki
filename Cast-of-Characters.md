@@ -252,7 +252,7 @@
 |[[images/brandon-van-grack.png]]|Brandon Van Grack||
 |[[images/melanne-verveer.png]]|Melanne Verveer||
 |[[images/natalia-veselnitskaya.png]]|Natalia Veselnitskaya|Russian-born attorney<br>Obtained incriminating information re: alleged tax evation and donations to Democrats from Glenn Simpson, Fusion GPS<br>Brought information to the Trump Tower meeting|
-||Olga Vinogradova|A name used by a woman introduced to George Papadopoulos by Joseph Mifsud|
+|[[images/olga-vinogradova.png]]|Olga Vinogradova|A name used by a woman introduced as Putin's niece to George Papadopoulos by Joseph Mifsud|
 |[[images/ivanna-voronovych.png]]|Ivanna Voronovych||
 ### W
 ||||
