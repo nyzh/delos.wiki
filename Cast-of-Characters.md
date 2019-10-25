@@ -146,7 +146,7 @@
 ||Donald McGahn|Attorney|
 |[[images/michael-mcswain.png]]|Michael McSwain|FBI Agent<br>Interviewed George Papadopoulos|
 ||Scott Meisler||
-|[[images/joseph-mifsud.png]]|Joseph Mifsud|"Maltese Professor"<br>Offers Papapdopoulos a meeting betw Trump and Putin<br>Introduces Papadopoulos to "Olga Vinogradova", ostensibly Vladimir Putin's niece|
+|[[images/joseph-mifsud.png]]|Joseph Mifsud|"Maltese Professor"<br>Offers Papapdopoulos a meeting betw Trump and Putin<br>Introduces Papadopoulos to "Olga Vinogradova", ostensibly Vladimir Putin's niece<br>Tells Papadopoulos Russia has "dirt" on Hillary Clinton|
 ||Lukas Mikelionis||
 |[[images/stephen-miller.png]]|Stephen Miller||
 |[[images/sergei-millian.png]]|Sergei Millian|Sources "D" and "E" in the Steele Dossier|
