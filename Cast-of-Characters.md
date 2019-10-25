@@ -41,7 +41,7 @@
 |[[images/hillary-clinton.png]]|Hillary Rodham Clinton||
 |[[images/bill-clinton.png]]|William Jefferson Clinton|US President, 1993-2001|
 |[[images/sam-clovis.png]]|Sam Clovis||
-|[[images/michael-cohen.png]]|Michael Cohen||
+|[[images/michael-cohen.png]]|Michael Cohen|Former attorney for the Trump Organization<br>Approached by FBI informant Felix Sater about building a Trump Tower in Moscow|
 |[[images/james-comey.png]]|James B. Comey|FBI Director under Barack Obama|
 ||Jeremy Connell|Hakluyt|
 |[[images/giuseppe-conte.png]]|Giuseppe Conte||
@@ -205,6 +205,7 @@
 ||||
 |---|---|---|
 |[[images/arvinder-sambei.png]]|Arvinder Sambei||
+|[[images/felix-sater.png]]|Felix Henry Sater|Felix Mikhailovich Sheferovsky<br>Former managing director, Bayrock Group LLC<br>1998 pleaded guilty to stock fraud<br>1998 became FBI informant, approved by Andrew Weissman<br>approached Michael Cohen about building a Trump Tower in Moscow|
 ||Adam Schiff|US Representative<br>House Intelligence Cmte Chair|
 ||Benjamin Schmidt||
 ||Steven Schrage||
