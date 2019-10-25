@@ -106,6 +106,7 @@
 ||||
 |---|---|---|
 |[[images/nagi-khalid-idris.png]]|Nagi Khalid Idris|Founder of EN Education Group Limited<br>Founder of London Centre of Internaltional Law and Practice (LCILP)<br>Offers George Papadopoulos a position at LCILP<br>Introduces Papadopoulos to Arvinder Sambei and Joseph Mifsud|
+||David Ignatius|Journalist<br>Given information about Michael Flynn by FBI's James Baker|
 ||Lord Peter Inge|Hakluyt|
 ||Michael Isikoff|Reporter|
 ### J
