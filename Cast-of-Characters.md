@@ -3,6 +3,8 @@
 |---|---|---|
 |[[images/huma-abedin.png]]|Huma Abedin||
 ||Yaacov Abelbaum||
+||Aras Agalarov|Russian real-estate developer<br>Father of Emin Agalarov|
+||Emin Agalarov|Son of Russian real-estate developer Aras Agalorov<br>Requested meeting with Trump team through Robert Goldstone|
 |[[images/zainab-ahmad.png]]|Zainab N. Ahmad||
 |[[images/rinat-akhmetshin.png]]|Rinat Akhmetshin||
 |[[images/dmitri-alperovitch.png]]|Dimitri Alperovitch|Crowdstrike Founder|
@@ -79,6 +81,7 @@
 ||Gino Germani||
 ||Sir Paul Getty|Hakluyt|
 |[[images/andrew-goldstein.png]]|Andrew Goldstein||
+||Robert Goldstone|Proposed the Trump Tower meeting to Donald Trump Jr. at the request of his client Emin Agalarov| 
 ||Jeffrey D. (J.D.) Gordon||
 ||Glenn Greenwald||
 ||Rudolph Giuliani||
@@ -169,7 +172,7 @@
 ### P
 ||||
 |---|---|---|
-|[[images/carter-page.png]]|Carter Page||
+|[[images/carter-page.png]]|Carter Page|Volunteer foreign policy adviser for the Trump 2016 Campaign<br>Regularly debriefed by CIA and FBI while traveling to Russia<br>Subject to FISA warrant(s) based on the Christopher Steele Dossier|
 ||Lisa Page||
 ||Alessandro Pansa||
 |[[images/george-papadopoulos.png]]|George Papadopoulos|Hudson Institute energy policy expert<br>Trump Presidential campaign adviser|
@@ -215,7 +218,7 @@
 ||Jeff Sessions|1st US Attorney General under Donald Trump|
 ||Adam Shaw||
 ||Cody Shearer||
-||Glenn R. Simpson|Fusion GPS Founder|
+|[[images/glenn-simpson.png]]|Glenn R. Simpson|Fusion GPS Founder<br>Authored screen-play with similar characters and plot to the Steele Dossier contents<br>Provided Chris Steele with material later found in the Steele Dossier<br>Provided Natalia Veselnitskaya incriminating information about Democrats for her to take to the Trump Tower meeting|
 ||Ben Smith||
 ||Claire Smith||
 ||John Solomon|Investigative Reporter, The Hill|
@@ -247,7 +250,7 @@
 |---|---|---|
 |[[images/brandon-van-grack.png]]|Brandon Van Grack||
 |[[images/melanne-verveer.png]]|Melanne Verveer||
-|[[images/natalia-veselnitskaya.png]]|Natalia Veselnitskaya||
+|[[images/natalia-veselnitskaya.png]]|Natalia Veselnitskaya|Russian-born attorney<br>Obtained incriminating information re: alleged tax evation and donations to Democrats from Glenn Simpson, Fusion GPS<br>Brought information to the Trump Tower meeting|
 ||Olga Vinogradova|A name used by a woman introduced to George Papadopoulos by Joseph Mifsud|
 |[[images/ivanna-voronovych.png]]|Ivanna Voronovych||
 ### W
@@ -257,7 +260,7 @@
 |[[images/debbie-wasserman-schultz.png]]|Debbie Wasserman-Schultz||
 |[[images/clint-watts.png]]|Clint Watts||
 |[[images/anthony-weiner.png]]|Anthony Weiner||
-|[[images/andrew-weissmann.png]]|Andrew Weissmann||
+|[[images/andrew-weissmann.png]]|Andrew Weissmann|1998 signed agreement making Felix Sater an FBI informant<br>Attorney on Mueller team|
 ||Brian Wilson||
 |[[images/jonathan-winer.png]]|Jonathan Winer||
 |[[images/benjamin-wittes.png]]|Benjamin Wittes||
