@@ -70,7 +70,7 @@
 |---|---|---|
 ||Diane Feinstein|California Senator<br>Senate Intelligence Cmte Chair|
 ||Clarice Feldman||
-||Lt. Gen. Michael Flynn|Director National Intelligence under Barack Obama<br>Opposed Iran Nuclear Deal<br>Support Donald Trump Presidential campaign|
+|[[images/michael-flynn.png]]|Lt. Gen. Michael Flynn|Director National Intelligence under Barack Obama<br>Opposed Iran Nuclear Deal<br>Support Donald Trump Presidential campaign|
 ||Kyle Freeny||
 ||Peter Fritsch||
 ### G
@@ -181,7 +181,7 @@
 |[[images/walid-phares.png]]|Walid Phares||
 ||Roberta Pinotti||
 ||John Podesta||
-||Sidney Powell|Attorney<br>Represeted Lt. Gen. Michael Flynn|
+|[[images/sidney-powell.png]]|Sidney Powell|Attorney<br>Represeted Lt. Gen. Michael Flynn|
 ||Samantha Power||
 |[[images/elizabeth-prelogar.png]]|Elizabeth Prelogar||
 ||Bill Priestap||
