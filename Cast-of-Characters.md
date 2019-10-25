@@ -245,7 +245,7 @@
 ### U
 ||||
 |---|---|---|
-||Ursula Ungaro||
+|[[images/ursula-ungaro.png]]|Ursula Ungaro|Judge|
 ### V
 ||||
 |---|---|---|
