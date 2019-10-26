@@ -34,7 +34,7 @@
 ||Francesco Cappotto|CNAIPIC|
 |[[images/peter-carr.png]]|Peter Carr||
 ||Sarah A. Carter||
-||Thomas Catan||
+|[[images/thomas-catan.png]]|Thomas Catan|Fusion GPS|
 |[[images/peter-cazalet.png]]|Peter Cazalet<br>1929-2019|President, BP North America, 1972-1975<br>Deputy Chairman, British Petrolium Co. plc, 1981-1986<br>Led negotiations for a trans-Alaska pipeline<br>Co-Founder, Hakluyt, 1995 (ret. 2000)<br>Director, Holdingham International Advisory Board (see Hakluyt), 1997-2000<br>Director, Holdingham Group Ltd (see Hakluyt), 1998-1999|
 |[[images/alexandra-chalupa.png]]|Alexandra Chalupa||
 |[[images/vitaly-churkin.png]]|Vitaly Ivanovich Churkin||
@@ -72,7 +72,7 @@
 ||Clarice Feldman||
 |[[images/michael-flynn.png]]|Lt. Gen. Michael Flynn|Director National Intelligence under Barack Obama<br>Opposed Iran Nuclear Deal<br>Support Donald Trump Presidential campaign|
 ||Kyle Freeny||
-||Peter Fritsch||
+|[[images/peter-fritsch.png]]|Peter Fritsch|Fusion GPS|
 ### G
 ||||
 |---|---|---|
