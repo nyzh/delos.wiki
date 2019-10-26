@@ -46,6 +46,8 @@ Operation Crossfire Hurricane - Michael Flynn
   
 [US v. Michael Flynn Brief in Support of Motion to Compel Brady Material and Order to Show Cause](docs/423830982-US-v-Flynn-Brief-in-Support-of-Motion-to-Compel-Brady-Material-and-Order-to-Show-Cause.pdf)  US District Court for the District of Columbia, Case 1:17-cr-00232-EGS Document 109 Filed 08/30/19, scribd.com by Techno Fog, 30 Aug 2019.  
   
+[US v. Michael Flynn Flynn Reply in Support of his Motion to Compel Production of Brady Material and to the Hold Prosecutors in Contempt](docs/431949856-US-v-Flynn-DE-129-2.pdf) US District Court for the District of Columbia, Case 1:17-cr-00232-EGS Document 129-2 Filed 10/24/19, scribd.com.
+
 Impeachment Efforts - Ukraine  
   
 [Kurt Volker Testimony before House of Representatives Committees](docs/428765582-Full-Statement-from-U-S-Ukraine-Envoy-Ambassador-Kurt-Volker-on-October-3-2019.pdf), scribd.com by The Federalist, 3 Oct 2019.  
