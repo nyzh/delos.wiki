@@ -266,7 +266,7 @@
 |[[images/jonathan-winer.png]]|Jonathan Winer||
 |[[images/benjamin-wittes.png]]|Benjamin Wittes||
 |[[images/andrew-wood.png]]|Sir Andrew Wood|Chatham House|
-|[[images/james-woolsey.png]]|CIA Directory under Bill Clinton, 1993-1995<br>Alleged by Rob Kelner of setting up Michael Flynn|
+|[[images/james-woolsey.png]]|CIA Director, 1993-1995<br>Alleged by Rob Kelner of setting up Michael Flynn|
 |[[images/christopher-wray.png]]|Christopher A. Wray||
 ### Y
 ||||
