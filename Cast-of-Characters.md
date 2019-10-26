@@ -36,7 +36,7 @@
 ||Sarah A. Carter||
 ||Thomas Catan||
 ||Peter Cazalet|Hakluyt|
-||Alexandra Chalupa||
+|[[images/alexandra-chalupa.png]]|Alexandra Chalupa||
 |[[images/vitaly-churkin.png]]|Vitaly Ivanovich Churkin||
 |[[images/james-clapper.png]]|James R. Clapper||
 ||Jonathan Clarke|Hakluyt|
