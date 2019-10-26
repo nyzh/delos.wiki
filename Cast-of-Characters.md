@@ -2,23 +2,22 @@
 ||||
 |---|---|---|
 |[[images/huma-abedin.png]]|Huma Abedin||
-||Yaacov Abelbaum||
-||Aras Agalarov|Russian real-estate developer<br>Father of Emin Agalarov|
-||Emin Agalarov|Son of Russian real-estate developer Aras Agalorov<br>Requested meeting with Trump team through Robert Goldstone|
-|[[images/zainab-ahmad.png]]|Zainab N. Ahmad||
+|[[images/aras-agalarov.png]]|Aras Agalarov|Russian real-estate developer<br>Father of Emin Agalarov|
+|[[images/emin-agalarov.png]]|Emin Agalarov|Son of Russian real-estate developer Aras Agalorov<br>Requested meeting with Trump team through Robert Goldstone|
+|[[images/zainab-ahmad.png]]|Zainab N. Ahmad|Mueller Probe Attorney|
 |[[images/rinat-akhmetshin.png]]|Rinat Akhmetshin||
 |[[images/dmitri-alperovitch.png]]|Dimitri Alperovitch|Crowdstrike Founder|
 |[[images/trisha-anderson.png]]|Trisha Anderson||
-|[[images/greg-andres.png]]|Greg Andres||
-||Uzo Asone|Attorney<br>Office of the Special Counsel|
+|[[images/greg-andres.png]]|Greg Andres|Mueller Probe Attorney|
+|[[images/uzo-asonya.png]]|Uzodinma (Uzo) Asonye|US Attorney<br>District Court Eastern District of Virginia<br>Deputy Chief Financials and Public Corruption<br>Mueller Probe Attorney|
 |[[images/julian-assange.png]]|Julian Assange|Wikileaks Founder|
 |[[images/sharyl-attkisson.png]]|Sharyl Attkisson||
 |[[images/rush-atkinson.png]]|Rush Atkinson||
 ### B
 ||||
 |---|---|---|
-|[[images/james-a-baker.png]]|James A. Baker||
-|[[images/william-barr.png]]|William Pelham Barr||
+|[[images/james-a-baker.png]]|James A. Baker|FBI|
+|[[images/william-barr.png]]|William Pelham Barr|US Attorney General|
 |[[images/edward-baumgartner.png]]|Edward Baumgartner|Hakluyt|
 |[[images/joseph-biden.png]]|Joseph Robinette Biden|US Vice-President under Barack Obama|
 |[[images/william-binney.png]]|William Binney||
