@@ -20,7 +20,7 @@
 ||||
 |---|---|---|
 |[[images/james-a-baker.png]]|James A. Baker|FBI|
-|[[images/james-h-baker.png]]|Director, Office of Net Assessment, US DoD<br>Directed intelligence operations of Stefan Halper|
+|[[images/james-h-baker.png]]|James H. Baker|Director, Office of Net Assessment, US DoD<br>Directed intelligence operations of Stefan Halper|
 |[[images/william-barr.png]]|William Pelham Barr|US Attorney General|
 |[[images/edward-baumgartner.png]]|Edward Baumgartner|Hakluyt|
 |[[images/joseph-biden.png]]|Joseph Robinette Biden|US Vice-President under Barack Obama|
