@@ -78,7 +78,7 @@
 ### G
 ||||
 |---|---|---|
-||Christopher Gent|Hakluyt|
+|[[images/christopher-gent.png]]|Christopher Gent|Managing Director Vodaphone UK, 1985<br>CEO Vodaphone, 1997<br>Director Hakluyt International Advisory Board, The Holdingham Group Advisory Board, 2004-2006<br>Chairman GlaxoSmithKline, 2005-|
 ||Paolo Gentiloni||
 ||Gino Germani||
 ||Sir Paul Getty|Hakluyt|
