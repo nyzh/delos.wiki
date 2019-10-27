@@ -53,6 +53,7 @@ https://en.wikipedia.org/wiki/EOG_Resources
 https://twitter.com/JohnWHuber/status/994010728251187202  
 https://twitter.com/johnwhuber/status/994010715609550848?lang=en  
 https://themarketswork.com/2018/05/09/dearlove-connections-uk-intel-firm-hakluyt-alexander-downer-stefan-halper-papadopoulos/  
+http://www.mcwhirterfoundation.org/oxford  
 ### L
 #### London Centre of International Law Practice (LCILP)
 https://web.archive.org/web/20150301040115/http://www.lcilp.org/staff/
