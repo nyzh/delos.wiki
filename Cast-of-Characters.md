@@ -71,7 +71,7 @@
 ### F
 ||||
 |---|---|---|
-||Diane Feinstein|California Senator<br>Senate Intelligence Cmte Chair|
+|[[images/diane-feinstein.png]]|Diane Feinstein|US Senator, California<br>Senate Intelligence Cmte Chair|
 ||Clarice Feldman||
 |[[images/michael-flynn.png]]|Lt. Gen. Michael Flynn|Director National Intelligence under Barack Obama<br>Opposed Iran Nuclear Deal<br>Support Donald Trump Presidential campaign|
 ||Kyle Freeny||
