@@ -9,6 +9,7 @@
 |[[images/madeleine-albright.png]]|Madeleine Albright|Former US Secretary of State<br>Cambridge Symposium Speaker, July 2016|
 |[[images/dmitri-alperovitch.png]]|Dimitri Alperovitch|Crowdstrike Founder|
 |[[images/peter-ammon.png]]|Peter Ammon|German Ambassador to the UK<br>Camridge Symposium Speaker, July 2016|
+||[images/heather-alpino.png]]|Heather Alpino|Mueller Probe Attorney|
 |[[images/trisha-anderson.png]]|Trisha Anderson||
 |[[images/greg-andres.png]]|Greg Andres|Mueller Probe Attorney|
 |[[images/uzo-asonye.png]]|Uzodinma (Uzo) Asonye|US Attorney<br>District Court Eastern District of Virginia<br>Deputy Chief Financials and Public Corruption<br>Mueller Probe Attorney|
@@ -58,10 +59,10 @@
 |[[images/richard-dearlove.png]]|Sir Richard Dearlove|MI6; Hakluyt<br>Cambridge Symposium Speaker, July 2016|
 |[[images/giovanni-de-gennaro.png]]|Giovanni De Gennaro||
 |[[images/oleg-deripaska.png]]|Oleg Deripaska|Russian billionaire<br>Employed Paul Manafort|
-||Ryan Dickey||
+|[[images/ryan-dickey.png]]|Ryan Kao Dickey|Mueller Probe Attorney|
 |[[images/alexander-downer.png]]|Alexander Downer|Australian High Commissioner in London<br>Met with George Papadopoulos and Erika Thompson in London|
 |[[images/michael-dreeben.png]]|Michael Dreeben||
-||Igor Dveykin||
+||Igor Dveykin|Russian intelligence officer<br>Steele Dossier claims met with Carter Page|
 |[[images/scott-dworkin.png]]|Scott Dworkin||
 ### E
 ||||
