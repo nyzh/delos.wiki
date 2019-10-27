@@ -51,6 +51,7 @@ https://beta.companieshouse.gov.uk/company/07795291
 https://www.standard.co.uk/news/london/mi6-a-death-in-china-and-the-very-secretive-mayfair-company-full-of-spooks-7603151.html  
 https://en.wikipedia.org/wiki/EOG_Resources 
 https://twitter.com/JohnWHuber/status/994010728251187202  
+https://twitter.com/johnwhuber/status/994010715609550848?lang=en  
 https://themarketswork.com/2018/05/09/dearlove-connections-uk-intel-firm-hakluyt-alexander-downer-stefan-halper-papadopoulos/  
 ### L
 #### London Centre of International Law Practice (LCILP)
