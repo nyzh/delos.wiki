@@ -268,7 +268,7 @@
 |[[images/celeste-wallander.png]]|Celeste Wallander||
 |[[images/debbie-wasserman-schultz.png]]|Debbie Wasserman-Schultz||
 |[[images/clint-watts.png]]|Clint Watts||
-||Vin Weber|Former Congressman<br>US Republican Party strategist<br>Cambridge Symposium Speaker, July 2016|
+|[[images/vin-weber.png]]|Vin Weber|Former Congressman<br>US Republican Party strategist<br>Cambridge Symposium Speaker, July 2016|
 |[[images/anthony-weiner.png]]|Anthony Weiner||
 |[[images/andrew-weissmann.png]]|Andrew Weissmann|1998 signed agreement making Felix Sater an FBI informant<br>Attorney on Mueller team|
 ||Brian Wilson||
