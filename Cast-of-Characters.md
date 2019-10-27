@@ -6,7 +6,7 @@
 |[[images/emin-agalarov.png]]|Emin Agalarov|Son of Russian real-estate developer Aras Agalorov<br>Requested meeting with Trump team through Robert Goldstone|
 |[[images/zainab-ahmad.png]]|Zainab N. Ahmad|Mueller Probe Attorney|
 |[[images/rinat-akhmetshin.png]]|Rinat Akhmetshin||
-||Madeleine Albright|Former US Secretary of State<br>Cambridge Symposium Speaker, July 2016|
+|[[images/madeleine-albright.png]]|Madeleine Albright|Former US Secretary of State<br>Cambridge Symposium Speaker, July 2016|
 |[[images/dmitri-alperovitch.png]]|Dimitri Alperovitch|Crowdstrike Founder|
 ||Peter Ammon|German Ambassador to the UK<br>Camridge Symposium Speaker, July 2016|
 |[[images/trisha-anderson.png]]|Trisha Anderson||
