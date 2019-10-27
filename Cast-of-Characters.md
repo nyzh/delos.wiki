@@ -6,7 +6,9 @@
 |[[images/emin-agalarov.png]]|Emin Agalarov|Son of Russian real-estate developer Aras Agalorov<br>Requested meeting with Trump team through Robert Goldstone|
 |[[images/zainab-ahmad.png]]|Zainab N. Ahmad|Mueller Probe Attorney|
 |[[images/rinat-akhmetshin.png]]|Rinat Akhmetshin||
+||Madeleine Albright|Former US Secretary of State<br>Cambridge Symposium Speaker, July 2016|
 |[[images/dmitri-alperovitch.png]]|Dimitri Alperovitch|Crowdstrike Founder|
+||Peter Ammon|German Ambassador to the UK<br>Camridge Symposium Speaker, July 2016|
 |[[images/trisha-anderson.png]]|Trisha Anderson||
 |[[images/greg-andres.png]]|Greg Andres|Mueller Probe Attorney|
 |[[images/uzo-asonye.png]]|Uzodinma (Uzo) Asonye|US Attorney<br>District Court Eastern District of Virginia<br>Deputy Chief Financials and Public Corruption<br>Mueller Probe Attorney|
@@ -38,7 +40,7 @@
 |[[images/alexandra-chalupa.png]]|Alexandra Chalupa||
 |[[images/vitaly-churkin.png]]|Vitaly Ivanovich Churkin||
 |[[images/james-clapper.png]]|James R. Clapper||
-||Jonathan Clarke|Hakluyt|
+||Jonathan Clarke|Hakluyt Director US Operations<br>Co-wrote "America Alone" with Halper|
 |[[images/hillary-clinton.png]]|Hillary Rodham Clinton||
 |[[images/bill-clinton.png]]|William Jefferson Clinton|US President, 1993-2001|
 |[[images/sam-clovis.png]]|Sam Clovis||
@@ -48,11 +50,12 @@
 |[[images/giuseppe-conte.png]]|Giuseppe Conte||
 |[[images/david-corn.png]]|David Corn||
 ||Keith Craig|Hakluyt|
+||Charles Crawford|Former undercover MI6 officer<br>Stationed at UK embassy in South Africa<br>Teaches at London Academy o f Diplomacy (LAD) with Joseph Mifsud<br>Taught seminar "Dealing with the Media" with Mifsud and Gianni Pittella<br>Hakluyt|
 ||Sir Brian Cubbon|Hakluyt|
 ### D
 ||||
 |---|---|---|
-|[[images/richard-dearlove.png]]|Sir Richard Dearlove|MI6; Hakluyt|
+|[[images/richard-dearlove.png]]|Sir Richard Dearlove|MI6; Hakluyt<br>Cambridge Symposium Speaker, July 2016|
 |[[images/giovanni-de-gennaro.png]]|Giovanni De Gennaro||
 |[[images/oleg-deripaska.png]]|Oleg Deripaska|Russian billionaire<br>Employed Paul Manafort|
 ||Ryan Dickey||
@@ -89,7 +92,7 @@
 ||||
 |---|---|---|
 |[[images/david-haivri.png]]|David Ha'ivri|Political Strategist<br>Introduced Charles Tawil to George Papadopoulos|
-|[[images/stefan-halper.png]]|Stefan Halper|Former CIA Employee<br>Hakluyt<br>FBI Informant<br>Met with Papadopoulos, Carter Page and Sam Clovis|
+|[[images/stefan-halper.png]]|Stefan Halper|Former CIA Employee<br>Led Reagan campaign data-gathering operation to collet inside information on Carter foreigh policy<br>Hakluyt<br>Co-authored two books with Jonathan Clarke (Halkuyt)<br>FBI Informant<br>Met with Papadopoulos, Carter Page and Sam Clovis<br>Cambridge Symposium Attendee, July 2016|
 ||Sir Anthony Hammond|Hakluyt|
 ||Luke Harding|Hakluyt|
 ||Gina Haspel|CIA Director under Donald Trump|
@@ -122,6 +125,7 @@
 |---|---|---|
 |[[images/kathleen-kavalec.png]]|Kathleen A. Kavalec||
 ||Robert Kelner|Former Attorney for Flynn Intel Group<br>Alleges Flynn set up by Jim Woolsey|
+||Bridget Kendall|BBC Diplomatic Correspondent<br>Master of Peterhouse College<br>Cambridge Symposium Speaker, July 2016|
 ||Neil King Jr.||
 ||Adam Kinzinger||
 ||Martin Kohlhaussen|Hakluyt|
@@ -137,6 +141,7 @@
 ### M
 ||||
 |---|---|---|
+||Sir Fitzroy MacLean<br>1911-1996|UK WWII hero, diplomat and author<br>Former Member of Parliament<br>CIA Senior Operations Officer<br>Hakluyt Founder|
 ||Paul Manafort||
 |[[images/simona-mangiante.png]]|Simona Mangiante||
 ||Iryna Mazur||
@@ -172,13 +177,14 @@
 ### P
 ||||
 |---|---|---|
-|[[images/carter-page.png]]|Carter Page|Volunteer foreign policy adviser for the Trump 2016 Campaign<br>Regularly debriefed by CIA and FBI while traveling to Russia<br>Subject to FISA warrant(s) based on the Christopher Steele Dossier|
+|[[images/carter-page.png]]|Carter Page|Volunteer foreign policy adviser for the Trump 2016 Campaign<br>Regularly debriefed by CIA and FBI while traveling to Russia<br>Subject to FISA warrant(s) based on the Christopher Steele Dossier<br>In Moscow, July 2016<br>Cambridge Symposium Attendee, July 2016|
 ||Lisa Page||
 ||Alessandro Pansa||
 |[[images/george-papadopoulos.png]]|George Papadopoulos|Hudson Institute energy policy expert<br>Trump Presidential campaign adviser|
 ||Frederico Pereno|CNAIPIC|
 |[[images/walid-phares.png]]|Walid Phares||
 ||Roberta Pinotti||
+||Gianni Pittella|London Academy of Diplomacy<br>Taught "Dealing with the Media" with Crawford and Mifsud<br>Spoke at the 2016 Democratic National Convention (DNC)|
 ||John Podesta||
 |[[images/sidney-powell.png]]|Sidney Powell|Attorney<br>Represeted Lt. Gen. Michael Flynn|
 ||Samantha Power||
@@ -197,6 +203,7 @@
 ||Mattero Renzi||
 |[[images/jeannie-rhee.png]]|Jeannie Rhee||
 ||Brian Richardson|Attorney, Office of the Special Counsel|
+||Sir Malcom Rifkind|Former UK Defence and Foreign Secretary<br>Cambridge Symposium Speaker, July 2016|
 ||Ben Rhodes||
 ||Seth Rich|Democratic National Committee employee|
 ||Brian Richardson||
@@ -259,6 +266,7 @@
 |[[images/celeste-wallander.png]]|Celeste Wallander||
 |[[images/debbie-wasserman-schultz.png]]|Debbie Wasserman-Schultz||
 |[[images/clint-watts.png]]|Clint Watts||
+||Vin Weber|Former Congressman<br>US Republican Party strategist<br>Cambridge Symposium Speaker, July 2016|
 |[[images/anthony-weiner.png]]|Anthony Weiner||
 |[[images/andrew-weissmann.png]]|Andrew Weissmann|1998 signed agreement making Felix Sater an FBI informant<br>Attorney on Mueller team|
 ||Brian Wilson||
