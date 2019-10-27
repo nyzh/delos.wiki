@@ -46,7 +46,7 @@
 |[[images/sam-clovis.png]]|Sam Clovis||
 |[[images/michael-cohen.png]]|Michael Cohen|Former attorney for the Trump Organization<br>Approached by FBI informant Felix Sater about building a Trump Tower in Moscow|
 |[[images/james-comey.png]]|James B. Comey|FBI Director under Barack Obama|
-||Jeremy Connell|Hakluyt|
+|[[images/jeremy-connell.png]]|Jeremy Connell|Attorney<br>First Secretary HM Diplomatic Service<br>Founder Director Hakluyt, 1995-|
 |[[images/giuseppe-conte.png]]|Giuseppe Conte||
 |[[images/david-corn.png]]|David Corn||
 ||Keith Craig|Hakluyt|
