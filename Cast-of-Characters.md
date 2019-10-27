@@ -99,7 +99,7 @@
 ||Gina Haspel|CIA Director under Donald Trump|
 ||Shawn Henry||
 ||Catherine Herridge|Reporter|
-||Eric Holder|US Attorney General under Barack Obama|
+|[[images/eric-holder.png]]|Eric Holder|Eric Himpton Holder, Jr<br>US Attorney General, 2009-2015|
 ||Peter Homes|Hakluyt|
 ||Lisa Holtyn||
 |[[images/michael-horowitz.png]]|Michael Horowitz|US Justice Department Inspector General under Donald Trump|
