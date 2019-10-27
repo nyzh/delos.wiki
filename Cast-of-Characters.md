@@ -51,7 +51,7 @@
 |[[images/david-corn.png]]|David Corn||
 |[[images/keith-craig.png]]|Keith Robert Craig|Former undercover MI6 officer<br>Wrote pseudonymous articles for Spectator from Bosnia, 1994<br>A principal shareholder of Hakluyt (98,508 chares at 23-Jul-2014|
 |[[images/charles-crawford.png]]|Charles Crawford|Former undercover MI6 officer<br>Stationed at UK embassy in South Africa<br>Teaches at London Academy o f Diplomacy (LAD) with Joseph Mifsud<br>Taught seminar "Dealing with the Media" with Mifsud and Gianni Pittella<br>Hakluyt|
-||Sir Brian Cubbon|Hakluyt|
+|[[images/brian-cubbon.png]]|Sir Brian Cubbon<br>1928-2015|Permanent Secretary, Northern Ireland and Home Office<br>Co-Founder Hakluyt, 1995|
 ### D
 ||||
 |---|---|---|
