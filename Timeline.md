@@ -13,7 +13,7 @@
 |26 Oct 2015|London|Energy Stream hosts the London Oil and Gas Forum at Rag Army & Navy Club. At this point, Papadopoulos senses his positions are at odds with US State Department policies. These feelings are reinforced by interactions with Matthew Bryza, former US Ambassador to Azerbaijan.|
 |Dec 2015||George Papadopoulos is approached by Nagi Khalid Idris who offers him a position at London Centre of International Law and Practice (LCILP).|
 ||||
-|2016||Gianni Pittella suggests Simona Magiante work with Mifsud at LCILP. She moves there to start work but later becomes disenchanted.| 
+|2016||Gianni Pittella suggests Simona Mangiante work with Mifsud at LCILP. She moves there to start work but later becomes disenchanted.| 
 ||||
 |2016|Alexandria, Virginia|George Papadopoulos works briefly for the Ben Carson US Presidential campaign before returning to the LCILP.|
 |March 2016|London|At LCILP, Papadopoulos writes again to Lewandowski, who responds and puts Papadopoulos in contact with Michael Glassner, Trump campaign cmte executive director. Sam Clovis is putting together a foriegn policy team. Nagi is hostile to idea of Papadopoulos working for Trump. Clovis offers Papadopoulos an unpaid advisory role. The next day, Nagi urges Papadopolous to meet Joseph Mifsud in Rome and introduces Arvinder Sambei.|
