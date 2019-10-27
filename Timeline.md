@@ -6,7 +6,7 @@
 ||||
 |22 Oct 2013||George Papadopoulos with the Hudson Institute presents thesis of alignment with Israel, Cyprus and Greece at the "Power Shifts in the Eastern Mediterranean" conference. Papadopoulos is untrusting of an Islamist Turkey under Ergodan.|
 ||||
-|2014||Papadopoulus promotes capitalizing on Israel's newly found Mediterranean oil reserves through a pipeline not through Turkey, but to Egypt and Greece, ostensibly to be built by Noble Energy, a major sponsor of Hudson Institute. Papadopoulos indicates in "Deep State Target" that ExxonMobil, Chevron, BP and Shell "want in" and "Australian energy companies also make approaches." Note Shell, BP and Australian connections to Hakluyt and their associates Downer and Halper.|
+|2014||Papadopoulus promotes capitalizing on Israel's newly found Mediterranean natural gas reserves in teh Leviathan gas field through a pipeline not through Turkey, but to Egypt and Greece, ostensibly to be built by Noble Energy, a major sponsor of Hudson Institute. Papadopoulos indicates in "Deep State Target" that ExxonMobil, Chevron, BP and Shell "want in" and "Australian energy companies also make approaches." Note Shell, BP and Australian connections to Hakluyt and their associates Downer and Halper.|
 ||||
 |16 Jun 2015||Donald Trump announces his Presidential campaign. George Papadopoulos reaches out to Trump campaign manager Corey Lewandowski to engage in the campaign.|
 |Sep 2015|London|George Papadopoulos joins energy conference hosting company Energy Stream.|
