@@ -9,7 +9,7 @@
 |[[images/madeleine-albright.png]]|Madeleine Albright|Former US Secretary of State<br>Cambridge Symposium Speaker, July 2016|
 |[[images/dmitri-alperovitch.png]]|Dimitri Alperovitch|Crowdstrike Founder|
 |[[images/peter-ammon.png]]|Peter Ammon|German Ambassador to the UK<br>Camridge Symposium Speaker, July 2016|
-||[images/heather-alpino.png]]|Heather Alpino|Mueller Probe Attorney|
+|[[images/heather-alpino.png]]|Heather Alpino|Mueller Probe Attorney|
 |[[images/trisha-anderson.png]]|Trisha Anderson||
 |[[images/greg-andres.png]]|Greg Andres|Mueller Probe Attorney|
 |[[images/uzo-asonye.png]]|Uzodinma (Uzo) Asonye|US Attorney<br>District Court Eastern District of Virginia<br>Deputy Chief Financials and Public Corruption<br>Mueller Probe Attorney|
