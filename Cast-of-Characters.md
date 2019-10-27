@@ -87,7 +87,7 @@
 ||Jeffrey D. (J.D.) Gordon||
 ||Glenn Greenwald||
 ||Rudolph Giuliani||
-||Trey Gowdy||
+|[[images/trey-gowdy.png]]|Trey Gowdy|Harold Watson "Trey" Gowdy III<br>Former federal prosecutor<br>Former Congressman for South Carolina District 4, 2011-2019|
 ### H
 ||||
 |---|---|---|
