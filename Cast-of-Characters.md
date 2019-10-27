@@ -80,14 +80,14 @@
 ||||
 |---|---|---|
 |[[images/christopher-gent.png]]|Christopher Gent|Managing Director Vodaphone UK, 1985<br>CEO Vodaphone, 1997<br>Director Hakluyt International Advisory Board, The Holdingham Group Advisory Board, 2004-2006<br>Chairman GlaxoSmithKline, 2005-|
-||Paolo Gentiloni||
+|[[images/paolo-gentiloni.png]]|Paolo Gentiloni|Former Prime Minister of Italy, 2016-2018<br>Founding member of Italian Democratic Party|
 ||Gino Germani||
-||Sir Paul Getty|Hakluyt|
+|[[images/paul-getty.png]]|Sir Paul Getty, KBE<br>1932-2003|Eugene Paul Getty<br>Third of five sons of Jean Paul Getty Sr. (1892-1976)<br>Awarded honorary knighthood, KBE, 1986<br>Became british citizen, 1997<br>Hakluyt|
 |[[images/andrew-goldstein.png]]|Andrew Goldstein||
-||Robert Goldstone|Proposed the Trump Tower meeting to Donald Trump Jr. at the request of his client Emin Agalarov| 
-||Jeffrey D. (J.D.) Gordon||
-||Glenn Greenwald||
-||Rudolph Giuliani||
+|[[images/robert-goldstone.png]]|Robert Goldstone|British publicist<br>Proposed the Trump Tower meeting to Donald Trump Jr. at the request of his client Emin Agalarov| 
+|[[images/jeffrey-gordon.png]]|Jeffrey D. (J.D.) Gordon||
+|[[images/glenn-greenwald.png]]|Glenn Greenwald|Journalist and author|
+|[[images/rudy-giuliani-png]]|Rudy Giuliani|Rudolph William Louis Giuliani<br>American politician, attorney, speaker<br>Former New York City Mayor, 1994-2001|
 |[[images/trey-gowdy.png]]|Trey Gowdy|Harold Watson "Trey" Gowdy III<br>Former federal prosecutor<br>Former Congressman for South Carolina District 4, 2011-2019|
 ### H
 ||||
