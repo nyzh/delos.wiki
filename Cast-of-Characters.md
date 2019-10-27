@@ -245,7 +245,7 @@
 |[[images/erika-thompson.png]]|Erika Thompson|Political counsellor at the Australian High Commission in London<br>Girlfriend of Christian Cantor in 2016<br>Met George Papadopoulos in London with Alexander Downer|
 |[[images/ivan-timofeev.png]]|Ivan Timofeev|Introduced by Joseph Mifsud by email to George Papadopoulos|
 ||Anthony Trenga||
-||Vyacheslav Trubnikov||
+|[[images/vyacheslav-trubnikov.png]]|Vyacheslav Trubnikov|Russian journalist, intelligence officer and diplomat<br>KGB, 1967-<br>KGB CHief South-East Asia, 1990-91<br>First Deputy Director Foreign Intelligence Service, 1992<br>Director of Foreign Intelligence, 1996-2000<br>First Deputy Foreign Minister, 2000-2004<br>Ambassador to India, 2004|
 |[[images/donald-trump.png]]|Donald John Trump||
 ||Evan Turgeon||
 |[[images/azra-turk.png]]|Azra Turk|Accompanied Stefan Halper in meeting with George Papadopoulos<br>Attempted to elicit information from Papadopoulos relating to Trump campaign ties to Russia|
