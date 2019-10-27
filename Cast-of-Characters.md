@@ -67,7 +67,7 @@
 ### E
 ||||
 |---|---|---|
-||Marc Elias||
+|[[images/marc-elias.png]]|Marc C. Elias|Attorney, Perkins Coie LLP<br>Political Law Practice Head<br>General Counsel, Kamala Harris 2020 Presidential Campaign|
 ### F
 ||||
 |---|---|---|
