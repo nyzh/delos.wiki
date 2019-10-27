@@ -94,7 +94,7 @@
 ||||
 |---|---|---|
 |[[images/david-haivri.png]]|David Ha'ivri|Political Strategist<br>Introduced Charles Tawil to George Papadopoulos|
-|[[images/stefan-halper.png]]|Stefan Halper|Former CIA Employee<br>Led Reagan campaign data-gathering operation to collet inside information on Carter foreigh policy<br>Hakluyt<br>Co-authored two books with Jonathan Clarke (Halkuyt)<br>FBI Informant<br>Met with Papadopoulos, Carter Page and Sam Clovis<br>Cambridge Symposium Attendee, July 2016|
+|[[images/stefan-halper.png]]|Stefan Halper|Former CIA Employee<br>Led Reagan campaign data-gathering operation to collect inside information on Carter foreign policy<br>Hakluyt<br>Co-authored two books with Jonathan Clarke (Halkuyt)<br>FBI Informant<br>Met with Papadopoulos, Carter Page and Sam Clovis<br>Cambridge Symposium Attendee, July 2016|
 ||Sir Anthony Hammond|Hakluyt|
 ||Luke Harding|Hakluyt|
 ||Gina Haspel|CIA Director under Donald Trump|
