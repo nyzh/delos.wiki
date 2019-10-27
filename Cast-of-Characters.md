@@ -74,7 +74,7 @@
 |[[images/diane-feinstein.png]]|Diane Feinstein|US Senator, California<br>Senate Intelligence Cmte Chair|
 ||Clarice Feldman||
 |[[images/michael-flynn.png]]|Lt. Gen. Michael Flynn|Director National Intelligence under Barack Obama<br>Opposed Iran Nuclear Deal<br>Support Donald Trump Presidential campaign|
-||Kyle Freeny||
+|[[images/kyle-freeny.png]]|Kyle Freeny|Mueller Probe Attorney|
 |[[images/peter-fritsch.png]]|Peter Fritsch|Fusion GPS|
 ### G
 ||||
@@ -186,6 +186,7 @@
 |[[images/walid-phares.png]]|Walid Phares||
 ||Roberta Pinotti||
 ||Gianni Pittella|London Academy of Diplomacy<br>Taught "Dealing with the Media" with Crawford and Mifsud<br>Spoke at the 2016 Democratic National Convention (DNC)|
+|[[images/valerie-plame.png]]|Valerie Plame|Former CIA Officer|
 ||John Podesta||
 |[[images/sidney-powell.png]]|Sidney Powell|Attorney<br>Represeted Lt. Gen. Michael Flynn|
 ||Samantha Power||
