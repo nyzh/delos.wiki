@@ -40,7 +40,7 @@
 |[[images/alexandra-chalupa.png]]|Alexandra Chalupa||
 |[[images/vitaly-churkin.png]]|Vitaly Ivanovich Churkin||
 |[[images/james-clapper.png]]|James R. Clapper||
-||Jonathan Clarke|Hakluyt Director US Operations<br>Co-wrote "America Alone" with Halper|
+|[[images/jonathan-clarke.png]]|Jonathan Clarke|Hakluyt Director US Operations<br>Co-wrote "America Alone" and "The Silence of the Rational Center" with Stefan Halper<br>Carnegie Council Senior Fellow, 2006-2009|
 |[[images/hillary-clinton.png]]|Hillary Rodham Clinton||
 |[[images/bill-clinton.png]]|William Jefferson Clinton|US President, 1993-2001|
 |[[images/sam-clovis.png]]|Sam Clovis||
