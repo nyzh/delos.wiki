@@ -23,7 +23,7 @@
 |24 Mar 2016|London|George Papadopoulos meets with "Olga Vinogradova" and Joseph Mifsud at the Grange Holborn Hotel.|
 |30 Mar 2016|Washington, D.C.|Papadopoulos arrives at the Dupont Hotel.|
 |31 Mar 2016|Washington, D.C.|Papadopoulos meets Trump and his campaign foreign policy team at the Trump International Hotel. Papadopoulos suggests arranging a meeting with the Russians. Jeff Sessions approves the idea. Papadopoulos meets Stephen Miller, who asks to be kept in the loop.|
-|01 Apr 2016|Israel|Papadopoulos travels to Isreal to speak at an energy policy conferance wth Ernest Moniz, former Obama US Energy Secretary. Papadopoulos articulates Trump policy on Israel, China and Russia.|
+|01 Apr 2016|Israel|Papadopoulos travels to Isreal to speak at an energy policy conference with Ernest Moniz, former Obama US Energy Secretary. Papadopoulos articulates Trump policy on Israel, China and Russia.|
 |05 Apr 2016|London|Carter Page contacts Papadopoulos and warns ("threatens"?) about reaching out to Russia.|
 |Apr 2016|London|Papadopoulos emails Mifsud and Olga Vinogradova. Responses arrive from Olga's email, but are suspicious because of their perfect English.|
 |11 Apr 2016||Mifsud responds with news he is traveling to Moscow on the 18th for a Valdai Discussion Club meeting, sponsored by the Russian International Affairs Council, funded by Russia's Ministry of Foreign Affairs.|
@@ -82,7 +82,7 @@
 |Dec 2016||Papadopoulos meets Fr. Alex Karloutsos, Public Affairs head of Greek Orthodox Archdiocese of America. Karloutsos is close to the Clintons and Joseph Biden but also meets with Mike Pence.
 ||||
 |20 Jan 2017||Donald Trump is inaugurated the 45th US President|
-|21 Jan 2017||Sergei Millian reachs out to Papadopoulos for drinks. They meet at Russia House near Dupont Circle with a friend of Sergei's. Sergei says he just met with John McCain along with Mike Costache and Sergei's friend, who remarks that Sergei works for the FBI.| 
+|21 Jan 2017||Sergei Millian reaches out to Papadopoulos for drinks. They meet at Russia House near Dupont Circle with a friend of Sergei's. Sergei says he just met with John McCain along with Mike Costache and Sergei's friend, who remarks that Sergei works for the FBI.| 
 |24 Jan 2017||Wall Street Journal reports Sergei Millian is source D and E of Steele Dossier and that his real name is Siarhei Kukutz of Atlanta and New York.|
 |27 Jan 2017|Chicago|FBI phones Papadopoulos while at his mother's home. They are at the house. Two agents, Curtis Heide, Michael McSwain. They take Papadopoulos to FBI Chicago field office.|
 ||Chicago|Question Papa about Russia and then Israel. He tells them about Mifsud and what Mifsud said the Russians had on Hillary Clinton. The agents don't react. Papadopoulos misremembers when he met Mifsud.|
@@ -90,7 +90,7 @@
 |16 Feb 2017||FBI: Heide, McSwain, Kevin Clinesmith (FBI Lawyer) asks a lot about Mifsud's HRC email remark.|
 |~18 Feb 2017||Tom calls Papa with Clinesmith on the line. Clinesmith asks Papa if he remembers meeting Downer? Papa says yes. Clinesmith hangs up. Clinesmith is later booted off team for anti-Trump remarks. Papa closes his Facebook account.|
 |~19 Feb 2017||Papa has brunch in Lincoln Square with Omar Ahmed who gets a call from FBI about Papa. Another friend Jeffrey Wisemen gets a visit from the FBI at his house.|
-|10 Mar 2017||Papa gets notification from gmail that his account was hacked by "a governemnet entity". 
+|10 Mar 2017||Papa gets notification from gmail that his account was hacked by "a government entity". 
 ||||
 |March 2017|Washington, D.C.|At AIPAC conf, david Ha'ivri contacts Papadopoulos about Charles Tawil, American-Israeli businessman. They fly to Chicago|
 |March 2017|Chicago|Lunch at Shallots in Skokie. Tawil is bald, 60-ish, wears glasses. Suit w/ bold red tie. Tawail says he attended Hadera Energy Conference in April 2016 "but Israeli intelligence wouldn't let me get near you." Tawil asks about ties to Russia, talks about his connections to Africa, mentions S.A. president Jacob Zuma. Charles photographs Papa and Ha'ivri togther.|
@@ -109,7 +109,7 @@
 ||||
 |14 Nov 2017|Washington D.C.|Jeff Sessions testifies before the House Judiciary Cmte on Justice Department oversight. Sessions testified that he pushed back on Papadopoulos' earlier suggestion to contact the Russians.|
 ||||
-|||Downer posts photo of him and Turkish Ambassador on the day Papadopoulos is named a subject of an investigation.<br>Does this suggest a connection to Turkish intelligence?<br>Was "Azra Turk" a Turish intelligence asset used to observe/confirm Halper hooking Papadopoulos?|
+|||Downer posts photo of him and Turkish Ambassador on the day Papadopoulos is named a subject of an investigation.<br>Does this suggest a connection to Turkish intelligence?<br>Was "Azra Turk" a Turkish intelligence asset used to observe/confirm Halper hooking Papadopoulos?|
 
 Papadopoulos, Deep State Target.
 
