@@ -194,7 +194,7 @@
 ### Q
 ||||
 |---|---|---|
-|[[images/james-quarles.png]]|James Quarles||
+|[[images/james-quarles.png]]|James Quarles|Mueller Probe Attorney|
 ### R
 ||||
 |---|---|---|
