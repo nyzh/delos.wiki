@@ -35,7 +35,7 @@
 |[[images/christian-cantor.png]]|Christian Cantor|Israeli Embassy, London<br>Acquaintance of George Papadopoulos<br>Boyfriend of Erika Thompson in 2016<br>Introduced Papapdopoulos to Erika Thompson|
 ||Francesco Cappotto|CNAIPIC|
 |[[images/peter-carr.png]]|Peter Carr||
-||Sarah A. Carter||
+|[[images/sara-carter.png]]|Sara A. Carter|Journalist and Correspondent|
 |[[images/thomas-catan.png]]|Thomas Catan|Fusion GPS|
 |[[images/peter-cazalet.png]]|Peter Cazalet<br>1929-2019|President, BP North America, 1972-1975<br>Deputy Chairman, British Petrolium Co. plc, 1981-1986<br>Led negotiations for a trans-Alaska pipeline<br>Co-Founder, Hakluyt, 1995 (ret. 2000)<br>Director, Holdingham International Advisory Board (see Hakluyt), 1997-2000<br>Director, Holdingham Group Ltd (see Hakluyt), 1998-1999|
 |[[images/alexandra-chalupa.png]]|Alexandra Chalupa||
