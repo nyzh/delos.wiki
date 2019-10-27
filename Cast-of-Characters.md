@@ -201,7 +201,7 @@
 ||Bijan Rafiekian||
 ||Gregg Re||
 |[[images/robin-renwick.png]]|Robin Renwick||
-||Mattero Renzi||
+|[[images/matteo-renzi.png]]|Matteo Renzi|Former Prime Minister of Italy, 2014-2016<br>Italian Senator for Florence, 2018-|
 |[[images/jeannie-rhee.png]]|Jeannie Rhee||
 ||Brian Richardson|Attorney, Office of the Special Counsel|
 ||Sir Malcom Rifkind|Former UK Defence and Foreign Secretary<br>Cambridge Symposium Speaker, July 2016|
