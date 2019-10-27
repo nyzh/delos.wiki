@@ -87,7 +87,7 @@
 |[[images/robert-goldstone.png]]|Robert Goldstone|British publicist<br>Proposed the Trump Tower meeting to Donald Trump Jr. at the request of his client Emin Agalarov| 
 |[[images/jeffrey-gordon.png]]|Jeffrey D. (J.D.) Gordon||
 |[[images/glenn-greenwald.png]]|Glenn Greenwald|Journalist and author|
-|[[images/rudy-giuliani-png]]|Rudy Giuliani|Rudolph William Louis Giuliani<br>American politician, attorney, speaker<br>Former New York City Mayor, 1994-2001|
+|[[images/rudy-giuliani.png]]|Rudy Giuliani|Rudolph William Louis Giuliani<br>American politician, attorney, speaker<br>Former New York City Mayor, 1994-2001|
 |[[images/trey-gowdy.png]]|Trey Gowdy|Harold Watson "Trey" Gowdy III<br>Former federal prosecutor<br>Former Congressman for South Carolina District 4, 2011-2019|
 ### H
 ||||
