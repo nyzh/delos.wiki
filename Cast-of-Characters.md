@@ -50,7 +50,7 @@
 |[[images/giuseppe-conte.png]]|Giuseppe Conte||
 |[[images/david-corn.png]]|David Corn||
 ||Keith Craig|Hakluyt|
-||Charles Crawford|Former undercover MI6 officer<br>Stationed at UK embassy in South Africa<br>Teaches at London Academy o f Diplomacy (LAD) with Joseph Mifsud<br>Taught seminar "Dealing with the Media" with Mifsud and Gianni Pittella<br>Hakluyt|
+|[[images/charles-crawford.png]]|Charles Crawford|Former undercover MI6 officer<br>Stationed at UK embassy in South Africa<br>Teaches at London Academy o f Diplomacy (LAD) with Joseph Mifsud<br>Taught seminar "Dealing with the Media" with Mifsud and Gianni Pittella<br>Hakluyt|
 ||Sir Brian Cubbon|Hakluyt|
 ### D
 ||||
