@@ -16,11 +16,17 @@ It is perhaps fitting that such a profit-oriented association of intelligence ga
   
 Hakluyt connections to the oil industry may be elucidated by a study of several incidents including one in 2001, where the Times of London wrote regarding allegations of spying on "Green" groups by Shell UK, which had engaged Hakluyt. Several associates of Hakluyt have connections to both British Petroleum (BP) and Shell UK.  
   
-### Links of Interest
+### Links to Spy-Gate
   
 George Papadopoulos, in his book, "Deep State Target", connects both Alexendar Downer and Stefan Halper with Hakluyt & Co.. In Chapter 6, "The Devil Down Under", Papadopoulos relates, "He [Downer] tells me he’s connected to a British security firm called Hakluyt. He boasts about being a board member and that the firm has a great presence in London and close ties to the Obama administration." As of this writing, wikipedia.com also notes that Downer was an "Adviser" to Hakluyt from 2008 through 2014. Papadopoulus' encounter indicates Downer's association with Hakluyt continued to at least that time frame. In Chapter 8, "The Halper Set-Up", we read, "I [Papapdopoulos] learn that Halper is also connected to Hakluyt—the same intelligence shop that Downer, claiming he was a board member, bragged to me about."  
     
 [[images/link-hakluyt-downer-halper.png]]
+
+### Links to Obama
+
+Louis Susman, Chicago businessman and fundraiser (bundler) for Obama's 2008 campaign was appointed Ambassador to the UK in 2009, a position he held until 2013. Following this quid-pro-quo, Susman becomes a member of Hakluyt's International Advisory Board.
+
+[[images/link-hakluyt-susman-obama.png]]
   
 ### Notable Persons of Interest
   
