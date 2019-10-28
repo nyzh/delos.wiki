@@ -55,8 +55,9 @@ https://www.standard.co.uk/news/london/mi6-a-death-in-china-and-the-very-secreti
 https://en.wikipedia.org/wiki/EOG_Resources 
 https://twitter.com/JohnWHuber/status/994010728251187202  
 https://twitter.com/johnwhuber/status/994010715609550848?lang=en  
-https://twitter.com/JohnWHuber/status/994010702019989504  
 https://dailycaller.com/2018/03/25/george-papadopoulos-london-emails/  
+  
+[HAK-HUBE-8MAY18](https://twitter.com/JohnWHuber/status/994010702019989504) "Is Hakluyt the 'British Fusion GPS'", twitter.com, "Undercover Huber" @JohnWHuber (pseudonymn), 8 May 2018.    
   
 [HAK-CARL-9MAY18](https://themarketswork.com/2018/05/09/dearlove-connections-uk-intel-firm-hakluyt-alexander-downer-stefan-halper-papadopoulos/) "Dearlove Connections – UK Intel Firm Hakluyt, Alexander Downer, Stefan Halper & Papadopoulos" themarketswork.com, Jeff Carlson, CFA, 9 May 2018.  
   
