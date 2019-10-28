@@ -23,6 +23,9 @@ https://twitter.com/MaxBlumenthal/status/957014477081325570
 https://www.crowdstrike.com/blog/bears-midst-intrusion-democratic-national-committee/  
 https://thebaffler.com/salvos/from-russia-with-panic-levine  
 https://www.voanews.com/usa/cyber-firm-rewrites-part-disputed-russian-hacking-report  
+### D
+#### Alexander Downer
+[DOW-SOLO-5MAR18](https://thehill.com/376858-australian-diplomat-whose-tip-prompted-fbis-russia-probe-has-tie-to-clintons) "Australian diplomat whose tip prompted FBI’s Russia-probe has tie to Clintons", thehill.com, John Solomon and Alison Spann, 5 Mar 2018.  
 ### F
 #### Federal Bureau of Investigation, US (FBI)
 [FBI's Medal of Meritorious Achievement Prefetto Giovanni "Gianni" De Gennaro, Chief of the Italian National Police](https://archives.fbi.gov/archives/news/pressrel/press-releases/fbis-medal-of-meritorious-achievement) FBI Archives, 8 Dec 2006.  
