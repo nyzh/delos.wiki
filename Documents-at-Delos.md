@@ -18,6 +18,8 @@ Clinton Foundation
   
 Operation Crossfire Hurricane - Steele Dossier  
   
+[Final Criminal Referral-Nellie Ohr 5.1.19](docs/408347748-Final-Criminal-Referral-Nellie-Ohr-5-1-19.pdf) scribd, uploaded by John Solomon, 2 MAY 2019.  
+  
 [Glenn Simpson Interview with US House Permanent Select Committee on Intelligence](docs/HTMG-115-IG00-20180118-SD001.pdf), UNCLASSIFIED US House of Representatives, 8 Nov 2017.  
   
 [Glenn Simpson Interview with US House Permanent Select Committee on Intelligence](docs/HTMG-115-IG00-20180118-SD002.pdf), UNCLASSIFIED US House of Representatives, 14 Nov 2017.  
