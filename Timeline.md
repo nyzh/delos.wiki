@@ -73,13 +73,12 @@
 ||||
 |5 Nov 2016||Millian forwards email that he had sent to Hope Hicks to Papapdopoulos in response to a Financial Times article. Warns Papadopoulos to be cautious, watch his food, men in black, etc.|
 |9 Nov 2016||Trump wins the Presidential election.|
+|Dec 2016||Papadopoulos meets Fr. Alex Karloutsos, Public Affairs head of Greek Orthodox Archdiocese of America. Karloutsos is close to the Clintons and Joseph Biden but also meets with Mike Pence.
 ||||
 |06 Jan 2017|Washington D.C.|James Comey, John Brennan and James Clapper meet with Donald Trump. Comey lingers to inform Trump alone of salacious Steele Dossier allegations.|
 |07 Jan 2017|Washington D.C.|James Comey "memorializes" his 6-Jan meeting with President Trump in an email sent to Andrew McCabe, James A. Baker and James E. Rybicki|
 [10 Jan 2017||Website Buzzfeed publishes the Steele Document that Corn cited.?
 |10 Jan 2017||CNN runs story about the 6-Jan meeting (Trump, Comey, McCabe, Baker, Rybicki), "Intel chiefs present Trump with claims of Russian efforts to compromise him."|
-||||
-|Dec 2016||Papadopoulos meets Fr. Alex Karloutsos, Public Affairs head of Greek Orthodox Archdiocese of America. Karloutsos is close to the Clintons and Joseph Biden but also meets with Mike Pence.
 ||||
 |20 Jan 2017||Donald Trump is inaugurated the 45th US President|
 |21 Jan 2017||Sergei Millian reaches out to Papadopoulos for drinks. They meet at Russia House near Dupont Circle with a friend of Sergei's. Sergei says he just met with John McCain along with Mike Costache and Sergei's friend, who remarks that Sergei works for the FBI.| 
