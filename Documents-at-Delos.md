@@ -1,3 +1,7 @@
+Clinton Foundation
+
+[Memorandum of Understanding Between the Australian Government and the William J. Clinton Foundation on Cooperation in the fight against HIV and AIDS in The People's Republic of China, The Socialist Republic of Vietnam, Papua New Guinea, And other Territories of mutual interest](docs/373050242-Clinton-Downer-Feb-2006-Mou.pdf) scribd.com, uploaded by John Solomon, 5 Mar 2018.  
+
 2016 Election - Clinton Campaign and DNC Breach  
   
 [SecureWorks Threat Group-4127 Targets Hillary Clinton Presidential Campaign](docs/Threat.Group-4127.Targets.Hillary.Clinton.Presidential.Campaign.-.Dell.Secureworks.pdf) SecureWorks Counter Threat Unit Threat Intelligence, 16 Jun 2016.  
