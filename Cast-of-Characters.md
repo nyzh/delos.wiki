@@ -69,7 +69,7 @@
 |[[images/oleg-deripaska.png]]|Oleg Deripaska|Russian billionaire<br>Employed Paul Manafort|
 ||Elizabeth Dibble|US Deputy Chief of Mission at US Embassy, London<br>Possibly made contact with Alexander Downer while George Papadopoulos was in London|
 |[[images/ryan-dickey.png]]|Ryan Kao Dickey|Mueller Probe Attorney|
-|[[images/alexander-downer.png]]|Alexander Downer|Australian High Commissioner in London<br>Met with George Papadopoulos and Erika Thompson in London|
+|[[images/alexander-downer.png]]|Alexander Downer|Austrailian diplomat<br>High Commissioner in London<br>Met with George Papadopoulos and Erika Thompson in London|
 |[[images/michael-dreeben.png]]|Michael Dreeben||
 ||Terrance Dudley|Miltary attache at US Embassy in London<br>Meets with George Papadopoulos and Gregory Baker, 5-May-2016|
 ||Igor Dveykin|Russian intelligence officer<br>Steele Dossier claims met with Carter Page|
@@ -107,7 +107,7 @@
 ||||
 |---|---|---|
 |[[images/david-haivri.png]]|David Ha'ivri|Political Strategist<br>Introduced Charles Tawil to George Papadopoulos|
-|[[images/stefan-halper.png]]|Stefan Halper|Former CIA Employee<br>Led Reagan campaign data-gathering operation to collect inside information on Carter foreign policy<br>Close ties to G.W. Bush<br>Son-in-law of Ray Cline, CIA<br>Assocate of Dearlove at Cambridge<br>Directed Cambridge Security Initiative<br>Hakluyt<br>Co-authored two books with Jonathan Clarke, Hakluyt<br>FBI Informant<br>Met with Papadopoulos, Carter Page and Sam Clovis<br>Cambridge Symposium Attendee, July 2016<br>Invites Papadopoulos to London to discus Leviathan, Sep 2016<br>Questions Papadopoulos about Russia|
+|[[images/stefan-halper.png]]|Stefan Halper|Former CIA Employee<br>Policy advisor to Nixon, Ford and Reagan[1]<br>Led Reagan campaign data-gathering operation to collect inside information on Carter foreign policy<br>Close ties to G.W. Bush<br>Son-in-law of Ray Cline, CIA<br>Associate of Dearlove at Cambridge<br>Directed Cambridge Security Initiative<br>Hakluyt<br>Co-authored two books with Jonathan Clarke, Hakluyt<br>FBI Informant<br>Met with Papadopoulos, Carter Page and Sam Clovis<br>Cambridge Symposium Attendee, July 2016<br>Invites Papadopoulos to London to discus Leviathan, Sep 2016<br>Questions Papadopoulos about Russia<br><br>[1] HAK-CARL-9MAY18|
 ||Sir Anthony Hammond|Hakluyt|
 ||Luke Harding|Hakluyt|
 ||Gina Haspel|CIA Director under Donald Trump|
