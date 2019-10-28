@@ -142,7 +142,7 @@
 ||||
 |---|---|---|
 ||Panos Kammenos|Greek Defense Minister<br>Wanted to discuss moving US nukes from Incirlik to Souda Bay, Crete<br>Arranges meetings for Papadopoulos wiht Egyptian contacts|
-||Fr. 
+||Fr. Alex Karloutsos|Head of Public Affairs, Greek Orthodox Archdiocese of America<br>Close to Clintons<br>Meets with Papadopoulos, Dec 2016|
 |[[images/kathleen-kavalec.png]]|Kathleen A. Kavalec||
 ||Robert Kelner|Former Attorney for Flynn Intel Group<br>Alleges Flynn set up by Jim Woolsey|
 ||Bridget Kendall|BBC Diplomatic Correspondent<br>Master of Peterhouse College<br>Cambridge Symposium Speaker, July 2016|
