@@ -1,6 +1,6 @@
 |Date|Location|Description|
 |---|---|---|
-|1999|Rome|```Link Campus University is founded as the Rome branch of the University of Malta. It later becomes an independent, privately-owned, for-profit institution, training CIA, FBI and MI6 agents and offering an MA in intelligence and security until 2016. Link has hosted CIA-sponsored events on campus including a three-day symposium in 2004, "New Frontiers of Intelligence Analysis," attended by Washington Post reporter David Ignatius, who reported that the featured speaker was CIA Deputy Director for Intelligence, Jami Miscik.<br><br>Note: Ignatius later receives directions from James Clapper to "take the kill shot" on Lt. Gen. Michael Flynn.```|
+|1999|Rome|Link Campus University is founded as the Rome branch of the University of Malta. It later becomes an independent, privately-owned, for-profit institution, training CIA, FBI and MI6 agents and offering an MA in intelligence and security until 2016. Link has hosted CIA-sponsored events on campus including a three-day symposium in 2004, "New Frontiers of Intelligence Analysis," attended by Washington Post reporter David Ignatius, who reported that the featured speaker was CIA Deputy Director for Intelligence, Jami Miscik.<br><br>Note: Ignatius later receives directions from James Clapper to "take the kill shot" on Lt. Gen. Michael Flynn.|
 ||||
 |~2012||Simona Mangiante meets Joseph Mifsud, introduced by Italian politician Gianni Pittella, MP, while Simona is an attorney working on child abduction cases in Brusels for the EU parliament.|
 ||||
@@ -40,7 +40,7 @@
 |May 2016||Papadopoulus sends multiple emails to Corey Lewandowski. Larry C. Johnson|
 |May 2016||NSA and GCHQ intercept Papadopoulos' emails. Larry C. Johnson|
 |||Papadopoulos' emails are unmasked. Larry C. Johnson|
-|||Sources suggest Downer was in direct contact with Elizabeth Dibble, US Deputy Cheif of Mission at US Embassy in London. Dibble was in close touch with Gregory Baker and Terrance Dudley.|
+|||Sources suggest Downer was in direct contact with Elizabeth Dibble, US Deputy Chief of Mission at US Embassy in London. Dibble was in close touch with Gregory Baker and Terrance Dudley.|
 |May 2016||Papadopoulos to Athens for a working vacation, schedules meeting with Greek Defense Minister Panos Kammenos. Kammenos wants to discuss moving US nukes from Incirlik to Souda Bay, Crete. Kammenos arranges meetings for Papadopoulos with Egyptian contacts.|
 |May 2016||Papadopoulos meets with US Defense Attache of US Embassy Greece Capt. Robert Palm, Jr and helps intermediate a meeting between Palm and Kammenos.|
 |26 May 2016|Athens|Papadopolous meets Greek Foreign Minister Nikolaos Kotzias, but mentions the Russians may have Clinton emails.|
