@@ -19,6 +19,7 @@
 ### B
 ||||
 |---|---|---|
+||Gregory Baker|Military attaches at US Embassy in London<br>Met George Papadopoulos and Terrance Dudley, 5-May-2016|
 |[[images/james-a-baker.png]]|James A. Baker|FBI|
 |[[images/james-h-baker.png]]|James H. Baker|Director, Office of Net Assessment, US DoD<br>Directed intelligence operations of Stefan Halper|
 |[[images/william-barr.png]]|William Pelham Barr|US Attorney General|
@@ -27,6 +28,7 @@
 |[[images/william-binney.png]]|William Binney||
 |[[images/sidney-blumenthal.png]]|Sidney Blumenthal||
 |[[images/john-brennan.png]]|John O. Brennan|CIA Director under Barack Obama|
+||Matthew Bryza|Former US Ambassador to Azerbaijan<br>Opposes George Papadopoulos' ideas about middle eastern energy policy|
 |[[images/natalia-budaeva.png]]|Natalia Budaeva||
 |[[images/chris-burrous.png]]|Chris Burrous||
 |[[images/maria-butina.png]]|Maria Butina||
@@ -36,6 +38,7 @@
 |[[images/christian-cantor.png]]|Christian Cantor|Israeli Embassy, London<br>Acquaintance of George Papadopoulos<br>Boyfriend of Erika Thompson in 2016<br>Introduced Papapdopoulos to Erika Thompson|
 ||Francesco Cappotto|CNAIPIC|
 |[[images/peter-carr.png]]|Peter Carr||
+||Ben Carson|2016 US Republican Presidential Candidate<br>Housing and Human Affairs Secretary under Trump|
 |[[images/sara-carter.png]]|Sara A. Carter|Journalist and Correspondent|
 |[[images/thomas-catan.png]]|Thomas Catan|Fusion GPS|
 |[[images/peter-cazalet.png]]|Peter Cazalet<br>1929-2019|President, BP North America, 1972-1975<br>Deputy Chairman, British Petrolium Co. plc, 1981-1986<br>Led negotiations for a trans-Alaska pipeline<br>Co-Founder, Hakluyt, 1995 (ret. 2000)<br>Director, Holdingham International Advisory Board (see Hakluyt), 1997-2000<br>Director, Holdingham Group Ltd (see Hakluyt), 1998-1999|
@@ -45,7 +48,7 @@
 |[[images/jonathan-clarke.png]]|Jonathan Clarke|Hakluyt Director US Operations<br>Co-wrote "America Alone" and "The Silence of the Rational Center" with Stefan Halper<br>Carnegie Council Senior Fellow, 2006-2009|
 |[[images/hillary-clinton.png]]|Hillary Rodham Clinton||
 |[[images/bill-clinton.png]]|William Jefferson Clinton|US President, 1993-2001|
-|[[images/sam-clovis.png]]|Sam Clovis||
+|[[images/sam-clovis.png]]|Sam Clovis|Trump 2016 Campaign|
 |[[images/michael-cohen.png]]|Michael Cohen|Former attorney for the Trump Organization<br>Approached by FBI informant Felix Sater about building a Trump Tower in Moscow|
 |[[images/james-comey.png]]|James B. Comey|FBI Director under Barack Obama|
 |[[images/jeremy-connell.png]]|Jeremy Connell|Attorney<br>First Secretary HM Diplomatic Service<br>Founder Director Hakluyt, 1995-|
@@ -60,15 +63,18 @@
 |[[images/richard-dearlove.png]]|Sir Richard Dearlove|MI6; Hakluyt<br>Cambridge Symposium Speaker, July 2016|
 |[[images/giovanni-de-gennaro.png]]|Giovanni De Gennaro||
 |[[images/oleg-deripaska.png]]|Oleg Deripaska|Russian billionaire<br>Employed Paul Manafort|
+||Elizabeth Dibble|US Deputy Chief of Mission at US Embassy, London<br>Possibly made contact with Alexander Downer while George Papadopoulos was in London|
 |[[images/ryan-dickey.png]]|Ryan Kao Dickey|Mueller Probe Attorney|
 |[[images/alexander-downer.png]]|Alexander Downer|Australian High Commissioner in London<br>Met with George Papadopoulos and Erika Thompson in London|
 |[[images/michael-dreeben.png]]|Michael Dreeben||
+||Terrance Dudley|Miltary attache at US Embassy in London<br>Meets with George Papadopoulos and Gregory Baker, 5-May-2016|
 ||Igor Dveykin|Russian intelligence officer<br>Steele Dossier claims met with Carter Page|
 |[[images/scott-dworkin.png]]|Scott Dworkin||
 ### E
 ||||
 |---|---|---|
 |[[images/marc-elias.png]]|Marc C. Elias|Attorney, Perkins Coie LLP<br>Political Law Practice Head<br>General Counsel, Kamala Harris 2020 Presidential Campaign|
+||Francis Elliott|Times of London political editor<br>|
 ### F
 ||||
 |---|---|---|
@@ -84,6 +90,7 @@
 |[[images/paolo-gentiloni.png]]|Paolo Gentiloni|Former Prime Minister of Italy, 2016-2018<br>Founding member of Italian Democratic Party|
 ||Gino Germani||
 |[[images/paul-getty.png]]|Sir Paul Getty, KBE<br>1932-2003|Eugene Paul Getty<br>Third of five sons of Jean Paul Getty Sr. (1892-1976)<br>Awarded honorary knighthood, KBE, 1986<br>Became british citizen, 1997<br>Hakluyt|
+||Michael Glassner|Trump Campaign Committed Executive Director|
 |[[images/andrew-goldstein.png]]|Andrew Goldstein||
 |[[images/robert-goldstone.png]]|Robert Goldstone|British publicist<br>Proposed the Trump Tower meeting to Donald Trump Jr. at the request of his client Emin Agalarov| 
 |[[images/jeffrey-gordon.png]]|Jeffrey D. (J.D.) Gordon||
@@ -136,6 +143,7 @@
 ||||
 |---|---|---|
 ||Patrick Lawrence||
+||Corey Lewandowski|Trump Campaign Manager|
 ||Edward Lieberman||
 ||Evelyn Lieberman||
 ||Dafna Linzer||
@@ -155,10 +163,11 @@
 ||Scott Meisler||
 |[[images/joseph-mifsud.png]]|Joseph Mifsud|"Maltese Professor"<br>Offers Papapdopoulos a meeting betw Trump and Putin<br>Introduces Papadopoulos to "Olga Vinogradova", ostensibly Vladimir Putin's niece<br>Tells Papadopoulos Russia has "dirt" on Hillary Clinton|
 ||Lukas Mikelionis||
-|[[images/stephen-miller.png]]|Stephen Miller||
+|[[images/stephen-miller.png]]|Stephen Miller|Trump 2016 Campaign|
 |[[images/sergei-millian.png]]|Sergei Millian|Sources "D" and "E" in the Steele Dossier|
 ||Cheryl Mills||
 ||Marco Minniti||
+||Ernest Moniz|Former Obama Energy Secretary<br>Meets George Papadopoulos at energy policy conference in Israel, 1-Apr-2016|
 ||Robert S. Mueller|Former FBI Director<br>Special Prosecutor investigating "Russian Interference" in 2016 US Presidential election|
 ||Shailagh Murray||
 ### N
@@ -186,7 +195,7 @@
 ||Frederico Pereno|CNAIPIC|
 |[[images/walid-phares.png]]|Walid Phares||
 ||Roberta Pinotti||
-||Gianni Pittella|London Academy of Diplomacy<br>Taught "Dealing with the Media" with Crawford and Mifsud<br>Spoke at the 2016 Democratic National Convention (DNC)|
+||Gianni Pittella|Italian politician and parliament member<br>Introduces Joseph Mifsud to Simone Mangiante, circa 2012<br>London Academy of Diplomacy (LAD)<br>Taught "Dealing with the Media" with Crawford and Mifsud<br>Recommends Simone Mangiante work with Mifsud at LCILP<br>Spoke at the 2016 Democratic National Convention (DNC)|
 |[[images/valerie-plame.png]]|Valerie Plame|Former CIA Officer|
 ||John Podesta||
 |[[images/sidney-powell.png]]|Sidney Powell|Attorney<br>Represeted Lt. Gen. Michael Flynn|
@@ -222,7 +231,7 @@
 ||Adam Schiff|US Representative<br>House Intelligence Cmte Chair|
 ||Benjamin Schmidt||
 ||Steven Schrage||
-||Vincenzo Scotti|President, Link Campus University|
+||Vincenzo Scotti|Italian Foreign Minister<br>President, Link Campus University|
 ||Igor Sechin||
 ||Begona Corina Segurola||
 ||Jeff Sessions|1st US Attorney General under Donald Trump|
