@@ -40,19 +40,26 @@ https://brassballs.blog/home/cia-woolsey-set-up-mike-flynn-intel-group-robert-ro
 [Interview of Glenn Simpson Part 1](https://docs.house.gov/meetings/IG/IG00/20180118/106796/HMTG-115-IG00-20180118-SD001.pdf) House Permanent Select Committee on Intelligence, 8 Nov 2017.  
 [Interview of Glenn Simpson Part 2](https://docs.house.gov/meetings/IG/IG00/20180118/106796/HMTG-115-IG00-20180118-SD002.pdf) House Permanent Select Committee on Intelligence, 14 Nov 2017.  
 ### H
-#### Hakluyt, Hakluyt Society, Hakluyt and Company
+#### Richard Hakluyt
 https://en.wikipedia.org/wiki/Richard_Hakluyt  
+#### Hakluyt Society
+#### Hakluyt and Company
 https://www.hakluytandco.com/  
 https://en.wikipedia.org/wiki/Hakluyt_%26_Company  
 https://wikispooks.com/wiki/Hakluyt_%26_Company_Ltd  
+https://beta.companieshouse.gov.uk/company/07795291  
+  
 https://www.news.com.au/world/britain-is-concerned-about-australias-links-to-hakluyt-security-firm-created-by-former-mi6-agents/news-story/5d6a3c7ccbd5cd9992379aeecaa5e3dc  
 https://www.theguardian.com/news/2007/apr/15/letters.theobserver  
-https://beta.companieshouse.gov.uk/company/07795291  
 https://www.standard.co.uk/news/london/mi6-a-death-in-china-and-the-very-secretive-mayfair-company-full-of-spooks-7603151.html  
 https://en.wikipedia.org/wiki/EOG_Resources 
 https://twitter.com/JohnWHuber/status/994010728251187202  
 https://twitter.com/johnwhuber/status/994010715609550848?lang=en  
-https://themarketswork.com/2018/05/09/dearlove-connections-uk-intel-firm-hakluyt-alexander-downer-stefan-halper-papadopoulos/  
+https://twitter.com/JohnWHuber/status/994010702019989504  
+https://dailycaller.com/2018/03/25/george-papadopoulos-london-emails/  
+  
+[HAK-CARL-9MAY18](https://themarketswork.com/2018/05/09/dearlove-connections-uk-intel-firm-hakluyt-alexander-downer-stefan-halper-papadopoulos/) "Dearlove Connections – UK Intel Firm Hakluyt, Alexander Downer, Stefan Halper & Papadopoulos" themarketswork.com, Jeff Carlson, CFA, 9 May 2018.  
+  
 http://www.mcwhirterfoundation.org/oxford  
 ### L
 #### London Centre of International Law Practice (LCILP)
