@@ -48,7 +48,6 @@ https://en.wikipedia.org/wiki/Richard_Hakluyt
 #### Hakluyt Society
 #### Hakluyt and Company
 https://www.hakluytandco.com/  
-https://en.wikipedia.org/wiki/Hakluyt_%26_Company  
 https://wikispooks.com/wiki/Hakluyt_%26_Company_Ltd  
 https://beta.companieshouse.gov.uk/company/07795291  
   
@@ -59,10 +58,13 @@ https://en.wikipedia.org/wiki/EOG_Resources
 https://twitter.com/JohnWHuber/status/994010728251187202  
 https://twitter.com/johnwhuber/status/994010715609550848?lang=en  
 https://dailycaller.com/2018/03/25/george-papadopoulos-london-emails/  
-  
+
+
 [HAK-HUBE-8MAY18](https://twitter.com/JohnWHuber/status/994010702019989504) "Is Hakluyt the 'British Fusion GPS'", twitter.com, "Undercover Huber" @JohnWHuber (pseudonymn), 8 May 2018.    
   
 [HAK-CARL-9MAY18](https://themarketswork.com/2018/05/09/dearlove-connections-uk-intel-firm-hakluyt-alexander-downer-stefan-halper-papadopoulos/) "Dearlove Connections – UK Intel Firm Hakluyt, Alexander Downer, Stefan Halper & Papadopoulos" themarketswork.com, Jeff Carlson, CFA, 9 May 2018.  
+  
+[HAK-WIKI-26SEP19](https://en.wikipedia.org/wiki/Hakluyt_%26_Company) "Hakluyt & Company", wikipedia.org, updated 28 Oct 2019.  
   
 http://www.mcwhirterfoundation.org/oxford  
 ### L
