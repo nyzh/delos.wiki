@@ -91,7 +91,7 @@
 |~19 Feb 2017||Papa has brunch in Lincoln Square with Omar Ahmed who gets a call from FBI about Papa. Another friend Jeffrey Wisemen gets a visit from the FBI at his house.|
 |10 Mar 2017||Papa gets notification from gmail that his account was hacked by "a government entity". 
 ||||
-|March 2017|Washington, D.C.|At AIPAC conf, david Ha'ivri contacts Papadopoulos about Charles Tawil, American-Israeli businessman. They fly to Chicago|
+|March 2017|Washington, D.C.|At AIPAC conf, David Ha'ivri contacts Papadopoulos about Charles Tawil, American-Israeli businessman. They fly to Chicago|
 |March 2017|Chicago|Lunch at Shallots in Skokie. Tawil is bald, 60-ish, wears glasses. Suit w/ bold red tie. Tawail says he attended Hadera Energy Conference in April 2016 "but Israeli intelligence wouldn't let me get near you." Tawil asks about ties to Russia, talks about his connections to Africa, mentions S.A. president Jacob Zuma. Charles photographs Papa and Ha'ivri togther.|
 |12 Apr 2017||Papa gets email from national reporter asking to meet.|
 |13 Apr 2017||Papa gets message from Rhonda Schwartz, head of investigations at ABC News, NYC, to meet.|
