@@ -22,8 +22,10 @@
 ||Gregory Baker|Military attaches at US Embassy in London<br>Met George Papadopoulos and Terrance Dudley, 5-May-2016|
 |[[images/james-a-baker.png]]|James A. Baker|FBI|
 |[[images/james-h-baker.png]]|James H. Baker|Director, Office of Net Assessment, US DoD<br>Directed intelligence operations of Stefan Halper|
+||Steve Bannon|Trump 2016 Campaign|
 |[[images/william-barr.png]]|William Pelham Barr|US Attorney General|
 |[[images/edward-baumgartner.png]]|Edward Baumgartner|Hakluyt|
+||Ksenia Baygarova|Interviewed Papadopoulos at Hilton, Mid-Town, NYC, Sep 2016|
 |[[images/joseph-biden.png]]|Joseph Robinette Biden|US Vice-President under Barack Obama|
 |[[images/william-binney.png]]|William Binney||
 |[[images/sidney-blumenthal.png]]|Sidney Blumenthal||
@@ -46,6 +48,7 @@
 |[[images/vitaly-churkin.png]]|Vitaly Ivanovich Churkin||
 |[[images/james-clapper.png]]|James R. Clapper||
 |[[images/jonathan-clarke.png]]|Jonathan Clarke|Hakluyt Director US Operations<br>Co-wrote "America Alone" and "The Silence of the Rational Center" with Stefan Halper<br>Carnegie Council Senior Fellow, 2006-2009|
+||Kevin Clinesmith|FBI Attorney<br>Questions Papapdopoulos along with Heide and McSwain|
 |[[images/hillary-clinton.png]]|Hillary Rodham Clinton||
 |[[images/bill-clinton.png]]|William Jefferson Clinton|US President, 1993-2001|
 |[[images/sam-clovis.png]]|Sam Clovis|Trump 2016 Campaign|
@@ -53,13 +56,14 @@
 |[[images/james-comey.png]]|James B. Comey|FBI Director under Barack Obama|
 |[[images/jeremy-connell.png]]|Jeremy Connell|Attorney<br>First Secretary HM Diplomatic Service<br>Founder Director Hakluyt, 1995-|
 |[[images/giuseppe-conte.png]]|Giuseppe Conte||
-|[[images/david-corn.png]]|David Corn||
+|[[images/david-corn.png]]|David Corn|Reporter for Mother Jones<br>Reported a Trump "covert" relationship with Russia|
 |[[images/keith-craig.png]]|Keith Robert Craig|Former undercover MI6 officer<br>Wrote pseudonymous articles for Spectator from Bosnia, 1994<br>A principal shareholder of Hakluyt (98,508 chares at 23-Jul-2014|
 |[[images/charles-crawford.png]]|Charles Crawford|Former undercover MI6 officer<br>Stationed at UK embassy in South Africa<br>Teaches at London Academy o f Diplomacy (LAD) with Joseph Mifsud<br>Taught seminar "Dealing with the Media" with Mifsud and Gianni Pittella<br>Hakluyt|
 |[[images/brian-cubbon.png]]|Sir Brian Cubbon<br>1928-2015|Permanent Secretary, Northern Ireland and Home Office<br>Co-Founder Hakluyt, 1995|
 ### D
 ||||
 |---|---|---|
+||Rick Dearborn|Trump 2016 Campaign<br>Advised and handled George Papadopoulos|
 |[[images/richard-dearlove.png]]|Sir Richard Dearlove|MI6; Hakluyt<br>Cambridge Symposium Speaker, July 2016|
 |[[images/giovanni-de-gennaro.png]]|Giovanni De Gennaro||
 |[[images/oleg-deripaska.png]]|Oleg Deripaska|Russian billionaire<br>Employed Paul Manafort|
@@ -73,8 +77,10 @@
 ### E
 ||||
 |---|---|---|
+||Yasser El-Shemy|Egyptian Embassy, D.C.<br>Introduced to Steve Bannon by Papadopoulos re: al-Sisi meeting with Trump, 2016|
 |[[images/marc-elias.png]]|Marc C. Elias|Attorney, Perkins Coie LLP<br>Political Law Practice Head<br>General Counsel, Kamala Harris 2020 Presidential Campaign|
 ||Francis Elliott|Times of London political editor<br>|
+||Tobias Ellwood|British Foreign Ministry<br>Meets Papadopoulos in New York and asks a lot about Russia<br>Opposes Trump support of Brexit|
 ### F
 ||||
 |---|---|---|
@@ -101,14 +107,16 @@
 ||||
 |---|---|---|
 |[[images/david-haivri.png]]|David Ha'ivri|Political Strategist<br>Introduced Charles Tawil to George Papadopoulos|
-|[[images/stefan-halper.png]]|Stefan Halper|Former CIA Employee<br>Led Reagan campaign data-gathering operation to collect inside information on Carter foreign policy<br>Hakluyt<br>Co-authored two books with Jonathan Clarke (Halkuyt)<br>FBI Informant<br>Met with Papadopoulos, Carter Page and Sam Clovis<br>Cambridge Symposium Attendee, July 2016|
+|[[images/stefan-halper.png]]|Stefan Halper|Former CIA Employee<br>Led Reagan campaign data-gathering operation to collect inside information on Carter foreign policy<br>Close ties to G.W. Bush<br>Son-in-law of Ray Cline, CIA<br>Assocate of Dearlove at Cambridge<br>Directed Cambridge Security Initiative<br>Hakluyt<br>Co-authored two books with Jonathan Clarke, Hakluyt<br>FBI Informant<br>Met with Papadopoulos, Carter Page and Sam Clovis<br>Cambridge Symposium Attendee, July 2016<br>Invites Papadopoulos to London to discus Leviathan, Sep 2016<br>Questions Papadopoulos about Russia|
 ||Sir Anthony Hammond|Hakluyt|
 ||Luke Harding|Hakluyt|
 ||Gina Haspel|CIA Director under Donald Trump|
+||Curtis Heide|FBI Agent<br>questioned Papapdopoulos along with Michael McSwain, 27 Jan 2017|
 ||Shawn Henry||
 ||Catherine Herridge|Reporter|
 |[[images/eric-holder.png]]|Eric Holder|Eric Himpton Holder, Jr<br>US Attorney General, 2009-2015|
 ||Peter Homes|Hakluyt|
+||Hope Hicks|Trump 2016 Campaign<br>Contacted by Interfax about interview with Papadopoulos|
 ||Lisa Holtyn||
 |[[images/michael-horowitz.png]]|Michael Horowitz|US Justice Department Inspector General under Donald Trump|
 ||Mark Hubband|Journalist<br>Hakluyt|
@@ -123,26 +131,32 @@
 ### J
 ||||
 |---|---|---|
-||Mary Jacoby||
+||Mary Jacoby|Wife of Glenn R. Simpson<br>Fusion GPS|
 |[[images/christopher-james.png]]|Christopher James|Hakluyt|
 ||Adam Jed||
 ||Earl Jellicoe|Hakluyt|
 ||George Jellicoe|Hakluyt|
 |[[images/larry-c-johnson.png]]|Larry C. Johnson|Writer/Reporter|
+||Oded Joseph|Israeli National Security Council Forieng Policy Division Deputy|
 ### K
 ||||
 |---|---|---|
+||Panos Kammenos|Greek Defense Minister<br>Wanted to discuss moving US nukes from Incirlik to Souda Bay, Crete<br>Arranges meetings for Papadopoulos wiht Egyptian contacts|
+||Fr. 
 |[[images/kathleen-kavalec.png]]|Kathleen A. Kavalec||
 ||Robert Kelner|Former Attorney for Flynn Intel Group<br>Alleges Flynn set up by Jim Woolsey|
 ||Bridget Kendall|BBC Diplomatic Correspondent<br>Master of Peterhouse College<br>Cambridge Symposium Speaker, July 2016|
 ||Neil King Jr.||
 ||Adam Kinzinger||
 ||Martin Kohlhaussen|Hakluyt|
+||Nikolaos Kotzias|Greek Foreign Minister<br>Meets with Papadopoulos|
 ||David Kramer||
 ### L
 ||||
 |---|---|---|
+||Brian Lanza|Trump 2016 Campaign<br>Contacted by Interfax for interview with Papadopoulos|
 ||Patrick Lawrence||
+||Talia Leibovich|Asst Deputy Chief of Mission US Embassy, Israel<br>Asks Papadopoulos to beed Oded Joseph|
 ||Corey Lewandowski|Trump Campaign Manager|
 ||Edward Lieberman||
 ||Evelyn Lieberman||
@@ -159,12 +173,12 @@
 |[[images/john-mccain.png]]|John McCain|US Senator, Arizona|
 ||Nadia McConnell||
 ||Donald McGahn|Attorney|
-|[[images/michael-mcswain.png]]|Michael McSwain|FBI Agent<br>Interviewed George Papadopoulos|
+|[[images/michael-mcswain.png]]|Michael McSwain|FBI Agent<br>Interviewed George Papadopoulos with Curtis Heide|
 ||Scott Meisler||
 |[[images/joseph-mifsud.png]]|Joseph Mifsud|"Maltese Professor"<br>Offers Papapdopoulos a meeting betw Trump and Putin<br>Introduces Papadopoulos to "Olga Vinogradova", ostensibly Vladimir Putin's niece<br>Tells Papadopoulos Russia has "dirt" on Hillary Clinton|
 ||Lukas Mikelionis||
 |[[images/stephen-miller.png]]|Stephen Miller|Trump 2016 Campaign|
-|[[images/sergei-millian.png]]|Sergei Millian|Sources "D" and "E" in the Steele Dossier|
+|[[images/sergei-millian.png]]|Sergei Millian|Connects with Papadopoulos about his Russian leadership connections<br>Tells Papapdopoulos he knows Michael Cohen well and represented Trump's real state project in Russia<br>Invites Papadopoulos to an energy conference in Moscow. Papa: No.<br>Offers Papapdopoulos PR work funded by unnamed Russian energy minister. Papa: No.<br>Tells Papadopoulos he met with John McCain and Mike Costache and another friend<br>FBI Informant<br>Identified by the Wall Street Journal as Siarhei Kukutz of Atlanta and New York, 24 Jan 2017<br>Is source "D" and "E" in the Steele Dossier|
 ||Cheryl Mills||
 ||Marco Minniti||
 ||Ernest Moniz|Former Obama Energy Secretary<br>Meets George Papadopoulos at energy policy conference in Israel, 1-Apr-2016|
@@ -190,6 +204,7 @@
 |---|---|---|
 |[[images/carter-page.png]]|Carter Page|Volunteer foreign policy adviser for the Trump 2016 Campaign<br>Regularly debriefed by CIA and FBI while traveling to Russia<br>Subject to FISA warrant(s) based on the Christopher Steele Dossier<br>In Moscow, July 2016<br>Cambridge Symposium Attendee, July 2016|
 ||Lisa Page||
+||Capt. Robert Palm Jr.|US Defense Attache US Embassy Greece<br>Meets with Papadopoulos<br>Papadopoulos mediates meeting between Palm and Kammenos|
 ||Alessandro Pansa||
 |[[images/george-papadopoulos.png]]|George Papadopoulos|Hudson Institute energy policy expert<br>Trump Presidential campaign adviser|
 ||Frederico Pereno|CNAIPIC|
@@ -211,6 +226,7 @@
 |---|---|---|
 ||Bijan Rafiekian||
 ||Gregg Re||
+||Yasser Reda|Egyptian Ambassador to the US<br>Connects with Steve Bannon via Papadopoulus and El-Shemy, 2016|
 |[[images/robin-renwick.png]]|Robin Renwick||
 |[[images/matteo-renzi.png]]|Matteo Renzi|Former Prime Minister of Italy, 2014-2016<br>Italian Senator for Florence, 2018-|
 |[[images/jeannie-rhee.png]]|Jeannie Rhee||
@@ -221,8 +237,8 @@
 ||Brian Richardson||
 ||Susan Rice||
 |[[images/stephan-roh.png]]|Stephen Roh|Part owner of Link Campus University<br>Attorney for Joseph Mifsud<br>Authored a book asserting Mifsud's allegiance to Western intelligence|
-|[[images/rod-rosenstein.png]]|Rod Rosenstein||
-|[[images/james-rybicki.png]]|James E. Rybicki||
+|[[images/rod-rosenstein.png]]|Rod Rosenstein|US Department of Justice Deputy Attorney General|
+|[[images/james-rybicki.png]]|James E. Rybicki|FBI|
 ### S
 ||||
 |---|---|---|
@@ -259,7 +275,7 @@
 |[[images/vyacheslav-trubnikov.png]]|Vyacheslav Trubnikov|Russian journalist, intelligence officer and diplomat<br>KGB, 1967-<br>KGB CHief South-East Asia, 1990-91<br>First Deputy Director Foreign Intelligence Service, 1992<br>Director of Foreign Intelligence, 1996-2000<br>First Deputy Foreign Minister, 2000-2004<br>Ambassador to India, 2004|
 |[[images/donald-trump.png]]|Donald John Trump||
 ||Evan Turgeon||
-|[[images/azra-turk.png]]|Azra Turk|Accompanied Stefan Halper in meeting with George Papadopoulos<br>Attempted to elicit information from Papadopoulos relating to Trump campaign ties to Russia|
+|[[images/azra-turk.png]]|Azra Turk|Accompanied Stefan Halper in meeting with George Papadopoulos<br>Attempted to elicit information from Papadopoulos relating to Trump campaign ties to Russia, 15 Sep 2016|
 ### U
 ||||
 |---|---|---|
