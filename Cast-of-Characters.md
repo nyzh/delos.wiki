@@ -69,7 +69,7 @@
 |[[images/oleg-deripaska.png]]|Oleg Deripaska|Russian billionaire<br>Employed Paul Manafort|
 ||Elizabeth Dibble|US Deputy Chief of Mission at US Embassy, London<br>Possibly made contact with Alexander Downer while George Papadopoulos was in London|
 |[[images/ryan-dickey.png]]|Ryan Kao Dickey|Mueller Probe Attorney|
-|[[images/alexander-downer.png]]|Alexander Downer|Austrailian diplomat<br>High Commissioner in London<br>Met with George Papadopoulos and Erika Thompson in London|
+|[[images/alexander-downer.png]]|Alexander Downer|Australian diplomat<br>2006: Helped arrange $25M USD donation to Clinton Foundation for AIDS screening and treatment in Asia [DOW-SOLO-5MAR18]<br>High Commissioner in London<br>Met with George Papadopoulos and Erika Thompson in London|
 |[[images/michael-dreeben.png]]|Michael Dreeben||
 ||Terrance Dudley|Miltary attache at US Embassy in London<br>Meets with George Papadopoulos and Gregory Baker, 5-May-2016|
 ||Igor Dveykin|Russian intelligence officer<br>Steele Dossier claims met with Carter Page|
