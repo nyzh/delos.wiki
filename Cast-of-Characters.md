@@ -10,6 +10,7 @@
 |[[images/dmitri-alperovitch.png]]|Dimitri Alperovitch|Crowdstrike Founder|
 |[[images/peter-ammon.png]]|Peter Ammon|German Ambassador to the UK<br>Camridge Symposium Speaker, July 2016|
 |[[images/heather-alpino.png]]|Heather Alpino|Mueller Probe Attorney|
+||Sir Roy Anderson|Professor of Infectious Disease Epidemiology[1]<br>Former Rector, Imperial College London[1]<br>Hakluyt International Advisory Board[1]<br>[1] HAK-WIKI-26SEP19|
 |[[images/trisha-anderson.png]]|Trisha Anderson||
 |[[images/greg-andres.png]]|Greg Andres|Mueller Probe Attorney|
 |[[images/uzo-asonye.png]]|Uzodinma (Uzo) Asonye|US Attorney<br>District Court Eastern District of Virginia<br>Deputy Chief Financials and Public Corruption<br>Mueller Probe Attorney|
@@ -69,7 +70,7 @@
 |[[images/oleg-deripaska.png]]|Oleg Deripaska|Russian billionaire<br>Employed Paul Manafort|
 ||Elizabeth Dibble|US Deputy Chief of Mission at US Embassy, London<br>Possibly made contact with Alexander Downer while George Papadopoulos was in London|
 |[[images/ryan-dickey.png]]|Ryan Kao Dickey|Mueller Probe Attorney|
-|[[images/alexander-downer.png]]|Alexander Downer|Australian diplomat<br>2006: Helped arrange $25M USD donation to Clinton Foundation for AIDS screening and treatment in Asia [DOW-SOLO-5MAR18]<br>High Commissioner in London<br>Met with George Papadopoulos and Erika Thompson in London|
+|[[images/alexander-downer.png]]|Alexander Downer|Australian diplomat<br>2006 Helped arrange $25M USD donation to Clinton Foundation for AIDS screening and treatment in Asia [DOW-SOLO-5MAR18]<br>2008-2014 High Commissioner in London<br>Hakluyt Advisory Board [HAK-CARL-9MAY18]<br>Met with George Papadopoulos and Erika Thompson in London|
 |[[images/michael-dreeben.png]]|Michael Dreeben||
 ||Terrance Dudley|Miltary attache at US Embassy in London<br>Meets with George Papadopoulos and Gregory Baker, 5-May-2016|
 ||Igor Dveykin|Russian intelligence officer<br>Steele Dossier claims met with Carter Page|
@@ -107,7 +108,7 @@
 ||||
 |---|---|---|
 |[[images/david-haivri.png]]|David Ha'ivri|Political Strategist<br>Introduced Charles Tawil to George Papadopoulos|
-|[[images/stefan-halper.png]]|Stefan Halper|Former CIA Employee<br>Policy advisor to Nixon, Ford and Reagan[1]<br>Led Reagan campaign data-gathering operation to collect inside information on Carter foreign policy<br>Close ties to G.W. Bush<br>Son-in-law of Ray Cline, CIA<br>Associate of Dearlove at Cambridge<br>Directed Cambridge Security Initiative<br>Hakluyt<br>Co-authored two books with Jonathan Clarke, Hakluyt<br>FBI Informant<br>Met with Papadopoulos, Carter Page and Sam Clovis<br>Cambridge Symposium Attendee, July 2016<br>Invites Papadopoulos to London to discus Leviathan, Sep 2016<br>Questions Papadopoulos about Russia<br><br>[1] HAK-CARL-9MAY18|
+|[[images/stefan-halper.png]]|Stefan Halper|Former CIA Employee<br>Policy advisor to Nixon, Ford and Reagan[HAK-CARL-9MAY18]<br>Led Reagan campaign data-gathering operation to collect inside information on Carter foreign policy<br>Close ties to G.W. Bush<br>Son-in-law of Ray Cline, CIA<br>Associate of Dearlove at Cambridge<br>Directed Cambridge Security Initiative<br>Hakluyt<br>Co-authored two books with Jonathan Clarke, Hakluyt<br>FBI Informant<br>Met with Papadopoulos, Carter Page and Sam Clovis<br>Cambridge Symposium Attendee, July 2016<br>Invites Papadopoulos to London to discus Leviathan, Sep 2016<br>Questions Papadopoulos about Russia|
 ||Sir Anthony Hammond|Hakluyt|
 ||Luke Harding|Hakluyt|
 ||Gina Haspel|CIA Director under Donald Trump|
@@ -263,6 +264,7 @@
 ||Cass Sunstein||
 ||Emmett Sullivan||
 ||Vladislav Surkov||
+||Louis Susman|Former Chicago businessman[1]<br>National Finance Director, John Kerry Presidential Campaign[1]<br>Fundrasier for Obama Presidential Campaign[1]<br>Named in several leaked DNC emails[1]<br>Former US Ambassador to UK[1,2]<br>Hakluyt International (Holdingham) Advisory Board[1,2]<br>[1] HAK-CARL-9MAY18<br>[2] HAK-WIKI-26SEP19|
 ||Michael Sussmann||
 ### T
 ||||
