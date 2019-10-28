@@ -2,6 +2,8 @@ Clinton Foundation
 
 [CLI-AUS-5MAR18](docs/373050242-Clinton-Downer-Feb-2006-Mou.pdf) "Memorandum of Understanding Between the Australian Government and the William J. Clinton Foundation on Cooperation in the fight against HIV and AIDS in The People's Republic of China, The Socialist Republic of Vietnam, Papua New Guinea, And other Territories of mutual interest", scribd.com, uploaded by John Solomon, 5 Mar 2018.  
   
+[Clinton Health Access Initiative Donor List](docs/373050239-CHAI-Donor-List-March-2017.pdf) scribd.com, uploaded by John Solomon, retrieved 28 Oct 2019.  
+  
 Obama Administration  
   
 [Cheryl Mills Email to Hillary Clinton in re: Louis Susman Appointment as UK Ambassador](docs/C05761571-Obama-picks-Susman-for-UK-Ambassador.pdf) "UNCLASSIFIED US Dept of State Case No F-2014-201439 Doc No C05761571 Date 06/30/2015", Wikileaks, retrieved 28 Oct 2019.  
