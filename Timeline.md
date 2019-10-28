@@ -56,7 +56,7 @@
 |Later in Aug 2016||Millian and Papadopoulos again meet, basement bar at Andaz hotel. Empty bar but another couple takes the table right next to them. Millian wants to talk about Russia. Papadopoulus pushes back.|
 ||||
 |Sep 2016||Tobias Ellwood, British Foreign Ministry invites papdopoulus for a drink in New York. All about Russia. Papadopoulos relates Ellwood's concerns back to Dearborn.|
-|Sep 2016||Interfax contacts Bryan Lanza and Hope Hicks for an interview with Papadopoulos. Instructed to talk about sactions and US-Russia relations in Syria. Interviewed by Ksenia Baygarova at Hilton, Midtown NYC. 
+|Sep 2016||Interfax contacts Bryan Lanza and Hope Hicks for an interview with Papadopoulos. Instructed to talk about sanctions and US-Russia relations in Syria. Interviewed by Ksenia Baygarova at Hilton, Midtown NYC. 
 |Sep 2016||Stefan Halper emails Papapdopoulos with invite to London to discuss Leviathan natural gas field. Offers $3,000 and a flight to London. Halper: Reagan Admin spying on Carter; Close ties to Geo H.W. Bush. Father-in-law Ray Cline, top CIA during cold War; worked(?) with MI6. Close with Dearlove, while at Cambridge directing Cambridge Security Initiative - intel consulting group|
 |15 Sep 2016|London|Papadopoulos flies to London. Connaught Hotel. Messaged by "Azra Turk", Halper's "research assistant." They meet for a drink and she quizzes Papadopoulos about the campaign and Russia. |
 |Sep 2016|London|Papadopoulos and Halper meet at Traveler's Club in a private room. Azra Turk is present. Halper is hostile to Papadopoulos' position on energy vis-a-vis Turkey.|
