@@ -13,6 +13,7 @@
 ||Sir Roy Anderson|Professor of Infectious Disease Epidemiology[1]<br>Former Rector, Imperial College London[1]<br>Hakluyt International Advisory Board[1]<br>[1] HAK-WIKI-26SEP19|
 |[[images/trisha-anderson.png]]|Trisha Anderson||
 |[[images/greg-andres.png]]|Greg Andres|Mueller Probe Attorney|
+||Shai Arbel|Former Israeli intelligence<br>Runs Terrogence, used by CIA and FBI to monitor social media manipulation|
 |[[images/uzo-asonye.png]]|Uzodinma (Uzo) Asonye|US Attorney<br>District Court Eastern District of Virginia<br>Deputy Chief Financials and Public Corruption<br>Mueller Probe Attorney|
 |[[images/julian-assange.png]]|Julian Assange|Wikileaks Founder|
 |[[images/sharyl-attkisson.png]]|Sharyl Attkisson||
