@@ -258,13 +258,13 @@
 ||Ben Smith||
 ||Claire Smith||
 ||John Solomon|Investigative Reporter, The Hill|
-|[[images/chris-steele.png]]|Christopher Steele|Former British Intelligence (MI6) officer<br>Orbis Founder<br>Produced the "Steele Dossier"|
+|[[images/chris-steele.png]]|Christopher Steele|Former British Intelligence (MI6) officer<br>Orbis Founder<br>Credited for the "Steele Dossier"|
 ||Roger Stone||
 |[[images/peter-strzok.png]]|Peter Strzok||
 ||Cass Sunstein||
 ||Emmett Sullivan||
 ||Vladislav Surkov||
-||Louis Susman|Former Chicago businessman[1]<br>National Finance Director, John Kerry Presidential Campaign[1]<br>Fundrasier for Obama Presidential Campaign[1]<br>Named in several leaked DNC emails[1]<br>Former US Ambassador to UK[1,2]<br>Hakluyt International (Holdingham) Advisory Board[1,2]<br>[1] HAK-CARL-9MAY18<br>[2] HAK-WIKI-26SEP19|
+|[[images/louis-susman.png]]|Louis Susman|Former Chicago businessman[1]<br>National Finance Director, John Kerry Presidential Campaign[1]<br>Fundrasier for Obama Presidential Campaign[1]<br>Named in several leaked DNC emails[1]<br>Former US Ambassador to UK[1,2]<br>Hakluyt International (Holdingham) Advisory Board[1,2]<br>[1] HAK-CARL-9MAY18<br>[2] HAK-WIKI-26SEP19|
 ||Michael Sussmann||
 ### T
 ||||
