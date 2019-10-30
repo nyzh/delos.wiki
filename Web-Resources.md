@@ -74,8 +74,14 @@ https://web.archive.org/web/20150301040115/http://www.lcilp.org/staff/
 #### Joseph Mifsud
 [L’introvabile Mifsud? Nascosto a Roma](https://www.ilfoglio.it/cronache/2019/04/18/news/lintrovabile-mifsud-nascosto-a-roma-250313/) Il Foglio, 18-April-2019.  
 https://www.emptywheel.net/2018/01/02/two-months-after-papadopoulos-plea-revealed-mifsuds-past-still-being-scrubbed/  
-#### Sergei Millian (Siarhei Kukuts)
-https://www.businessinsider.com/sergei-millian-michael-cohen-glenn-simpson-fusion-gps-2018-1  
+#### Sergei Millian (Siarhei Kukuts)  
+  
+[MIL-BERT-19JAN18](https://www.businessinsider.com/sergei-millian-michael-cohen-glenn-simpson-fusion-gps-2018-1) "Fusion GPS testimony brings alleged dossier source Sergei Millian back into the spotlight", Natasha Bertrand, Business Insider, 19 Jan 2018.  
+  
+[MIL-MARE-24JAN17](https://www.wsj.com/articles/key-claims-in-trump-dossier-came-from-head-of-russian-american-business-group-source-1485253804) "Key Claims in Trump Dossier Said to Come From Head of Russian-American Business Group", Mark Maremont, The Wall Street Journal, 24 Jan 2017.  
+  
+
+  
 #### Mueller
 https://docs.house.gov/meetings/IG/IG00/20180322/108023/HRPT-115-1_1-p1-U3.pdf  
 https://heavy.com/news/2018/05/mueller-team-democrats/  
@@ -108,7 +114,16 @@ http://powerbase.info/index.php/William_Purves
 https://wikispooks.com/wiki/Robin_Renwick  
 #### Seth Rich
 http://stateofthenation2012.com/?p=125605  https://fullspectrumdominoes.wordpress.com/2019/07/22/the-butowsky-bombshell/  
+  
+#### Russian Activities
+  
+[RUS-SATT-30APR19](https://www.wsj.com/articles/collusion-or-russian-disinformation-11556663662) "Collusion or Russian Disinformation?", David Satter, The Wall Street Journal, 30 Apr 2019.  
+  
 ### S
+#### Felix Sater
+  
+[SAT-POWE-7JUN18](https://www.newsweek.com/2018/06/15/sater-963255.html) "Donald Trump Associate Felix Sater Is Linked to the Mob and the CIA - What's His Role in the Russia Investigation?", Bill Powell, Newsweek Magazine, 7 Jun 18.  
+  
 #### SecureWorks
 https://thebaffler.com/salvos/from-russia-with-panic-levine  
 https://github.com/aptnotes/data/issues/58  
