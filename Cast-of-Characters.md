@@ -178,8 +178,8 @@
 ||Donald McGahn|Attorney|
 |[[images/michael-mcswain.png]]|Michael McSwain|FBI Agent<br>Interviewed George Papadopoulos with Curtis Heide|
 ||Scott Meisler||
-|[[images/joseph-mifsud.png]]|Joseph Mifsud|"Maltese Professor"<br>Offers Papapdopoulos a meeting betw Trump and Putin<br>Introduces Papadopoulos to "Olga Vinogradova", ostensibly Vladimir Putin's niece<br>Tells Papadopoulos Russia has "dirt" on Hillary Clinton|
-|[[images/sergei-millian.png]]|Sergei Millian|FBI informant. Connects with Papadopoulos about his Russian leadership connections. Tells Papapdopoulos he knows Michael Cohen well and represented Trump's real state project in Russia. Invites Papadopoulos to an energy conference in Moscow. Offers Papapdopoulos PR work funded by unnamed Russian energy minister. Tells Papadopoulos he met with John McCain and Mike Costache and another friend. Identified by the Wall Street Journal as Siarhei Kukutz of Atlanta and New York, 24 Jan 2017. Source "D" and "E" in the Steele Dossier.|
+|[[images/joseph-mifsud.png]]|Joseph Mifsud|"Maltese Professor"<br>Offers Papapdopoulos a meeting between Trump and Putin<br>Introduces Papadopoulos to "Olga Vinogradova", ostensibly Vladimir Putin's niece<br>Tells Papadopoulos Russia has "dirt" on Hillary Clinton|
+|[[images/sergei-millian.png]]|Sergei Millian|FBI informant<br>Connects with Papadopoulos about his Russian leadership connections<br>Tells Papapdopoulos he knows Michael Cohen well<br>Represented(?) Trump's real state project in Russia<br> Invites Papadopoulos to an energy conference in Moscow<br>Offers Papapdopoulos PR work funded by unnamed Russian energy minister<br>Tells Papadopoulos he met with John McCain and Mike Costache and another friend<br>Identified by the Wall Street Journal as Siarhei Kukuts of Atlanta and New York, 24 Jan 2017<br>Source "D" and "E" in the Steele Dossier|
 ||Lukas Mikelionis||
 |[[images/stephen-miller.png]]|Stephen Miller|Trump 2016 Campaign|
 ||Cheryl Mills||
@@ -216,7 +216,7 @@
 ||Gianni Pittella|Italian politician and parliament member<br>Introduces Joseph Mifsud to Simone Mangiante, circa 2012<br>London Academy of Diplomacy (LAD)<br>Taught "Dealing with the Media" with Crawford and Mifsud<br>Recommends Simone Mangiante work with Mifsud at LCILP<br>Spoke at the 2016 Democratic National Convention (DNC)|
 |[[images/valerie-plame.png]]|Valerie Plame|Former CIA Officer|
 ||John Podesta||
-|[[images/sidney-powell.png]]|Sidney Powell|Attorney<br>Represeted Lt. Gen. Michael Flynn|
+|[[images/sidney-powell.png]]|Sidney Powell|Attorney<br>Represented Lt. Gen. Michael Flynn|
 ||Samantha Power||
 |[[images/elizabeth-prelogar.png]]|Elizabeth Prelogar||
 ||Bill Priestap||
