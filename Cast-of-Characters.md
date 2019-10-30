@@ -181,7 +181,7 @@
 |[[images/joseph-mifsud.png]]|Joseph Mifsud|"Maltese Professor"<br>Offers Papapdopoulos a meeting betw Trump and Putin<br>Introduces Papadopoulos to "Olga Vinogradova", ostensibly Vladimir Putin's niece<br>Tells Papadopoulos Russia has "dirt" on Hillary Clinton|
 ||Lukas Mikelionis||
 |[[images/stephen-miller.png]]|Stephen Miller|Trump 2016 Campaign|
-|[[images/sergei-millian.png]]|Sergei Millian|Connects with Papadopoulos about his Russian leadership connections<br>Tells Papapdopoulos he knows Michael Cohen well and represented Trump's real state project in Russia<br>Invites Papadopoulos to an energy conference in Moscow. Papa: No.<br>Offers Papapdopoulos PR work funded by unnamed Russian energy minister. Papa: No.<br>Tells Papadopoulos he met with John McCain and Mike Costache and another friend<br>FBI Informant<br>Identified by the Wall Street Journal as Siarhei Kukutz of Atlanta and New York, 24 Jan 2017<br>Is source "D" and "E" in the Steele Dossier|
+|[[images/sergei-millian.png]]|"Sergei Millian"|Pseudonym for Siarhei Kukutz. FBI informant. Connects with Papadopoulos about his Russian leadership connections. Tells Papapdopoulos he knows Michael Cohen well and represented Trump's real state project in Russia. Invites Papadopoulos to an energy conference in Moscow. Offers Papapdopoulos PR work funded by unnamed Russian energy minister. Tells Papadopoulos he met with John McCain and Mike Costache and another friend. Identified by the Wall Street Journal as Siarhei Kukutz of Atlanta and New York, 24 Jan 2017. Source "D" and "E" in the Steele Dossier.|
 ||Cheryl Mills||
 ||Marco Minniti||
 ||Ernest Moniz|Former Obama Energy Secretary<br>Meets George Papadopoulos at energy policy conference in Israel, 1-Apr-2016|
