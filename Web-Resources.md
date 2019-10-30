@@ -74,6 +74,8 @@ https://web.archive.org/web/20150301040115/http://www.lcilp.org/staff/
 #### Joseph Mifsud
 [L’introvabile Mifsud? Nascosto a Roma](https://www.ilfoglio.it/cronache/2019/04/18/news/lintrovabile-mifsud-nascosto-a-roma-250313/) Il Foglio, 18-April-2019.  
 https://www.emptywheel.net/2018/01/02/two-months-after-papadopoulos-plea-revealed-mifsuds-past-still-being-scrubbed/  
+#### Sergei Millian (Siarhei Kukuts)
+https://www.businessinsider.com/sergei-millian-michael-cohen-glenn-simpson-fusion-gps-2018-1  
 #### Mueller
 https://docs.house.gov/meetings/IG/IG00/20180322/108023/HRPT-115-1_1-p1-U3.pdf  
 https://heavy.com/news/2018/05/mueller-team-democrats/  
