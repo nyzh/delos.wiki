@@ -153,6 +153,7 @@
 ||Martin Kohlhaussen|Hakluyt|
 ||Nikolaos Kotzias|Greek Foreign Minister<br>Meets with Papadopoulos|
 ||David Kramer||
+||Jared Kushner||
 ### L
 ||||
 |---|---|---|
