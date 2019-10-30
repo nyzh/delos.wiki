@@ -124,6 +124,8 @@ https://www.zoominfo.com/p/Curtis-Heide/-1850032507
   
 [PAP-DAIL-24OCT18](https://dailycaller.com/2018/10/24/george-papadopoulos-congress-suspicious-interactions/) "Papadopoulos To Tell Congress About Series Of Suspicious Interactions Ahead of 2016 Elections," Chuck Ross, Daily Caller, 24 Oct 2018.  
   
+[United States v. Papadopouos Docs](https://www.courtlistener.com/docket/6182316/united-states-v-papadopoulos/) "United States v. Papadopoulos (1:17-cr-00182)", courtlistener.com, retrieved 30 Oct 2019.  
+  
 #### William Purves
 http://powerbase.info/index.php/William_Purves  
 ### R
