@@ -99,7 +99,7 @@
 ||Gino Germani||
 |[[images/paul-getty.png]]|Sir Paul Getty, KBE<br>1932-2003|Eugene Paul Getty<br>Third of five sons of Jean Paul Getty Sr. (1892-1976)<br>Awarded honorary knighthood, KBE, 1986<br>Became british citizen, 1997<br>Hakluyt|
 ||Michael Glassner|Trump Campaign Committed Executive Director|
-|[[images/andrew-goldstein.png]]|Andrew Goldstein||
+|[[images/andrew-goldstein.png]]|Andrew Daniel Goldstein|Mueller Probe Attorney|
 |[[images/robert-goldstone.png]]|Robert Goldstone|British publicist<br>Proposed the Trump Tower meeting to Donald Trump Jr. at the request of his client Emin Agalarov| 
 |[[images/jeffrey-gordon.png]]|Jeffrey D. (J.D.) Gordon||
 |[[images/glenn-greenwald.png]]|Glenn Greenwald|Journalist and author|
@@ -232,10 +232,10 @@
 ||Yasser Reda|Egyptian Ambassador to the US<br>Connects with Steve Bannon via Papadopoulus and El-Shemy, 2016|
 |[[images/robin-renwick.png]]|Robin Renwick||
 |[[images/matteo-renzi.png]]|Matteo Renzi|Former Prime Minister of Italy, 2014-2016<br>Italian Senator for Florence, 2018-|
-|[[images/jeannie-rhee.png]]|Jeannie Rhee||
+|[[images/jeannie-rhee.png]]|Jeannie Sclafani Rhee||
+||Ben Rhodes||
 ||Brian Richardson|Attorney, Office of the Special Counsel|
 ||Sir Malcom Rifkind|Former UK Defence and Foreign Secretary<br>Cambridge Symposium Speaker, July 2016|
-||Ben Rhodes||
 ||Seth Rich|Democratic National Committee employee|
 ||Brian Richardson||
 ||Susan Rice||
@@ -316,4 +316,4 @@
 |---|---|---|
 |[[images/ilya-zaslavskiy.png]]|Ilya Zaslavskiy|Chatham House|
 |[[images/aaron-zebley.png]]|Aaron Zebley||
-|[[images/aaron-zelinsky.png]]|Aaron S. J. Zelinsky||
+|[[images/aaron-zelinsky.png]]|Aaron Simcha Jon Zelinsky||
