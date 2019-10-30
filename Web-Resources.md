@@ -94,6 +94,8 @@ https://www.emptywheel.net/2018/01/02/two-months-after-papadopoulos-plea-reveale
   
 [MIL-BUSI-16NOV17](https://www.businessinsider.com/jared-kushner-emails-russia-backdoor-feinstein-grassley-2017-11) "Senate Judiciary Committee: Kushner forwarded emails about a 'Russian backdoor overture and dinner invite'", Natasha Bertrand, Business Insider, 16 Nov 2017.  
   
+[MIL-EMPT-30NOV18](https://www.emptywheel.net/2018/11/30/july-22-the-sater-and-cohen-deal-gets-handed-off-to-millian-and-papadopoulos/) "July 22, 2016: The Sater and Cohen Deal Gets Handed Off to Millian and Papadopoulos?", emptywheel.net, 30 Nov 2018.  
+  
 #### Mueller
 https://docs.house.gov/meetings/IG/IG00/20180322/108023/HRPT-115-1_1-p1-U3.pdf  
 https://heavy.com/news/2018/05/mueller-team-democrats/  
