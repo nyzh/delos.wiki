@@ -23,6 +23,11 @@ https://twitter.com/MaxBlumenthal/status/957014477081325570
 https://www.crowdstrike.com/blog/bears-midst-intrusion-democratic-national-committee/  
 https://thebaffler.com/salvos/from-russia-with-panic-levine  
 https://www.voanews.com/usa/cyber-firm-rewrites-part-disputed-russian-hacking-report  
+### B
+#### Maria Butina
+  
+[BUT-BEAS-9AUG18](https://www.thedailybeast.com/exclusive-this-is-accused-russian-spy-maria-butinas-secret-money-man-in-moscow-sources-say) "Exclusive: This Is Accused Russian Spy Maria Butina’s Secret Money Man in Moscow, Sources Say", Betsy Swan, Allison Quinn, Anna Nemtsova, The Daily Beast, 9 Aug 2018.  
+  
 ### D
 #### Alexander Downer
 [DOW-SOLO-5MAR18](https://thehill.com/376858-australian-diplomat-whose-tip-prompted-fbis-russia-probe-has-tie-to-clintons) "Australian diplomat whose tip prompted FBI’s Russia-probe has tie to Clintons", thehill.com, John Solomon and Alison Spann, 5 Mar 2018.  
@@ -67,6 +72,9 @@ https://dailycaller.com/2018/03/25/george-papadopoulos-london-emails/
 [HAK-WIKI-26SEP19](https://en.wikipedia.org/wiki/Hakluyt_%26_Company) "Hakluyt & Company", wikipedia.org, updated 28 Oct 2019.  
   
 http://www.mcwhirterfoundation.org/oxford  
+### K
+#### Jared Kushner
+[KUS-BUSI-17NOV17](https://www.businessinsider.com/jared-kushner-emails-sergei-millian-dossier-papadopoulous-russia-2017-11) "Kushner received emails from Sergei Millian — an alleged dossier source who was in touch with George Papadopoulos", Natasha Bertrand, Business Insider, 17 Nov 2017.  
 ### L
 #### London Centre of International Law Practice (LCILP)
 https://web.archive.org/web/20150301040115/http://www.lcilp.org/staff/
@@ -80,12 +88,19 @@ https://www.emptywheel.net/2018/01/02/two-months-after-papadopoulos-plea-reveale
   
 [MIL-MARE-24JAN17](https://www.wsj.com/articles/key-claims-in-trump-dossier-came-from-head-of-russian-american-business-group-source-1485253804) "Key Claims in Trump Dossier Said to Come From Head of Russian-American Business Group", Mark Maremont, The Wall Street Journal, 24 Jan 2017.  
   
-
+[MIL-CMTE-8FEB19](https://investigaterussia.org/media/2019-02-07/sergei-millian-back-spotlight) "Sergei Millian Back in Spotlight", Anonymous, Committee to Investigate Russia, 8 Feb 2019.  
+  
+[MIL-WAPO-7FEB2019](https://www.washingtonpost.com/politics/sergei-millian-identified-as-an-unwitting-source-for-the-steele-dossier-sought-proximity-to-trumps-world-in-2016/2019/02/06/c7465a52-ec19-11e8-8679-934a2b33be52_story.html) "Sergei Millian, identified as an unwitting source for the Steele dossier, sought proximity to Trump's world in 2016," The Washington Post, Rosalind S. Helderman and Tom Hamburger, 7 Feb 2019.  
+  
+[MIL-BUSI-16NOV17](https://www.businessinsider.com/jared-kushner-emails-russia-backdoor-feinstein-grassley-2017-11) "Senate Judiciary Committee: Kushner forwarded emails about a 'Russian backdoor overture and dinner invite'", Natasha Bertrand, Business Insider, 16 Nov 2017.  
   
 #### Mueller
 https://docs.house.gov/meetings/IG/IG00/20180322/108023/HRPT-115-1_1-p1-U3.pdf  
 https://heavy.com/news/2018/05/mueller-team-democrats/  
 https://www.dailykos.com/stories/2017/7/9/1678688/-Robert-Mueller-s-Team-A-Real-Life-Justice-League  
+  
+
+  
 ### P
 #### George Papadopoulos
 [Mark Meadows mention](https://247sports.com/college/texas-tech/Board/102960/Contents/Charles-Tawil-124080687/)  
@@ -106,7 +121,9 @@ https://www.dailykos.com/stories/2017/7/9/1678688/-Robert-Mueller-s-Team-A-Real-
 https://turcopolier.typepad.com/sic_semper_tyrannis/2019/04/muellers-lies-about-george-papadopolous-by-larry-c-johnson.html  
 https://www.politico.com/story/2018/05/17/mueller-fbi-team-russia-probe-594345  
 https://www.zoominfo.com/p/Curtis-Heide/-1850032507  
-
+  
+[PAP-DAIL-24OCT18](https://dailycaller.com/2018/10/24/george-papadopoulos-congress-suspicious-interactions/) "Papadopoulos To Tell Congress About Series Of Suspicious Interactions Ahead of 2016 Elections," Chuck Ross, Daily Caller, 24 Oct 2018.  
+  
 #### William Purves
 http://powerbase.info/index.php/William_Purves  
 ### R
@@ -136,6 +153,11 @@ https://docs.google.com/spreadsheets/d/1JOdacaSPRccFxVTth38aXU8mWcxhk76lJuGrxYeJ
 https://beb.mobi/2018/09/  
 #### Steele Dossier
 https://www.coreysdigs.com/resources/  
+  
+[STE-JENK-9FEB18](https://www.wsj.com/articles/the-fbi-was-desperate-for-somebody-to-spy-on-1518216629) "The FBI Was Desperate for Somebody to Spy On", Holman W. Jenkins, Jr., The Wall Street Journal, 9 Feb 2018.  
+  
+[STE-BUSI-11FEB17](https://www.businessinsider.com/trump-russia-ties-michael-flynn-dossier-2017-2) "The timeline of Trump's ties with Russia lines up with allegations of conspiracy and misconduct," Natasha Bertrand, Business Insider, 11 Feb 2017.  
+  
 ### U
 #### Ukraine
 https://www.redstate.com/elizabeth-vaughn/2019/09/27/newly-obtained-documents-burismas-legal-team-state-dept-ukrainian-government-torpedo-joe-bidens-story/  
