@@ -80,6 +80,15 @@ http://www.mcwhirterfoundation.org/oxford
 #### Jared Kushner
 [KUS-BUSI-17NOV17](https://www.businessinsider.com/jared-kushner-emails-sergei-millian-dossier-papadopoulous-russia-2017-11) "Kushner received emails from Sergei Millian — an alleged dossier source who was in touch with George Papadopoulos", Natasha Bertrand, Business Insider, 17 Nov 2017.  
 ### L
+#### Landau
+[LAN-JEWE-NA](http://www.jewishencyclopedia.com/articles/9608-landau) "Landau", jewishencyclopedia.com, Gotthard Deutsch et al, Aug 1996.  
+[LAN-WIKI-21SEP09](https://en.wikipedia.org/wiki/Landau_(surname)) "Landau (surname)", wikipedia.com, 21 Sep 2019.  
+  
+#### Uzi Landau
+[LAU-WIKI-24JUN19](https://en.wikipedia.org/wiki/Uzi_Landau) "Uzi Landau", wikipedia.org, 24 Jun 2019.  
+[LAU-JPOS-28NOV14](https://www.jpost.com/Israel-Elections/Landau-leaves-politics-after-31-years-385975), Jerusalem Post, jpost.com, Lahav Harkov, 28 Nov 2014.  
+See also: [[Landau|Web+Resources#Landau]]  
+  
 #### Leviathan
 [LEV-MECH-ARCHAIC](https://www.mechon-mamre.org/p/pt/pt2703.htm#8) "Leviathan" in Job Chapter 3, machon-mamre.org, retrieved 31 Oct 2019.  
 [LEV-WIKI-30OCT19](https://en.wikipedia.org/wiki/Leviathan) "Leviathan", wikipedia.org, 30 Oct 2019.  
