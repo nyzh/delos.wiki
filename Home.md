@@ -1,17 +1,15 @@
 Welcome to Delos! This library provides documents and analyses relating particularly to national political events of the first quarter of the 21st Century in the United States and their origins in the Twentieth Century. Please see the [[About-Delos]] page to learn more.
 
+<!--
 # Contents
 ## The Five Eyes, 1941-Present
-<!--
 ### Backstory
 #### WWII and the New World Order
--->
 ### The Greater Intelligencers
 ```
 "Old spies never die, they just incorporate." -delos
 ```
 #### [[Hakluyt-and-Company]], 1995-
-<!--
 #### Montrose Associates, 2003-
 #### Orbis Business Intelligence, 2009-
 ### The Lesser Intelligencers
@@ -81,7 +79,6 @@ Welcome to Delos! This library provides documents and analyses relating particul
 ###### The Appointment of William Barr
 ###### Michael Horowitz
 ###### John Durham
--->
 ## Appendices
 #### [[Cast of Characters]]
 #### [[Documents at Delos]]
@@ -90,3 +87,4 @@ Welcome to Delos! This library provides documents and analyses relating particul
 #### [[Maps]]
 #### [[Timeline]]
 #### [[Web Resources]]
+-->
