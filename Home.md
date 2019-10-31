@@ -1,5 +1,14 @@
-Welcome to Delos! This library provides documents and analyses relating particularly to national political events of the first quarter of the 21st Century in the United States and their origins in the Twentieth Century. Please see the [[About-Delos]] page to learn more.
+Welcome to Delos! This site provides documents and analyses relating particularly to national political events of the first quarter of the 21st Century in the United States and their origins in the Twentieth Century. Please see the [[About-Delos]] page to learn more. Additional references are easily accessible by clicking the links listed in the sidebar to the right.  
+  
+This site is a work in progress. Updates are made frequently. For simplicity, this Home page presents a chronological narrative of events with analysis and commentary. The reference pages provide more summarized presentation of source material.  
+  
+#### Enter the Leviathan
+"Let them curse it that curse the day, who are ready to rouse up leviathan." Job 3:8.[1]  
 
+
+
+[1](Web+Resources.md)
+  
 <!--
 # Contents
 ## The Five Eyes, 1941-Present
@@ -58,7 +67,7 @@ Welcome to Delos! This library provides documents and analyses relating particul
 - Michael Flynn 
 - George Papadopoulos
 - Carter Page
-- Paul Manfort
+- Paul Manafort
 - Trump Tower
 ###### Mueller & Co.
 - The Team
@@ -79,12 +88,5 @@ Welcome to Delos! This library provides documents and analyses relating particul
 ###### The Appointment of William Barr
 ###### Michael Horowitz
 ###### John Durham
-## Appendices
-#### [[Cast of Characters]]
-#### [[Documents at Delos]]
-#### [[Glossary]]
-#### [[Locations]]
-#### [[Maps]]
-#### [[Timeline]]
-#### [[Web Resources]]
+
 -->
