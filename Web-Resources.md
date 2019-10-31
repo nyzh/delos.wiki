@@ -1,4 +1,5 @@
 ### A
+#### Eitan Aizenberg (see Eitan Eisenberg)
 #### Yaacov Apelbaum
 https://apelbaum.wordpress.com/2018/03/17/the-mechanics-of-deception/
 ### B
@@ -31,6 +32,8 @@ https://www.voanews.com/usa/cyber-firm-rewrites-part-disputed-russian-hacking-re
 ### D
 #### Alexander Downer
 [DOW-SOLO-5MAR18](https://thehill.com/376858-australian-diplomat-whose-tip-prompted-fbis-russia-probe-has-tie-to-clintons) "Australian diplomat whose tip prompted FBI’s Russia-probe has tie to Clintons", thehill.com, John Solomon and Alison Spann, 5 Mar 2018.  
+### E
+[Eitan Eisenberg - Ratio](http://www.eitaneisenberg.com/eitan-eisenberg-biography/) "Eitan Eisenberg Biography", eitaneisenberg.org, retrieved 31 Oct 2019.  
 ### F
 #### Federal Bureau of Investigation, US (FBI)
 [FBI's Medal of Meritorious Achievement Prefetto Giovanni "Gianni" De Gennaro, Chief of the Italian National Police](https://archives.fbi.gov/archives/news/pressrel/press-releases/fbis-medal-of-meritorious-achievement) FBI Archives, 8 Dec 2006.  
