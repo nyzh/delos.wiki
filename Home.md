@@ -1,13 +1,13 @@
-Welcome to Delos! This site provides documents and analyses relating particularly to national political events of the first quarter of the 21st Century in the United States and their origins in the Twentieth Century. Please see the [[About-Delos]] page to learn more. Additional references are easily accessible by clicking the links listed in the sidebar to the right.  
+Welcome to Delos! This site provides documents and analyses relating particularly to political events in the United States of America (USA) in the first quarter of the 21st Century and their origins in the Twentieth Century. Please see the [[About-Delos]] page to learn more. Additional references are easily accessible by clicking the links listed in the sidebar to the right.  
   
 This site is a work in progress. Updates are made frequently. For simplicity, this Home page presents a chronological narrative of events with analysis and commentary. The reference pages provide more summarized presentation of source material.  
   
 #### Enter the Leviathan
-"Let them curse it that curse the day, who are ready to rouse up leviathan." Job 3:8.[1]  
+"Let them curse it that curse the day, who are ready to rouse up leviathan." Job 3:8. [[[1]|Web+Resources#Leviathan]] 
+  
+Leviathan, a sea monster depicted in the Biblical books of Job, the Psalms, Isaiah and Amos, is a metaphor for a powerful enemy such as was Babylon for the Hebrews. It reflects an older Canaanite creature, Lotan, a primeval monster destroyed by the god Baal Hadad. [[[2]|Web+Resources#Leviathan]]  
+  
 
-
-
-[1](Web+Resources.md)
   
 <!--
 # Contents
