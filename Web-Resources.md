@@ -76,6 +76,13 @@ http://www.mcwhirterfoundation.org/oxford
 #### Jared Kushner
 [KUS-BUSI-17NOV17](https://www.businessinsider.com/jared-kushner-emails-sergei-millian-dossier-papadopoulous-russia-2017-11) "Kushner received emails from Sergei Millian — an alleged dossier source who was in touch with George Papadopoulos", Natasha Bertrand, Business Insider, 17 Nov 2017.  
 ### L
+#### Leviathan
+[LEV-MECH-ARCHAIC](https://www.mechon-mamre.org/p/pt/pt2703.htm#8) "Leviathan" in Job Chapter 3, machon-mamre.org, retrieved 31 Oct 2019.  
+[LEV-WIKI-30OCT19](https://en.wikipedia.org/wiki/Leviathan) "Leviathan", wikipedia.org, 30 Oct 2019.  
+  
+#### Leviathan Gas Field
+[Leviathan Gas Field](https://en.wikipedia.org/wiki/Leviathan_gas_field) "Leviathan Gas Field", wikipedia.org, retrieved 31 Oct 2019.  
+
 #### London Centre of International Law Practice (LCILP)
 https://web.archive.org/web/20150301040115/http://www.lcilp.org/staff/
 ### M
