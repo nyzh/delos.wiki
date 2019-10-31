@@ -85,8 +85,10 @@ http://www.mcwhirterfoundation.org/oxford
 [LEV-WIKI-30OCT19](https://en.wikipedia.org/wiki/Leviathan) "Leviathan", wikipedia.org, 30 Oct 2019.  
   
 #### Leviathan Gas Field
-[Leviathan Gas Field](https://en.wikipedia.org/wiki/Leviathan_gas_field) "Leviathan Gas Field", wikipedia.org, retrieved 31 Oct 2019.  
-
+[LVGF-NOBL-29NOV10](https://web.archive.org/web/20131230233815/http://investors.nobleenergyinc.com/releaseDetail.cfm?releaseid=533403) "Noble Energy Announces Operational Update at Leviathan Offshore Israel", web.archive.org, Noble Energy Inc., 29 Nov 2010.  
+[LVGF-WIKI-18OCT19](https://en.wikipedia.org/wiki/Leviathan_gas_field) "Leviathan Gas Field", wikipedia.org, retrieved 31 Oct 2019.  
+See also [[Noble Energy|Web+Resources#Noble+Energy]]  
+  
 #### London Centre of International Law Practice (LCILP)
 https://web.archive.org/web/20150301040115/http://www.lcilp.org/staff/
 ### M
@@ -112,7 +114,10 @@ https://docs.house.gov/meetings/IG/IG00/20180322/108023/HRPT-115-1_1-p1-U3.pdf
 https://heavy.com/news/2018/05/mueller-team-democrats/  
 https://www.dailykos.com/stories/2017/7/9/1678688/-Robert-Mueller-s-Team-A-Real-Life-Justice-League  
   
-
+### N
+#### Noble Energy
+[NBL-WEB-31OCT19](https://nblenergy.com) "Noble Energy", nblenergy.com, retrieved 31 Oct 2019.  
+See also [[Leviathan Gas Field|Web+Resources#Leviathan+Gas+Field]]  
   
 ### P
 #### George Papadopoulos
