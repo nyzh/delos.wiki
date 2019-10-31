@@ -3,19 +3,30 @@ Welcome to Delos! This site provides documents and analyses relating particularl
 This site is a work in progress. Updates are made frequently. For simplicity, this Home page presents a chronological narrative of events with analysis and commentary. The reference pages provide more summarized presentation of source material.  
   
 #### Enter the Leviathan
-"Let them curse it that curse the day, who are ready to rouse up leviathan." Job 3:8. [[[1]|Web+Resources#Leviathan]] 
+"Let them curse it that curse the day, who are ready to rouse up leviathan." Job 3:8.
+[[[1]|Web+Resources#Leviathan]] 
   
-Leviathan, a sea monster depicted in the Biblical books of Job, the Psalms, Isaiah and Amos, is a metaphor for a powerful enemy such as was Babylon for the Hebrews. It reflects an older Canaanite creature, Lotan, a primeval monster destroyed by the god Baal Hadad. [[[2]|Web+Resources#Leviathan]]  
+Leviathan, a sea monster depicted in the Biblical books of Job, the Psalms, Isaiah and Amos, is a metaphor for a powerful enemy such as was Babylon for the Hebrews. It reflects an older Canaanite creature, Lotan, a primeval monster destroyed by the god Baal Hadad.
+[[[1]|Web+Resources#Leviathan]]  
   
-In 1992, Eitan Aizenberg (Eisenberg) founded Ratio Oil Exploration Ltd., in partnership with the Rotlevy and Landau families.[3] Eitan was the first to identify the energy resource potential of geologic formations in the Lavant basin.  
+In 1992, Eitan Aizenberg (Eisenberg) founded Ratio Oil Exploration Ltd., in partnership with the Rotlevy and Landau families. Eitan was the first to identify the energy resource potential of geologic formations in the Lavant basin.[[[2]|Web+Resources#Leviathan+Gas+Field]]
+[[[3]|Web+Resources#Eitan+Eisenberg]]  
   
 In 1999, following the discovery of the Noa gas field, Eisenberg shifted Ratio exploration to regions offshore to Israel.
-
-In 2007, Eisenberg convinced Ratio's partners, Noble Energy and Delek Group affiliates, to explore deep water oil offshore to Israel.
+[[[3]|Web+Resources#Eitan+Eisenberg]]  
   
-Eisenberg and Ratio conduct drilling exploration in the Levant Basic between 2010 and 2013. Gas resources are estimated at 22 trillian cubic feet of natural gas and 39 million barrels (MMBO) of condensate.
+In 2007, Eisenberg convinced Ratio's partners, Noble Energy and Delek Group affiliates, to explore deep water oil offshore to Israel.
+[[[2]|Web+Resources#Leviathan+Gas+Field]]
+[[[3]|Web+Resources#Eitan+Eisenberg]]  
+  
+On 29 Nov 2010, Noble Energy Inc. (NYSE: NBL) announces penetration of the first interval of their "primary objective", found to contain natural gas, in the Leviathan field, offshore Israel in the Rachel license. Working interests: Noble 39.66%, Delek Drilling 22.67%, Avner Oil Exploration 22.67%, Ratio Oil Exploration 15%.
+[[[2]|Web+Resources#Leviathan+Gas+Field]]  
+[[[4]|Web+Resources#Noble+Energy]]  
+  
+Eisenberg and Ratio conduct drilling exploration in the Levant Basic between 2010 and 2013. Resources of the "Leviathan" natural gas discovery are estimated at 22 trillion cubic feet of natural gas and 39 million barrels (MMBO) of condensate.
+[[[3]|Web+Resources#Leviathan+Gas+Field]]  
    
-In 2014, Eisenberg is named Energy Sector's Man of the Year in Israel.  
+In 2014, Eisenberg is named Energy Sector's Man of the Year in Israel. [[[2]|Web+Resources#Leviathan+Gas+Field]]  
   
 <!--
 # Contents
