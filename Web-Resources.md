@@ -86,8 +86,10 @@ http://www.mcwhirterfoundation.org/oxford
   
 #### Leviathan Gas Field
 [LVGF-NOBL-29NOV10](https://web.archive.org/web/20131230233815/http://investors.nobleenergyinc.com/releaseDetail.cfm?releaseid=533403) "Noble Energy Announces Operational Update at Leviathan Offshore Israel", web.archive.org, Noble Energy Inc., 29 Nov 2010.  
+  
 [LVGF-WIKI-18OCT19](https://en.wikipedia.org/wiki/Leviathan_gas_field) "Leviathan Gas Field", wikipedia.org, retrieved 31 Oct 2019.  
-See also [[Noble Energy|Web+Resources#Noble+Energy]]  
+  
+See also: [[Noble Energy|Web+Resources#Noble+Energy]]  
   
 #### London Centre of International Law Practice (LCILP)
 https://web.archive.org/web/20150301040115/http://www.lcilp.org/staff/
@@ -117,7 +119,8 @@ https://www.dailykos.com/stories/2017/7/9/1678688/-Robert-Mueller-s-Team-A-Real-
 ### N
 #### Noble Energy
 [NBL-WEB-31OCT19](https://nblenergy.com) "Noble Energy", nblenergy.com, retrieved 31 Oct 2019.  
-See also [[Leviathan Gas Field|Web+Resources#Leviathan+Gas+Field]]  
+  
+See also: [[Leviathan Gas Field|Web+Resources#Leviathan+Gas+Field]]  
   
 ### P
 #### George Papadopoulos
