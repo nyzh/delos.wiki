@@ -33,6 +33,7 @@ https://www.voanews.com/usa/cyber-firm-rewrites-part-disputed-russian-hacking-re
 #### Alexander Downer
 [DOW-SOLO-5MAR18](https://thehill.com/376858-australian-diplomat-whose-tip-prompted-fbis-russia-probe-has-tie-to-clintons) "Australian diplomat whose tip prompted FBI’s Russia-probe has tie to Clintons", thehill.com, John Solomon and Alison Spann, 5 Mar 2018.  
 ### E
+#### Eitan Eisenberg
 [Eitan Eisenberg - Ratio](http://www.eitaneisenberg.com/eitan-eisenberg-biography/) "Eitan Eisenberg Biography", eitaneisenberg.org, retrieved 31 Oct 2019.  
 ### F
 #### Federal Bureau of Investigation, US (FBI)
