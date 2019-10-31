@@ -88,7 +88,7 @@
 |---|---|---|
 |[[images/diane-feinstein.png]]|Diane Feinstein|US Senator, California<br>Senate Intelligence Cmte Chair|
 ||Clarice Feldman||
-|[[images/michael-flynn.png]]|Lt. Gen. Michael Flynn|Director National Intelligence under Barack Obama<br>Opposed Iran Nuclear Deal<br>Support Donald Trump Presidential campaign|
+|[[images/michael-flynn.png]]|Lt. Gen. Michael T. Flynn|Director National Intelligence under Barack Obama<br>Opposed Iran Nuclear Deal<br>Support Donald Trump Presidential campaign|
 |[[images/kyle-freeny.png]]|Kyle Freeny|Mueller Probe Attorney|
 |[[images/peter-fritsch.png]]|Peter Fritsch|Fusion GPS|
 ### G
@@ -157,6 +157,7 @@
 ### L
 ||||
 |---|---|---|
+||Uzi Landau|Son of Haim Landau, Irgun Commander and leader of Herut<br>PhD in engineering from MIT<br>Worked as a system analyst before entering politics<br>Knesset member in Likud, 1984-2006<br>Fired by Ariel Sharon for voting against Gaza disengagement<br>Israel tourism minister [[Uzi Landau|Web+Resources#Uzi+Landau]]|
 ||Brian Lanza|Trump 2016 Campaign<br>Contacted by Interfax for interview with Papadopoulos|
 ||Patrick Lawrence||
 ||Talia Leibovich|Asst Deputy Chief of Mission US Embassy, Israel<br>Asks Papadopoulos to beed Oded Joseph|
