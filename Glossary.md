@@ -15,3 +15,6 @@
 |NRO|National Reconnaissance Office|(US)|
 |NSA|National Security Agency|(US)|
 |RNC|Republican National Committee|(US)|
+||||
+||Yisrael Beiteinu|A secular nationalist political party in Israel founded in 1999 by Avigdor Lieberman, Michael Nudelman and Yuri Stern. It's original base was secular Russian-speaking Israelis. Uzi Landau served as member of the Knesset for Yisrael Beiteinu, 2009-2015.|
+
