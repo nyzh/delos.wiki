@@ -202,6 +202,9 @@ https://wikispooks.com/wiki/Operation_Mockingbird
 https://en.wikipedia.org/wiki/Frank_G._Wisner#References  
 http://www.papelesdesociedad.info/IMG/pdf/wisner-frank-g.pdf  
 https://www.squirepattonboggs.com/en/professionals/w/wisner-frank-g  
+### Y
+#### Yisrael Beiteinu
+https://en.wikipedia.org/wiki/Yisrael_Beiteinu  
 ### Z
 #### Ilya Zaslavskiy
 https://chathamhouse.org/expert/ilya-zaslavkiy  
