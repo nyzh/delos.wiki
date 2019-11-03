@@ -3,7 +3,7 @@ Welcome to Delos! This site provides documents and analyses relating particularl
 This site is a work in progress. Updates are made frequently. For simplicity, this Home page presents a chronological narrative of events with analysis and commentary. The reference pages provide more summarized presentation of source material.  
   
 #### Enter the Leviathan
-"Let them curse it that curse the day, who are ready to rouse up leviathan." Job 3:8.
+_"Let them curse it that curse the day, who are ready to rouse up leviathan."_ Job 3:8.
 [[[1]|Web+Resources#Leviathan]] 
   
 Leviathan, a sea monster depicted in the Biblical books of Job, the Psalms, Isaiah and Amos, is a metaphor for a powerful enemy such as was Babylon for the Hebrews. It reflects an older Canaanite creature, Lotan, a primeval monster destroyed by the god Baal Hadad.
@@ -19,7 +19,7 @@ In 2007, Eisenberg convinced Ratio's partners, Noble Energy and Delek Group affi
 [[[2]|Web+Resources#Leviathan+Gas+Field]]
 [[[3]|Web+Resources#Eitan+Eisenberg]]  
   
-On 29 Nov 2010, Noble Energy Inc. (NYSE: NBL) announces penetration of the first interval of their "primary objective", found to contain natural gas, in the Leviathan field, offshore Israel in the Rachel license. Working interests: Noble 39.66%, Delek Drilling 22.67%, Avner Oil Exploration 22.67%, Ratio Oil Exploration 15%.
+On 29 Nov 2010, Noble Energy Inc. (NYSE: NBL) announces penetration of the first interval of their "primary objective", found to contain natural gas, in the Leviathan field, offshore Israel in the Rachel license. Working interests: Noble 39.66%, Delek Drilling LP 22.67%, Avner Oil & Gas Ltd. 22.67%, Ratio Oil Exploration 1992 LP 15%. Uzi Landau, Israeli Infrastructure Minister, findings are "important to the Israeli economy."
 [[[2]|Web+Resources#Leviathan+Gas+Field]]  
 [[[4]|Web+Resources#Noble+Energy]]  
   
