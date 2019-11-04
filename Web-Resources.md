@@ -95,8 +95,52 @@ See also: [[Landau|Web+Resources#Landau]]
   
 #### Leviathan Gas Field
 [LVGF-NOBL-29NOV10](https://web.archive.org/web/20131230233815/http://investors.nobleenergyinc.com/releaseDetail.cfm?releaseid=533403) "Noble Energy Announces Operational Update at Leviathan Offshore Israel", web.archive.org, Noble Energy Inc., 29 Nov 2010.  
-  
 [LVGF-WIKI-18OCT19](https://en.wikipedia.org/wiki/Leviathan_gas_field) "Leviathan Gas Field", wikipedia.org, retrieved 31 Oct 2019.  
+  
+[LVGF-TIME-18APR18](https://www.timesofisrael.com/octogenarian-geologist-behind-israels-giant-gas-field-eyes-foreign-waters/) "Octogenerian geologist behind Israel's giant gas field eyes ...", timesofisrael.com.  
+  
+[LVGF-RATI](https://www.ratioil.com/en/about/history/) "Ratio Oil Explorations - History", ratioil.com.  
+  
+[LVGF-YIGA](http://www.yigallandau.com/) "Yigal Landau - Ratio", yigallandau.com.  
+  
+[LVGF-HAAR-15SEP10](https://www.haaretz.com/1.5113331) "Builder claims oil co hired mob boss to resolve financial ...", haaretz.com.  
+  
+[LVGF-WIKI](https://en.wikipedia.org/wiki/Leviathan_gas_field) "Leviathan gas field - Wikipedia", wikipedia.org.  
+  
+[LVGF-MONO-26DEC18](http://mondovisione.com/news/the-management-of-ratio-oil-explorations-partnership-opened-trading-to-mark-25-y/) "The Management of Ratio Oil Exporations Partnership ..." mondovisione.com.  
+  
+[LVGF-JEWL-2JAN11](http://jewlicious.com/2011/01/the-public-and-private-sector-clowns-of-israeli-energy/) "The Public and Private Sector Clowns of Israeli Energy", jewlicious.com, 2 Jan 2011.  
+  
+[LVGF-EITA](http://www.eitaneisenberg.com/) "Eitan Eisenberg - Activity of Ratio Abroad", eitaneisenberg.com.
+  
+https://www.zoominfo.com/p/Ligad-Rotlevy/-1019670364  
+https://www.wsj.com/articles/SB10001424052970204204004576049842786766586  
+https://en.globes.co.il/en/article-ratio-on-way-to-financing-leviathan-1001159819  
+https://en.globes.co.il/en/article-ratio-closing-financing-for-leviathan-development-1001156523  
+https://www.reuters.com/companies/RTEXF.PQ  
+https://jewishbusinessnews.com/2014/03/26/australian-woodside-acquires-25-of-israeli-gas-field-leviathan-for-2-71-billion/  
+http://www.gasprocessingnews.com/news/woodside-acquiring-$27-bn-stake-in-israel-s-leviathan-gas-field.aspx  
+https://www.buzzfeednews.com/article/borzoudaragahi/evidence-ties-israel-firm-to-turkish-businessman-at-heart  
+https://il.linkedin.com/in/jacob-zack-39575b1/%7Bcountry%3Des%2C+language%3Des%7D?trk=people-guest_profile-result-card_result-card_full-click  
+https://twitter.com/hashtag/rafiekian  
+https://dailycaller.com/2017/06/20/forgery-allegations-made-against-michael-flynns-turkish-lobbying-client/  
+https://www.kaieteurnewsonline.com/2019/08/11/striking-similarity-between-guyana-israels-leviathan-basin-is-what-attracted-us-ratio-geologist-co-founder/  
+https://ir.delek-group.com/static-files/fc7fe722-65bb-4045-9fb7-4b2a966f2d46  
+https://oilnow.gy/profiles/companies/ratio-oil/  
+http://www.yigallandau.net/  
+http://tekmormonitor.blogspot.com/2019/01/leviathan-rig-foundations-reach-israel.html  
+http://tekmormonitor.blogspot.com/2019/09/production-platform-for-leviathan.html  
+https://wiki2.org/en/Leviathan_gas_field  
+https://turcopolier.typepad.com/sic_semper_tyrannis/2019/07/follow-up-on-the-flynn-plot.html  
+https://wikivisually.com/wiki/Leviathan_gas_field  
+https://www.delekdrilling.co.il/sites/default/files/media/document/field_rp_pdf/Delek%20Drilling%202018%20Annual%20Report%20-%20amended%2016.4.2019.pdf  
+http://delek.gcs-web.com/static-files/6f3a52ee-64a2-4798-ad41-d65b613b8fc6  
+https://thereaderwiki.com/en/Leviathan_gas_field  
+https://www.worldreginfo.com/wdoc.aspx?file=DELEK_DRILLIN/2/C7BA4C0B-F0F6-401A-A4CA-9F6B99061CBE/369993_rfa_2016_en_il0004750209.pdf  
+https://ratio-media.s3-eu-central-1.amazonaws.com/%D7%9E%D7%A6%D7%92%D7%AA_%D7%94%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%AA-_%D7%90%D7%95%D7%A7%D7%98%D7%95%D7%91%D7%A8_2016.pdf  
+https://www.yigallandau.org/  
+https://www.yigal-landau.org/  
+
   
 See also: [[Noble Energy|Web+Resources#Noble+Energy]]  
   
