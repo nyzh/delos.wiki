@@ -189,6 +189,7 @@ https://www.coreysdigs.com/resources/
 [STE-JENK-9FEB18](https://www.wsj.com/articles/the-fbi-was-desperate-for-somebody-to-spy-on-1518216629) "The FBI Was Desperate for Somebody to Spy On", Holman W. Jenkins, Jr., The Wall Street Journal, 9 Feb 2018.  
   
 [STE-BUSI-11FEB17](https://www.businessinsider.com/trump-russia-ties-michael-flynn-dossier-2017-2) "The timeline of Trump's ties with Russia lines up with allegations of conspiracy and misconduct," Natasha Bertrand, Business Insider, 11 Feb 2017.  
+[Thread by @CarrollQuigley1](https://threadreaderapp.com/thread/988929343006171142.html) threadreaderapp.com, retrieved 4 Nov 2019.  
   
 ### U
 #### Ukraine
