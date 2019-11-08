@@ -89,6 +89,9 @@ http://www.mcwhirterfoundation.org/oxford
 [LAU-JPOS-28NOV14](https://www.jpost.com/Israel-Elections/Landau-leaves-politics-after-31-years-385975), Jerusalem Post, jpost.com, Lahav Harkov, 28 Nov 2014.  
 See also: [[Landau|Web+Resources#Landau]]  
   
+#### Yigal Landau
+[LAY-WEB](http://yigal-landau.org) "Businessman Yigal Landau", yigal-landau.org, retrieved 8 Nov 2019.  
+  
 #### Leviathan
 [LEV-MECH-ARCHAIC](https://www.mechon-mamre.org/p/pt/pt2703.htm#8) "Leviathan" in Job Chapter 3, machon-mamre.org, retrieved 31 Oct 2019.  
 [LEV-WIKI-30OCT19](https://en.wikipedia.org/wiki/Leviathan) "Leviathan", wikipedia.org, 30 Oct 2019.  
