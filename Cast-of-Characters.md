@@ -158,7 +158,7 @@
 ||||
 |---|---|---|
 ||Uzi Landau|Son of Haim Landau, Irgun Commander and leader of Herut. PhD in engineering from MIT. Worked as a system analyst before entering politics. Knesset member in Likud, 1984-2006. Fired by Ariel Sharon for voting against Gaza disengagement. Israel tourism minister. [[Uzi Landau|Web+Resources#Uzi+Landau]]|
-||Yigal Landau|Son of Uzi Landau. Bsc Engineering, Technion, Haifa, Israel, 1982. MBA Tel Aviv Univ., 1986. CEO Hiram Landau Ltd., 1990-. Union Bank of Israel Board, 1993-. Director, Proseed Venture Capital Fund Ltd., 2001-. Director, "Dalia" Power Energies Ltd., 2005-2013. Proponent of Israel energy independence. [[Yigal Landau|Web+Resources#Yigal+Landau]]|
+||Yigal Landau|Son of Uzi Landau. Bsc Engineering, Technion, Haifa, Israel, 1982. MBA Tel Aviv Univ., 1986. CEO Hiram Landau Ltd., 1990-. Director and CEO, Ratio Oil Exploration, 1992-. Union Bank of Israel Board, 1993-. Director, Proseed Venture Capital Fund Ltd., 2001-. Director, "Dalia" Power Energies Ltd., 2005-2013. Proponent of Israel energy independence. [[Yigal Landau|Web+Resources#Yigal+Landau]]|
 ||Brian Lanza|Trump 2016 Campaign<br>Contacted by Interfax for interview with Papadopoulos|
 ||Patrick Lawrence||
 ||Talia Leibovich|Asst Deputy Chief of Mission US Embassy, Israel<br>Asks Papadopoulos to beed Oded Joseph|
