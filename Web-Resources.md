@@ -91,6 +91,7 @@ See also: [[Landau|Web+Resources#Landau]]
   
 #### Yigal Landau
 [LAY-WEB](http://yigal-landau.org) "Businessman Yigal Landau", yigal-landau.org, retrieved 8 Nov 2019.  
+[LAY-WEBS](https://www.yigallandau.org/) "Yigal Landau", yigallandau.org, retrieved 8 Nov 2019.  
   
 #### Leviathan
 [LEV-MECH-ARCHAIC](https://www.mechon-mamre.org/p/pt/pt2703.htm#8) "Leviathan" in Job Chapter 3, machon-mamre.org, retrieved 31 Oct 2019.  
@@ -141,8 +142,7 @@ http://delek.gcs-web.com/static-files/6f3a52ee-64a2-4798-ad41-d65b613b8fc6
 https://thereaderwiki.com/en/Leviathan_gas_field  
 https://www.worldreginfo.com/wdoc.aspx?file=DELEK_DRILLIN/2/C7BA4C0B-F0F6-401A-A4CA-9F6B99061CBE/369993_rfa_2016_en_il0004750209.pdf  
 https://ratio-media.s3-eu-central-1.amazonaws.com/%D7%9E%D7%A6%D7%92%D7%AA_%D7%94%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%AA-_%D7%90%D7%95%D7%A7%D7%98%D7%95%D7%91%D7%A8_2016.pdf  
-https://www.yigallandau.org/  
-https://www.yigal-landau.org/  
+
 
   
 See also: [[Noble Energy|Web+Resources#Noble+Energy]]  
@@ -206,6 +206,17 @@ https://www.zoominfo.com/p/Curtis-Heide/-1850032507
 #### William Purves
 http://powerbase.info/index.php/William_Purves  
 ### R
+#### Ratio Malta
+https://www.ratiopetroleum.com/en/about/ratio-petroleum/    
+https://www.timesofmalta.com/articles/view/20150204/local/agreement-on-oil-exploration-study-signed.554790  
+https://maltaprofile.info/article/israeli-company-awarded-exploration-study-agreement-offshore-malta  
+https://www.maltatoday.com.mt/news/national/49260/israeli_company_awarded_exploration_study_agreement_offshore_malta  
+https://continentalshelf.gov.mt/en/Pages/Oil-and-Gas-Exploration.aspx  
+http://www.independent.com.mt/articles/2015-02-04/local-news/Maltese-government-signs-new-two-year-oil-exploration-agreement-with-Israeli-company-6736130098  
+https://www.cia.gov/library/publications/the-world-factbook/geos/print_mt.html  
+https://www.ratioil.com/  
+http://www.eitaneisenberg.net/  
+
 #### Robin Renwick
 https://wikispooks.com/wiki/Robin_Renwick  
 #### Seth Rich
