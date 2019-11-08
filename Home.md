@@ -17,13 +17,16 @@ On 3 June 2010, a consortium led by billionaire Yitzhak Tshuva (Delek Group) ann
   
 Eisenberg and Ratio conduct drilling exploration in the Levant Basic between 2010 and 2013. Resources of the "Leviathan" natural gas discovery are estimated at 22 trillion cubic feet of natural gas and 39 million barrels (MMBO) of condensate.
 In 2014, Eisenberg is named Energy Sector's Man of the Year in Israel.
-
-[[[1]|Web+Resources#Leviathan]]
-[[[2]|Web+Resources#Leviathan+Gas+Field]]
-[[[3]|Web+Resources#Eitan+Eisenberg]]
+  
+4 Feb 2015 Ratio Malta Ltd., an affiliate of Ratio Oil Exploration Ltd., signs a two-year $1.5M USD agreement with the Maltese government to conduct an exploration study in Offshore Area 5, 70km southwest of Malta, in an area of 8,700 square kilometers. Maltese Transport and Infrastructure Minister Joe Mizzi signed the agreement along with Yigal Landau for Ratio.  
+  
+[[[1]|Web+Resources#Eitan+Eisenberg]]
+[[[2]|Web+Resources#Leviathan]]
+[[[3]|Web+Resources#Leviathan+Gas+Field]]
 [[[4]|Web+Resources#Noble+Energy]]
-[[[5]|Web+Resources#Uri+Landau]]
-[[[6]|Web+Resources#Yigal+Landau]]    
+[[[5]|Web+Resources#Ratio+Malta]]
+[[[6]|Web+Resources#Uri+Landau]]
+[[[7]|Web+Resources#Yigal+Landau]]
   
 <!--
 # Contents
