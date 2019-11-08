@@ -30,6 +30,9 @@ https://www.voanews.com/usa/cyber-firm-rewrites-part-disputed-russian-hacking-re
 [BUT-BEAS-9AUG18](https://www.thedailybeast.com/exclusive-this-is-accused-russian-spy-maria-butinas-secret-money-man-in-moscow-sources-say) "Exclusive: This Is Accused Russian Spy Maria Butina’s Secret Money Man in Moscow, Sources Say", Betsy Swan, Allison Quinn, Anna Nemtsova, The Daily Beast, 9 Aug 2018.  
   
 ### D
+#### Delek Drilling
+[DEL-FSTM-31DEC2016](https://www.worldreginfo.com/wdoc.aspx?file=DELEK_DRILLIN/2/C7BA4C0B-F0F6-401A-A4CA-9F6B99061CBE/369993_rfa_2016_en_il0004750209.pdf) "Delek Drilling 2016 Financial Statements as of December 31, 2016, Audited", worldreginfo.com, retrieved 8 Nov 2019.    
+
 #### Alexander Downer
 [DOW-SOLO-5MAR18](https://thehill.com/376858-australian-diplomat-whose-tip-prompted-fbis-russia-probe-has-tie-to-clintons) "Australian diplomat whose tip prompted FBI’s Russia-probe has tie to Clintons", thehill.com, John Solomon and Alison Spann, 5 Mar 2018.  
 ### E
@@ -98,7 +101,11 @@ See also: [[Landau|Web+Resources#Landau]]
 [LEV-WIKI-30OCT19](https://en.wikipedia.org/wiki/Leviathan) "Leviathan", wikipedia.org, 30 Oct 2019.  
   
 #### Leviathan Gas Field
+[LVGF-RDRV](https://thereaderwiki.com/en/Leviathan_gas_field) "Leviathan Gas Field", thereaderwiki.com, retrieved 11 Nov 2019.  
 [LVGF-NOBL-29NOV10](https://web.archive.org/web/20131230233815/http://investors.nobleenergyinc.com/releaseDetail.cfm?releaseid=533403) "Noble Energy Announces Operational Update at Leviathan Offshore Israel", web.archive.org, Noble Energy Inc., 29 Nov 2010.  
+[LVGF-BRON-30DEC19]() "Gas Field Confirmed Off Coast of Israel", Ethan Bronner, nytimes.com, 30 Dec 2010.  
+
+
 [LVGF-WIKI-18OCT19](https://en.wikipedia.org/wiki/Leviathan_gas_field) "Leviathan Gas Field", wikipedia.org, retrieved 31 Oct 2019.  
   
 [LVGF-TIME-18APR18](https://www.timesofisrael.com/octogenarian-geologist-behind-israels-giant-gas-field-eyes-foreign-waters/) "Octogenerian geologist behind Israel's giant gas field eyes ...", timesofisrael.com.  
@@ -138,13 +145,9 @@ https://wiki2.org/en/Leviathan_gas_field
 https://turcopolier.typepad.com/sic_semper_tyrannis/2019/07/follow-up-on-the-flynn-plot.html  
 https://wikivisually.com/wiki/Leviathan_gas_field  
 https://www.delekdrilling.co.il/sites/default/files/media/document/field_rp_pdf/Delek%20Drilling%202018%20Annual%20Report%20-%20amended%2016.4.2019.pdf  
+
 http://delek.gcs-web.com/static-files/6f3a52ee-64a2-4798-ad41-d65b613b8fc6  
-https://thereaderwiki.com/en/Leviathan_gas_field  
-https://www.worldreginfo.com/wdoc.aspx?file=DELEK_DRILLIN/2/C7BA4C0B-F0F6-401A-A4CA-9F6B99061CBE/369993_rfa_2016_en_il0004750209.pdf  
-https://ratio-media.s3-eu-central-1.amazonaws.com/%D7%9E%D7%A6%D7%92%D7%AA_%D7%94%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%AA-_%D7%90%D7%95%D7%A7%D7%98%D7%95%D7%91%D7%A8_2016.pdf  
 
-
-  
 See also: [[Noble Energy|Web+Resources#Noble+Energy]]  
   
 #### London Centre of International Law Practice (LCILP)
@@ -217,6 +220,9 @@ https://www.cia.gov/library/publications/the-world-factbook/geos/print_mt.html
 https://www.ratioil.com/  
 http://www.eitaneisenberg.net/  
 
+#### Ratio Oil Exploration [1992] Limited Partnership  
+[RAT-PRES-OCT2016](https://ratio-media.s3-eu-central-1.amazonaws.com/%D7%9E%D7%A6%D7%92%D7%AA_%D7%94%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%AA-_%D7%90%D7%95%D7%A7%D7%98%D7%95%D7%91%D7%A8_2016.pdf) "Ratio Oil Exploration 1992 Ltd., Partnership Presentation, October 2016", retrieved 8 Nov 2019.    
+  
 #### Robin Renwick
 https://wikispooks.com/wiki/Robin_Renwick  
 #### Seth Rich
