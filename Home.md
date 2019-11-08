@@ -7,7 +7,7 @@ _"Let them curse it that curse the day, who are ready to rouse up leviathan."_ J
   
 Leviathan, a sea monster depicted in the Biblical books of Job, the Psalms, Isaiah and Amos, is a metaphor for a powerful enemy such as was Babylon for the Hebrews. It reflects an older Canaanite creature, Lotan, a primeval monster destroyed by the god Baal Hadad.  
   
-In 1992, Eitan Aizenberg (Eisenberg) co-founded Ratio Oil Exploration Ltd., in partnership with the Rotlevy family, Uri and Yigal Landau and Zvi Tzafriri. Eitan was the first to identify the energy resource potential of geologic formations in the Lavant basin. Yigal Landau has served as CEO and a director since Ratio's founding.  
+In 1992, Eitan Aizenberg (Eisenberg) co-founded Ratio Oil Exploration Ltd., in partnership with the Rotlevy and Landau families and Zvi Tzafriri. Eitan was the first to identify the energy resource potential of geologic formations in the Lavant basin. Yigal Landau has served as CEO and a director since Ratio's founding.  
   
 In 1999, following the discovery of the Noa gas field, Eisenberg shifted Ratio exploration to regions offshore Israel. In 2007, Eisenberg convinced Ratio's partners, Noble Energy and Delek Group affiliates, to explore deep water oil offshore to Israel.
   
