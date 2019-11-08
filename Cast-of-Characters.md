@@ -273,6 +273,7 @@
 ### T
 ||||
 |---|---|---|
+||Gideon Tadmor|Chief Executive, Delek Energy and Avner Oil Exploration|
 ||Strobe Talbott||
 |[[images/charles-tawil.png]]|Charles Tawil|FBI Informant<br>Met Papadopolous in Mykonos<br>Offered trip to Israel to Papadopoulos<br>Gave Papadopoulos $10,000 USD in cash<br>Reported by Wikileaks to be a State Department Informant<br>Consultant, Gestomar (LinkedIn)|
 |[[images/erika-thompson.png]]|Erika Thompson|Political counsellor at the Australian High Commission in London<br>Girlfriend of Christian Cantor in 2016<br>Met George Papadopoulos in London with Alexander Downer|
